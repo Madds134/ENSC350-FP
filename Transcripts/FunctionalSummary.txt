@@ -1,0 +1,7 @@
+# ** Note: START: Logic and Control Unit verification
+# ** Note: END: Logic and Control Unit verification
+# ** Note: Total measurements: 6733
+# ** Note: Passed: 6733
+# ** Note: Failed: 0
+# ** Note: Worst-case observed propagation delay: 0 ps
+# ** Note: VERIFICATION PASSED

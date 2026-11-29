@@ -1,0 +1,168 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/SFU/Fall 2026/Arad/Project/FP
+Econtrolunit
+Z1 w1795907646
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 1
+R0
+Z4 8Source/ControlUnit.vhd
+Z5 FSource/ControlUnit.vhd
+l0
+L5 1
+VXdX[A1PHz^niA;mnkbMVB3
+!s100 f@?K3gKj8U2_3>Ja[i;4?3
+Z6 OV;C;2020.1;71
+33
+Z7 !s110 1795910206
+!i10b 1
+Z8 !s108 1795910206.000000
+Z9 !s90 -2008|Source/ControlUnit.vhd|
+Z10 !s107 Source/ControlUnit.vhd|
+!i113 1
+Z11 o-2008
+Z12 tExplicit 1 CvgOpt 0
+Actl64
+R2
+R3
+Z13 DEx4 work 11 controlunit 0 22 XdX[A1PHz^niA;mnkbMVB3
+!i122 1
+l33
+L32 85
+VnMI_cQk42;S[5cMoA8lBK2
+!s100 oObo`45jDBOXcf:hFVO>^1
+R6
+33
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Cfslogiccontrol
+eTbLogicControl
+aTest
+R13
+Z14 DEx4 work 9 logicunit 0 22 NX2BFSnXiaWlmR;JB1YJP2
+DAx4 work 14 tblogiccontrol 4 test 22 V9`41FBa;nF<DKL_IPOEm0
+Z15 DPx4 ieee 16 std_logic_textio 0 22 ^l:n6VFdg74Q?CKDhjD]D3
+Z16 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R2
+R3
+Z17 DEx4 work 14 tblogiccontrol 0 22 hZBGVj]D8O[C]UkGcz>d?2
+!i122 4
+w1795907744
+R0
+8Testbench/CfgLogicControl.vhd
+FTestbench/CfgLogicControl.vhd
+l0
+L2 1
+VL?gTEH6H?>zIz:j:j[=4o1
+!s100 A6OZERaU]SY@D8WB^b?On1
+R6
+33
+!s110 1795910301
+!i10b 1
+!s108 1795910301.000000
+!s90 -2008|Testbench/CfgLogicControl.vhd|
+!s107 Testbench/CfgLogicControl.vhd|
+!i113 1
+R11
+R12
+Elogicunit
+Z18 w1795908846
+R2
+R3
+!i122 0
+R0
+Z19 8Source/LogicUnit.vhd
+Z20 FSource/LogicUnit.vhd
+l0
+L5 1
+VNX2BFSnXiaWlmR;JB1YJP2
+!s100 DLKH_B<V[j?m9:Vm>DhzM3
+R6
+33
+Z21 !s110 1795910200
+!i10b 1
+Z22 !s108 1795910200.000000
+Z23 !s90 -2008|Source/LogicUnit.vhd|
+Z24 !s107 Source/LogicUnit.vhd|
+!i113 1
+R11
+R12
+Alog64
+R2
+R3
+R14
+!i122 0
+l18
+L17 47
+VB>:`az6UK5aE@HkD6?a?[0
+!s100 >1T5QMG^N4z4k<PLOZ=9c1
+R6
+33
+R21
+!i10b 1
+R22
+R23
+R24
+!i113 1
+R11
+R12
+Etblogiccontrol
+Z25 w1795910249
+R15
+R16
+R2
+R3
+!i122 3
+R0
+Z26 8Testbench/TbLogicControl.vhd
+Z27 FTestbench/TbLogicControl.vhd
+l0
+L10 1
+VhZBGVj]D8O[C]UkGcz>d?2
+!s100 E;_KdFUj_IaHj0N=Ya=c^2
+R6
+33
+Z28 !s110 1795910299
+!i10b 1
+Z29 !s108 1795910299.000000
+Z30 !s90 -2008|Testbench/TbLogicControl.vhd|
+Z31 !s107 Testbench/TbLogicControl.vhd|
+!i113 1
+R11
+R12
+Atest
+R15
+R16
+R2
+R3
+R17
+!i122 3
+l101
+L18 521
+VV9`41FBa;nF<DKL_IPOEm0
+!s100 e3oNzFa6gH:CjBmb[39Q:1
+R6
+33
+R28
+!i10b 1
+R29
+R30
+R31
+!i113 1
+R11
+R12
