@@ -1,0 +1,28 @@
+# CompileBarrelShifter.do - compile the barrel shifter and its unit testbench in dependency order.
+# Run from the Simulation folder (sources are in ../SourceCode).
+# Order: package, building blocks, entities, family architectures, variant wrappers,
+# then the testbench, then the configurations LAST (they name the architectures).
+# Adding a variant: add its BarrelShifter<Variant>.vhd line with the other wrappers and its
+# configuration file at the end.
+if {![file exists work]} { vlib work }
+
+# Package and building blocks
+vcom -2008 -work work ../SourceCode/ShiftPkg.vhd
+vcom -2008 -work work ../SourceCode/ShiftStage.vhd
+vcom -2008 -work work ../SourceCode/ShiftChain.vhd
+vcom -2008 -work work ../SourceCode/ShiftWordPrep.vhd
+vcom -2008 -work work ../SourceCode/ShiftWordPost.vhd
+
+# Entities
+vcom -2008 -work work ../SourceCode/BarrelShifter.vhd
+vcom -2008 -work work ../SourceCode/ShiftCore.vhd
+
+# Family architectures (of ShiftCore)
+vcom -2008 -work work ../SourceCode/ShiftCoreSep.vhd
+
+# Variant wrappers (architectures of BarrelShifter)
+vcom -2008 -work work ../SourceCode/BarrelShifterSepS6x2.vhd
+
+# Testbench and configurations
+vcom -2008 -work work TBBarrelShifter.vhd
+vcom -2008 -work work CfgBarrelShifterSepS6x2.vhd
