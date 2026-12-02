@@ -19,16 +19,22 @@
 #
 # Quartus Prime
 # Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
-# Date created = 14:35:30  December 02, 2026
+# Date created = 14:58:31  December 02, 2026
 #
 # -------------------------------------------------------------------------- #
 
 QUARTUS_VERSION = "20.1"
-DATE = "14:35:30  December 02, 2026"
+DATE = "14:58:31  December 02, 2026"
 
 # Revisions
 
 PROJECT_REVISION = "RippleSepS6x2_CIV"
+PROJECT_REVISION = "FastRippleOneE2x8_AII"
+PROJECT_REVISION = "FastRippleOneE2x8_CIV"
+PROJECT_REVISION = "FastRippleOneE3x4_AII"
+PROJECT_REVISION = "FastRippleOneE3x4_CIV"
+PROJECT_REVISION = "FastRippleOneS6x2_AII"
+PROJECT_REVISION = "FastRippleOneS6x2_CIV"
 PROJECT_REVISION = "Baseline_AII"
 PROJECT_REVISION = "Baseline_CIV"
 PROJECT_REVISION = "FastRippleMrgE2x8_AII"

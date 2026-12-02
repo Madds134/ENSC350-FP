@@ -49,6 +49,9 @@ set Shifters {
     {MrgS2x8 {ShiftCoreMrg.vhd BarrelShifterMrgS2x8.vhd}}
     {MrgE3x4 {ShiftCoreMrg.vhd BarrelShifterMrgE3x4.vhd}}
     {MrgE2x8 {ShiftCoreMrg.vhd BarrelShifterMrgE2x8.vhd}}
+    {OneS6x2 {ShiftCoreOne.vhd BarrelShifterOneS6x2.vhd}}
+    {OneE3x4 {ShiftCoreOne.vhd BarrelShifterOneE3x4.vhd}}
+    {OneE2x8 {ShiftCoreOne.vhd BarrelShifterOneE2x8.vhd}}
 }
 
 # The {adder, shifter} pairs: one part changes at a time

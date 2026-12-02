@@ -2122,3 +2122,357 @@ TNS   : -302.625
 
 ------------------------------------------------------------
 
+==================== FastRippleOneS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 14:54:33 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 941
+    Total combinational functions : 941
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== FastRippleOneS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 14:54:55 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 941 / 114,480 ( < 1 % )
+    Total combinational functions : 941 / 114,480 ( < 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== FastRippleOneS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -13.570
+TNS   : -869.051
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -12.427
+TNS   : -792.856
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -6.940
+TNS   : -443.805
+
+------------------------------------------------------------
+
+==================== FastRippleOneS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 14:55:17 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 751
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== FastRippleOneS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 14:55:39 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 2 %
+    Combinational ALUTs : 753 / 36,100 ( 2 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== FastRippleOneS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -12.095
+TNS   : -755.404
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.940
+TNS   : -746.690
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.473
+TNS   : -339.642
+
+------------------------------------------------------------
+
+==================== FastRippleOneE3x4_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 14:55:58 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 912
+    Total combinational functions : 912
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== FastRippleOneE3x4_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 14:56:23 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 912 / 114,480 ( < 1 % )
+    Total combinational functions : 912 / 114,480 ( < 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== FastRippleOneE3x4_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -13.693
+TNS   : -863.152
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -12.478
+TNS   : -786.213
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.195
+TNS   : -443.578
+
+------------------------------------------------------------
+
+==================== FastRippleOneE3x4_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 14:56:40 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 584
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== FastRippleOneE3x4_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 14:57:01 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 2 %
+    Combinational ALUTs : 604 / 36,100 ( 2 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== FastRippleOneE3x4_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -11.248
+TNS   : -701.172
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.107
+TNS   : -690.434
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.235
+TNS   : -318.450
+
+------------------------------------------------------------
+
+==================== FastRippleOneE2x8_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 14:57:21 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE2x8_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 926
+    Total combinational functions : 926
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== FastRippleOneE2x8_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 14:57:43 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE2x8_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 926 / 114,480 ( < 1 % )
+    Total combinational functions : 926 / 114,480 ( < 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== FastRippleOneE2x8_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -13.746
+TNS   : -861.824
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -12.516
+TNS   : -783.620
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.012
+TNS   : -437.968
+
+------------------------------------------------------------
+
+==================== FastRippleOneE2x8_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 14:58:01 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE2x8_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 596
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== FastRippleOneE2x8_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 14:58:22 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleOneE2x8_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 2 %
+    Combinational ALUTs : 627 / 36,100 ( 2 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== FastRippleOneE2x8_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -10.836
+TNS   : -679.998
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -10.667
+TNS   : -667.783
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.001
+TNS   : -308.931
+
+------------------------------------------------------------
+
