@@ -41,3 +41,4 @@ Simulation/ModelSim/*_slow.sdo
 Simulation/ModelSim/*_fast.sdo
 Simulation/ModelSim/*.sft
 Simulation/ModelSim/*.xrf
+__pycache__/
