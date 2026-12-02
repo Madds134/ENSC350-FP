@@ -108,7 +108,7 @@ The SRL64 stage 1 has 270 LE and the SRA64 stage 1 has 79. Tracing each SRA64 st
 
 **Sub-mux sharing between neighbouring bits (figure D3 inset):** in SLL64 stage 1 of FastRippleSepS2x8_CIV (191 LE = 64 outputs + 127 helper LUTs), **64 helper LUTs each feed exactly two output bits, i and i+4**. Example: `YStage~110` feeds `YStage[35]` and `YStage[39]`. That is the shared inner 4:1 drawn in D3, and it is why 2×8 costs about 3 LE/bit rather than 5.
 
-- [ ] Technology Map Viewer (Post-Fitting), FastRippleSepS2x8_CIV: show `SRA64|Stages:1:Stage|YStage[40]` with its inputs from `SRL64|Stages:1:Stage|YStage~159` and `~161`.
+- [x] **Technology Map Viewer (Post-Fitting), FastRippleSepS2x8_CIV:** `SRA64|Stages:1:Stage|YStage[40]` is one LCELL_COMB with DATAB = SRL64 `YStage~159`, DATAD = SRL64 `YStage~161` and DATAA = B[1], as the netlist equation says. The same `~161` also drives DATAB of SRA64 `YStage[42]`: one SRL64 LUT serves two SRA64 bits.
 
 ## 8. FastRipple uses the carry chain in every candidate: yes
 
