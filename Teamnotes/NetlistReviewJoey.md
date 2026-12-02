@@ -80,10 +80,26 @@ From the post-fit netlists (identical to the fitter's per-entity report):
 
 - **LogicUnit:** it has **2 LEs** inside the ExU, against 64 standalone. Its xor/or/and/LUI function merges into the FuncClass output-mux LUTs (`Mux#` cells, 313 in FastRippleSepS6x2).
 
-## Still to do: RTL Viewer (GUI)
+## RTL Viewer (what the VHDL describes)
 
-Open `FP.qpf` and pick revision `FastRippleSepS6x2_CIV`, then Tools → Netlist Viewers → RTL Viewer. Check that:
-- [ ] `ExecUnit` shows Add, Logic, Shift and the three output muxes (ShiftFN(0), ShiftFN(1), FuncClass), as in figure D1;
-- [ ] `Shift|Core` shows three ShiftChain instances, plus Prep, Post and the R mux;
-- [ ] a `ShiftChain` shows 6 ShiftStage instances in series (3 for S3x4);
-- [ ] `Adder` (FastRipple) shows adder operator blocks (A + B + Cin, written with `+`), and `Adder` (Ripple) shows the per-bit carry logic from its generate loop.
+Revision `FastRippleSepS6x2_CIV`, Tools → Netlist Viewers → RTL Viewer.
+
+- [x] **`ExecUnit` matches figure D1.**
+  - 64 XOR gates `BB[i]` (B xor AddnSub), plus the `Adder:Add`, `LogicUnit:Logic` and `BarrelShifter:Shift` blocks.
+  - Flags: `Equal0` (S = 0) → Zero, `AltBu~not` (not Cout) → AltBu, and the `AltBInt` XOR (S(63) xor Ovfl) → AltB.
+  - Output muxes in order: ShiftFN(0) → `ArithSll`, ExtWord → `lower`, ShiftFN(1) → `ShiftArith`, then FuncClass → one 4:1 mux per output bit (`Mux0`…`Mux63`).
+  - In every bit except Y(0), the 10/11 data inputs are tied to ground: that is the `0…0 & AltB/AltBu` of slt/sltu.
+  - Quartus splits the ArithSll and `lower` muxes into bit ranges [63..32], [31] and [30..0]; bit 31 also feeds the sign extension.
+- [x] **`ShiftCore:Core` matches figure D2.**
+  - SLL64 (X = A, Fill = 1'h0), SRL64 (X = Xr, Fill = 1'h0) and SRA64 (X = Xr, Fill = Xr(63)).
+  - `ShiftWordPrep` → Xr, the R mux on ShiftFN(0), and `ShiftWordPost` → RightY.
+  - MaskAmt is an AND gate with ExtWord inverted, giving `Amt[5]`; `Amt[4:0]` comes straight from B.
+- [x] **`ShiftChain:SRA64` has 6 ShiftStages in series.** Stage *i* gets `Amt(i-1)` as its 1-bit Sel, and Fill goes to every stage.
+- [x] **`Adder:Add` (FastRipple) is two `+` operators**, as written: `Add0` = A + B (65 bits), `Add1` adds Cin, OUT[64] = Cout and OUT[63:0] = S. Ovfl is the sign-bit logic: two ANDs into an OR, on A(63), B(63) and S(63).
+- [x] **`Adder:Add` (Ripple, revision `RippleSepS6x2_CIV`) is a 64-bit ripple of gates, with no `+` operator.**
+  - Each carry `C[i+1]` is three AND gates into a 3-input OR: the majority function `(A·B) + (A·C) + (B·C)` from `AdderBaseline.vhd`'s generate loop.
+  - Each carry feeds the next, so the view is one long diagonal staircase from Cin to Cout: the 64-carry path that STA reports.
+
+**RTL vs post-fit:**
+- The RTL keeps LogicUnit as its own block; after fitting it is 2 LEs, merged into the FuncClass mux LUTs.
+- The RTL shows SRA64 and SRL64 as separate chains; after fitting, their 4:1 and 8:1 variants share stage-1 LUTs (§5).
