@@ -1,6 +1,6 @@
 # === TSConditionalSumKeepSepS6x2_AII: ConditionalSumKeepSepS6x2_AII.vho + ConditionalSumKeepSepS6x2_AII_vhd.sdo, ExecUnit01.tvs, timing ===
 # vsim -t 1ps -voptargs="+acc" -sdfmax "/TBExecUnit/DUT=ModelSim/ConditionalSumKeepSepS6x2_AII_vhd.sdo" work.TSConditionalSumKeepSepS6x2_AII -gTestVectorFile=ExecUnit01.tvs 
-# Start time: 00:49:06 on Dec 02,2026
+# Start time: 11:23:50 on Dec 02,2026
 # Loading std.standard
 # Loading std.textio(body)
 # Loading ieee.std_logic_1164(body)
@@ -10,8 +10,6 @@
 # Loading arriaii.arriaii_atom_pack(body)
 # Loading arriaii.arriaii_components
 # Loading work.tsconditionalsumkeepseps6x2_aii
-# SDF 2020.1 Compiler 2020.02 Feb 28 2020
-# 
 # Loading work.tbexecunit(test)
 # Loading conditionalsumkeepseps6x2_aii.execunit(structure)
 # ** Warning: (vsim-8713) Suspect default binding for component instance 'DUT'.

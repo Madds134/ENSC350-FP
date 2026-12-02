@@ -12,6 +12,17 @@ do CompileBarrelShifter.do
 vcom -2008 -work work ../SourceCode/Adder.vhd
 vcom -2008 -work work ../SourceCode/AdderBaseline.vhd
 vcom -2008 -work work ../SourceCode/AdderFastRipple.vhd
+vcom -2008 -work work ../SourceCode/ConditionalSumCarry.vhd
+vcom -2008 -work work ../SourceCode/AdderConditionalSum.vhd
+vcom -2008 -work work ../SourceCode/ConditionalSumCarryKeep.vhd
+vcom -2008 -work work ../SourceCode/AdderConditionalSumKeep.vhd
+vcom -2008 -work work ../SourceCode/LookaheadCarryNet.vhd
+vcom -2008 -work work ../SourceCode/AdderBlockLookahead.vhd
+vcom -2008 -work work ../SourceCode/BLAN.vhd
+vcom -2008 -work work ../SourceCode/AdderBrentKung.vhd
+vcom -2008 -work work ../SourceCode/BLANKoggeStone.vhd
+vcom -2008 -work work ../SourceCode/AdderKoggeStone.vhd
+vcom -2008 -work work ../SourceCode/AdderCarrySkip.vhd
 
 # Logic unit
 vcom -2008 -work work ../SourceCode/LogicUnit.vhd
@@ -23,6 +34,12 @@ vcom -2008 -work work ../SourceCode/ExecUnit.vhd
 vcom -2008 -work work TBExecUnit.vhd
 vcom -2008 -work work CfgExecUnitRippleSepS6x2.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitConditionalSumSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitConditionalSumKeepSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitBlockLookaheadSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitBrentKungSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitKoggeStoneSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitCarrySkipSepS6x2.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepS3x4.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepS2x8.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepS842.vhd

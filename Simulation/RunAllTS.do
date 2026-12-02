@@ -17,6 +17,14 @@ do TSKoggeStoneSepS6x2_CIV.do
 do TSKoggeStoneSepS6x2_AII.do
 do TSCarrySkipSepS6x2_CIV.do
 do TSCarrySkipSepS6x2_AII.do
+do TSFastRippleSepS3x4_CIV.do
+do TSFastRippleSepS3x4_AII.do
+do TSFastRippleSepS2x8_CIV.do
+do TSFastRippleSepS2x8_AII.do
+do TSFastRippleSepS842_CIV.do
+do TSFastRippleSepS842_AII.do
+do TSFastRippleSepE3x4_CIV.do
+do TSFastRippleSepE3x4_AII.do
 
 # Worst-case delays of every candidate into ../Documentation/OutputFiles/TimingResults.csv
 source CollectTiming.tcl
