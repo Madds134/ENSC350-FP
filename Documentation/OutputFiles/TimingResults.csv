@@ -1,0 +1,17 @@
+Candidate,Adder,Shifter,FPGA,VectorSet,Measurements,Failures,WorstY_ns,WorstYMeas,WorstFlags_ns,WorstFlagsMeas
+BlockLookaheadSepS6x2_AII,BlockLookahead,SepS6x2,AII,TS,29,0,12.331,9,11.966,1
+BlockLookaheadSepS6x2_CIV,BlockLookahead,SepS6x2,CIV,TS,29,0,15.382,18,15.213,1
+BrentKungSepS6x2_AII,BrentKung,SepS6x2,AII,TS,29,0,12.415,27,12.258,2
+BrentKungSepS6x2_CIV,BrentKung,SepS6x2,CIV,TS,29,0,15.229,9,15.022,1
+CarrySkipSepS6x2_AII,CarrySkip,SepS6x2,AII,TS,29,0,33.054,15,20.728,1
+CarrySkipSepS6x2_CIV,CarrySkip,SepS6x2,CIV,TS,29,0,40.627,15,24.570,2
+ConditionalSumKeepSepS6x2_AII,ConditionalSumKeep,SepS6x2,AII,TS,29,0,13.275,18,13.095,3
+ConditionalSumKeepSepS6x2_CIV,ConditionalSumKeep,SepS6x2,CIV,TS,29,0,16.061,9,15.630,1
+ConditionalSumSepS6x2_AII,ConditionalSum,SepS6x2,AII,TS,29,0,13.290,14,13.002,1
+ConditionalSumSepS6x2_CIV,ConditionalSum,SepS6x2,CIV,TS,29,0,16.674,16,16.533,1
+FastRippleSepS6x2_AII,FastRipple,SepS6x2,AII,TS,29,0,11.821,15,11.013,2
+FastRippleSepS6x2_CIV,FastRipple,SepS6x2,CIV,TS,29,0,15.261,1,14.189,1
+KoggeStoneSepS6x2_AII,KoggeStone,SepS6x2,AII,TS,29,0,12.724,14,12.586,2
+KoggeStoneSepS6x2_CIV,KoggeStone,SepS6x2,CIV,TS,29,0,15.170,16,14.900,1
+RippleSepS6x2_AII,Ripple,SepS6x2,AII,TS,29,0,29.367,12,29.055,2
+RippleSepS6x2_CIV,Ripple,SepS6x2,CIV,TS,29,0,34.954,16,33.777,2

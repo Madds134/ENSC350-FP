@@ -1,12 +1,13 @@
 # CollectTiming.tcl
-# Reads the final line of every timing transcript (TS*.txt) and writes the measured-delay table
+# Reads the end note of every ExecUnit timing transcript (TS*.txt) and writes the measured-delay table
+# ../Documentation/OutputFiles/TimingResults.csv
 # Run from ModelSim (source CollectTiming.tcl) or any Tcl shell; paths are relative to this script
 
 set Here [file dirname [file normalize [info script]]]
 set OutDir [file join $Here .. Documentation OutputFiles]
 file mkdir $OutDir
 
-# Convert a VHDL time image such as "41727 ps" or "41.727 ns" to ns
+# Convert a VHDL time image such as "34660 ps" or "34.66 ns" to ns
 proc ToNs {Value Unit} {
     switch -- $Unit {
         fs { set Ns [expr {$Value / 1.0e6}] }
@@ -20,36 +21,36 @@ proc ToNs {Value Unit} {
 }
 
 set Csv [open [file join $OutDir TimingResults.csv] w]
-puts $Csv "Candidate,Topology,FPGA,N,VectorSet,Measurements,Failures,WorstS_ns,WorstSMeas,WorstStatus_ns,WorstStatusMeas"
+puts $Csv "Candidate,Adder,Shifter,FPGA,VectorSet,Measurements,Failures,WorstY_ns,WorstYMeas,WorstFlags_ns,WorstFlagsMeas"
 
 foreach Transcript [lsort [glob -nocomplain -directory $Here TS*.txt]] {
-    # TS<Candidate>.txt = directed vectors (Adder00*.tvs); TSRandom_<Candidate>.txt = the random set
+    # TS<Candidate>.txt = TS set (ExecUnit01.tvs); TSFull_<Candidate>.txt = the EXU_VECTORS set
     set Name [file rootname [file tail $Transcript]]
-    if {[string match TSRandom_* $Name]} {
-        set VectorSet Random
-        set Rev [string range $Name 9 end]
+    if {[string match TSFull_* $Name]} {
+        set VectorSet Full
+        set Rev [string range $Name 7 end]
     } else {
-        set VectorSet Directed
+        set VectorSet TS
         set Rev [string range $Name 2 end]
     }
-    # Revision name = <Topology>_<FPGA>[_N<width>]; no width suffix means N = 64
-    set Parts [split $Rev _]
-    set Topo  [lindex $Parts 0]
-    set Fpga  [lindex $Parts 1]
-    set Width 64
-    regexp {_N(\d+)$} $Rev -> Width
+    # Revision name = <Adder><Shifter>_<FPGA>[_N<width>]; the shifter names start with "Sep"
+    set Fpga [lindex [split $Rev _] 1]
+    set Adder ""
+    set Shifter ""
+    regexp {^(.+?)(Sep[A-Za-z0-9]+)_} $Rev -> Adder Shifter
+
     set In [open $Transcript r]
     set Text [read $In]
     close $In
 
     # The testbench's last report:
-    # "Simulation Completed: K measurements, F failures | worst S delay=T (meas i) | worst Status delay=T (meas j)"
-    set Pattern {Simulation Completed: (\d+) measurements, (\d+) failures \| worst S delay=([\d.]+) (\w+) \(meas (\d+)\) \| worst Status delay=([\d.]+) (\w+) \(meas (\d+)\)}
-    if {[regexp $Pattern $Text -> Count Fails SVal SUnit SMeas StVal StUnit StMeas]} {
-        puts $Csv [join [list $Rev $Topo $Fpga $Width $VectorSet $Count $Fails [ToNs $SVal $SUnit] $SMeas [ToNs $StVal $StUnit] $StMeas] ,]
+    # "Simulation Completed: K measurements, F failures | worst Y delay=T (meas i) | worst Flags delay=T (meas j)"
+    set Pattern {Simulation Completed: (\d+) measurements, (\d+) failures \| worst Y delay=([\d.]+) (\w+) \(meas (\d+)\) \| worst Flags delay=([\d.]+) (\w+) \(meas (\d+)\)}
+    if {[regexp $Pattern $Text -> Count Fails YVal YUnit YMeas FVal FUnit FMeas]} {
+        puts $Csv [join [list $Rev $Adder $Shifter $Fpga $VectorSet $Count $Fails [ToNs $YVal $YUnit] $YMeas [ToNs $FVal $FUnit] $FMeas] ,]
     } else {
         puts "CollectTiming: no completed run found in [file tail $Transcript]"
-        puts $Csv "$Rev,$Topo,$Fpga,$Width,$VectorSet,,,,,,"
+        puts $Csv "$Rev,$Adder,$Shifter,$Fpga,$VectorSet,,,,,,"
     }
 }
 close $Csv

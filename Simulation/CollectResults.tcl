@@ -1,11 +1,11 @@
 # CollectResults.tcl
 # Reads the Quartus reports of every compiled candidate (read-only: no project, no recompile)
 # and writes the cost table and the merged Quartus summary
-# Run from the project root:
-#   quartus_sh -t CollectResults.tcl         (cost only)
-#   quartus_sh -t CollectResults.tcl -sta    (also STA results: only once the delay predictions are logged)
+# Lives in Simulation/. Run from the project ROOT (it reads output_files/ and writes Documentation/):
+#   quartus_sh -t Simulation/CollectResults.tcl         (cost only)
+#   quartus_sh -t Simulation/CollectResults.tcl -sta    (also STA results: only once the delay predictions are logged)
 
-source Candidates.tcl
+source [file join [file dirname [file normalize [info script]]] Candidates.tcl]
 
 # Command-line arguments (quartus_sh passes them in quartus(args); plain tclsh uses argv)
 if {[info exists quartus(args)]} { set Args $quartus(args) } else { set Args $argv }

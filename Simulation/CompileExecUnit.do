@@ -1,0 +1,29 @@
+# CompileExecUnit.do - compile the ExecUnit, its subsystems and its testbench in dependency order.
+# Run from the Simulation folder (sources are in ../SourceCode).
+# Order: shifter (via CompileBarrelShifter.do), adder entity + architectures, logic unit,
+# ExecUnit, then the testbench, then the configurations LAST (they name the architectures).
+# Adding a candidate: add its adder/shifter architecture file and its Cfg file at the end.
+if {![file exists work]} { vlib work }
+
+# Barrel shifter: package, building blocks, entity, families, variant wrappers
+do CompileBarrelShifter.do
+
+# Adder entity and architectures
+vcom -2008 -work work ../SourceCode/Adder.vhd
+vcom -2008 -work work ../SourceCode/AdderBaseline.vhd
+vcom -2008 -work work ../SourceCode/AdderFastRipple.vhd
+
+# Logic unit
+vcom -2008 -work work ../SourceCode/LogicUnit.vhd
+
+# Top level
+vcom -2008 -work work ../SourceCode/ExecUnit.vhd
+
+# Testbench and configurations
+vcom -2008 -work work TBExecUnit.vhd
+vcom -2008 -work work CfgExecUnitRippleSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitFastRippleSepS6x2.vhd
+vcom -2008 -work work CfgExecUnitFastRippleSepS3x4.vhd
+vcom -2008 -work work CfgExecUnitFastRippleSepS2x8.vhd
+vcom -2008 -work work CfgExecUnitFastRippleSepS842.vhd
+vcom -2008 -work work CfgExecUnitFastRippleSepE3x4.vhd

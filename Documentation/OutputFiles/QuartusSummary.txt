@@ -1,0 +1,944 @@
+==================== RippleSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Tue Dec 01 22:47:41 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,727
+    Total combinational functions : 1,727
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== RippleSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Tue Dec 01 22:48:06 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,727 / 114,480 ( 2 % )
+    Total combinational functions : 1,727 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== RippleSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -33.660
+TNS   : -1588.145
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -30.936
+TNS   : -1454.270
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -16.509
+TNS   : -792.704
+
+------------------------------------------------------------
+
+==================== RippleSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Tue Dec 01 22:34:48 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,531
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== RippleSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Tue Dec 01 22:35:08 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 4 %
+    Combinational ALUTs : 1,531 / 36,100 ( 4 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== RippleSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -28.172
+TNS   : -1338.524
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -28.583
+TNS   : -1340.798
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -11.563
+TNS   : -572.499
+
+------------------------------------------------------------
+
+==================== FastRippleSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:13:01 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,722
+    Total combinational functions : 1,722
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== FastRippleSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:13:36 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,722 / 114,480 ( 2 % )
+    Total combinational functions : 1,722 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== FastRippleSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -14.543
+TNS   : -911.917
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -13.208
+TNS   : -830.039
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.599
+TNS   : -466.104
+
+------------------------------------------------------------
+
+==================== FastRippleSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:13:56 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,465
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== FastRippleSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:14:19 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : FastRippleSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 4 %
+    Combinational ALUTs : 1,465 / 36,100 ( 4 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== FastRippleSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -11.618
+TNS   : -723.586
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.405
+TNS   : -710.865
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.320
+TNS   : -324.818
+
+------------------------------------------------------------
+
+==================== ConditionalSumSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:14:38 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,942
+    Total combinational functions : 1,942
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== ConditionalSumSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:15:06 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,942 / 114,480 ( 2 % )
+    Total combinational functions : 1,942 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== ConditionalSumSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -15.964
+TNS   : -983.531
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -14.476
+TNS   : -895.544
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -8.023
+TNS   : -500.489
+
+------------------------------------------------------------
+
+==================== ConditionalSumSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:15:25 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,711
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== ConditionalSumSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:15:53 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 5 %
+    Combinational ALUTs : 1,719 / 36,100 ( 5 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== ConditionalSumSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -12.766
+TNS   : -794.982
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -12.586
+TNS   : -785.731
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.900
+TNS   : -359.847
+
+------------------------------------------------------------
+
+==================== ConditionalSumKeepSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:16:13 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumKeepSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 2,160
+    Total combinational functions : 2,160
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== ConditionalSumKeepSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:16:39 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumKeepSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 2,160 / 114,480 ( 2 % )
+    Total combinational functions : 2,160 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== ConditionalSumKeepSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -15.094
+TNS   : -935.612
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -13.799
+TNS   : -851.160
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.762
+TNS   : -476.872
+
+------------------------------------------------------------
+
+==================== ConditionalSumKeepSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:16:59 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumKeepSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,915
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== ConditionalSumKeepSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:17:31 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ConditionalSumKeepSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 6 %
+    Combinational ALUTs : 1,917 / 36,100 ( 5 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== ConditionalSumKeepSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -12.781
+TNS   : -800.910
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -12.594
+TNS   : -790.109
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.912
+TNS   : -360.713
+
+------------------------------------------------------------
+
+==================== BlockLookaheadSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:17:59 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BlockLookaheadSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,870
+    Total combinational functions : 1,870
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== BlockLookaheadSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:19:01 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BlockLookaheadSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,870 / 114,480 ( 2 % )
+    Total combinational functions : 1,870 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== BlockLookaheadSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -14.687
+TNS   : -916.197
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -13.386
+TNS   : -834.720
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.536
+TNS   : -468.918
+
+------------------------------------------------------------
+
+==================== BlockLookaheadSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:19:25 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BlockLookaheadSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,696
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== BlockLookaheadSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:19:56 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BlockLookaheadSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 5 %
+    Combinational ALUTs : 1,713 / 36,100 ( 5 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== BlockLookaheadSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -11.878
+TNS   : -760.748
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.664
+TNS   : -747.717
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.517
+TNS   : -345.085
+
+------------------------------------------------------------
+
+==================== BrentKungSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:20:19 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BrentKungSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,962
+    Total combinational functions : 1,962
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== BrentKungSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:20:48 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BrentKungSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,962 / 114,480 ( 2 % )
+    Total combinational functions : 1,962 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== BrentKungSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -14.266
+TNS   : -907.832
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -13.092
+TNS   : -828.870
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.497
+TNS   : -467.473
+
+------------------------------------------------------------
+
+==================== BrentKungSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:21:09 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BrentKungSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,756
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== BrentKungSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:21:35 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : BrentKungSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 5 %
+    Combinational ALUTs : 1,777 / 36,100 ( 5 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== BrentKungSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -11.871
+TNS   : -756.123
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.625
+TNS   : -744.159
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.586
+TNS   : -341.996
+
+------------------------------------------------------------
+
+==================== KoggeStoneSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:21:54 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 2,239
+    Total combinational functions : 2,239
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== KoggeStoneSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:22:26 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 2,239 / 114,480 ( 2 % )
+    Total combinational functions : 2,239 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== KoggeStoneSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -14.636
+TNS   : -920.443
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -13.374
+TNS   : -839.002
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.431
+TNS   : -465.961
+
+------------------------------------------------------------
+
+==================== KoggeStoneSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:22:47 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 2,012
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== KoggeStoneSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:23:21 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 6 %
+    Combinational ALUTs : 2,034 / 36,100 ( 6 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== KoggeStoneSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -12.284
+TNS   : -780.639
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -12.114
+TNS   : -770.046
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.618
+TNS   : -355.899
+
+------------------------------------------------------------
+
+==================== CarrySkipSepS6x2_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:23:41 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : CarrySkipSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,785
+    Total combinational functions : 1,785
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== CarrySkipSepS6x2_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:24:07 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : CarrySkipSepS6x2_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,785 / 114,480 ( 2 % )
+    Total combinational functions : 1,785 / 114,480 ( 2 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== CarrySkipSepS6x2_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -39.416
+TNS   : -1797.140
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -36.400
+TNS   : -1655.109
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -19.266
+TNS   : -891.746
+
+------------------------------------------------------------
+
+==================== CarrySkipSepS6x2_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 00:24:27 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : CarrySkipSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,577
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== CarrySkipSepS6x2_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 00:24:52 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : CarrySkipSepS6x2_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 5 %
+    Combinational ALUTs : 1,577 / 36,100 ( 4 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== CarrySkipSepS6x2_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -34.233
+TNS   : -1537.569
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -34.709
+TNS   : -1547.015
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -14.019
+TNS   : -651.242
+
+------------------------------------------------------------
+

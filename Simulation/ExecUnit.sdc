@@ -1,4 +1,4 @@
-# Adder.sdc
+# ExecUnit.sdc (in Simulation/: the root holds only the Quartus project files)
 # Timing constraints shared by every design candidate since all purely combinational
 
 # Require every input to output settle within 1ns
