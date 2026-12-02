@@ -6,10 +6,16 @@
 
 - Your **LogicUnit** is in the integrated **ExecUnit**, and it passes every legal vector in your `Vectors64.txt`.
 - **ControlUnit is retired.** Its output muxes are now inside ExecUnit, following the L10 p.15 structure.
-- I need three things from you **by Tuesday night**:
-  1. fix the generator bug (slt/sltu with AddnSub=0);
-  2. move the generator and rename its output;
-  3. add a small TS vector set.
+- **Update 2026-12-01:** the directed FS set is done:
+  - the generator is `Simulation/TestVectors/GenExecUnitVectors.py` (it reuses your golden model);
+  - its output is `Simulation/ExecUnit00.tvs`, 63 vectors with full bit coverage;
+  - **FS passes: 63/63**.
+
+  Tasks 3.1 and 3.2 below are done; they stay in this note as the rationale.
+- What I still need from you **by Tuesday night**:
+  1. review `GenExecUnitVectors.py` against the spec, and add anything you think is missing;
+  2. add the small TS vector set (§3.3) to that same script;
+  3. answer the cleanup question (§3.4).
 
 Details are below.
 
@@ -60,18 +66,44 @@ Encodings (checked against the spec):
 
 ## 3. Your tasks
 
-### 3.1 Fix the generator bug: slt/sltu must subtract
+### 3.1 Replace the vector set with a directed set (about 65 vectors)
 
-slt and sltu are compares, so they **always** use AddnSub = 1. Sections **7** (exhaustive control combinations) and **8** (random) currently emit FuncClass `10`/`11` with AddnSub = `0`. With the adder adding, AltB/AltBu (and therefore Y) are meaningless, so a correct ExU "fails" them.
+**Decision:** we're switching from 6,733 vectors to a **directed set**, like last year's FP (which used 50). Every category has a reason, so the report can justify the count. The current `Vectors64.txt` stays a **local stress test only**: run it once, don't ship it.
 
-- That's **313 illegal vectors**, and **158 of them fail** on a correct ExU. All 6,420 legal vectors pass.
-- Fix: in sections 7 and 8, when `fc >= 2`, either force `add_sub = 1` or skip the combination.
-- Your golden model is fine. It computes the flags from A vs B, which matches what the adder gives when subtracting.
+**Why so few:** each unit is already verified exhaustively on its own:
+- the adder by the DP2 vectors;
+- the shifter by `TBBarrelShifter`, which runs every amount for all 6 ops (12,288 checks).
 
-Self-check after regenerating (it should print 0):
+So the ExU vectors only need to prove **integration**:
+- every op reaches Y through the right mux path;
+- word ops sign-extend;
+- the flags are right;
+- every output bit takes both values.
+
+**Keep your golden model.** It agrees with the design on every legal vector. Only the choice of vectors changes. Remove sections 2, 3, 6, 7 and 8, and add these instead:
+
+| # | Category | Count | Vectors (A, B) |
+|---|---|---|---|
+| 1 | Spec example | 1 | The LUI line from spec p.3 (keep your section 1) |
+| 2 | add (AddnSub=0) | 6 | `0+0`; `F…F + 1` (full carry, Cout); `7F…F + 1` (overflow); `80…0 + 80…0` (overflow + Cout); `F…F + F…F`; `5555… + AAAA…` (all ones, no carry) |
+| 3 | sub / branch (AddnSub=1) | 5 | `5 − 5` (Zero); `0 − 1` (full borrow); `80…0 − 1` (overflow); `7F…F − F…F` (overflow); `1 − 2` |
+| 4 | addw / subw (ExtWord=1) | 5 | `7FFFFFFF + 1` → `FFFFFFFF80000000`; junk upper A: `FFFFFFFF00000001 + 1` → `2`; `FFFFFFFF + 1` → `0`; `0 − 1`; `80000000 − 1` → `7FFFFFFF` |
+| 5 | Logic | 7 | 2 LUI (one negative, one positive sign-extended immediate, e.g. `FFFFFFFFFFFFF000`, `000000007FFFF000`); xor/or/and with A=`CCCC…`, B=`AAAA…` (all four (a,b) combinations at every bit, i.e. the full truth table in one vector); and/or with `F…F`/`0` for bit coverage |
+| 6 | sll / srl / sra | 12 | A=`8000000000000001`, amounts 0, 1, 32, 63. Put junk in B's upper bits (e.g. `FFFFFFFFFFFFFF00` + amount) on a few of them, to test the mask |
+| 7 | sllw / srlw / sraw | 10 | A=`DEADBEEF80000001` (junk upper half), amounts 0, 1, 31; plus one with B=`…21` (shift 33, which the word op masks to 1) |
+| 8 | **slt / sltu** (AddnSub=**1**) | 14 | 7 pairs × both ops: equal; `80…0` vs `7F…F` (slt=1, sltu=0); `7F…F` vs `80…0`; `F…F` vs `0`; `0` vs `F…F`; `1` vs `2`; `2` vs `1` |
+| 9 | Don't-care control bits | 3 | A shift with LogicFN/AddnSub set; a logic op with ShiftFN set; slt with LogicFN/ShiftFN set. Y must not change |
+
+**Rules:**
+- slt/sltu **always** use AddnSub = 1. Your current sections 7 and 8 emit them with AddnSub = 0: 313 illegal vectors, 158 of which "fail" on a correct ExU.
+- **Bit coverage check:** after generating, the script must confirm that every bit of Y, and each flag (on AddnSub = 1 lines), is 0 somewhere and 1 somewhere, then print the result. If a bit is missing, add a vector. This is our evidence for the spec's "each output bit rises and falls" requirement.
+- Put a comment in the script above each category, saying what it targets. That rationale goes straight into the report.
+
+Self-check (both should print 0):
 
 ```bash
-awk '$3 ~ /^1/ && $6 == "0"' ExecUnit00.tvs | wc -l
+awk '$3 ~ /^1/ && $6 == "0"' ExecUnit00.tvs | wc -l     # slt/sltu with AddnSub=0
+awk 'NF != 9' ExecUnit00.tvs | wc -l                     # malformed lines
 ```
 
 ### 3.2 Move the generator and rename its output
@@ -84,7 +116,7 @@ awk '$3 ~ /^1/ && $6 == "0"' ExecUnit00.tvs | wc -l
 
 ### 3.3 Add a TS vector set: `ExecUnit01.tvs`
 
-Timing simulation is slow, so it needs a **small** set (about 50–100 vectors) that hits the **critical paths**, not broad coverage. Write it from the same script, using the same golden model. Suggested content:
+Timing simulation is slow, so it needs a **small** set (about 20–30 vectors) that hits the **critical paths**, not broad coverage. Add it to `GenExecUnitVectors.py`: reuse `vec()` / `golden_model`, and write `ExecUnit01.tvs` next to `ExecUnit00.tvs`. Many of these can be reused from the directed set. Suggested content:
 
 | Path | Example vectors |
 |---|---|

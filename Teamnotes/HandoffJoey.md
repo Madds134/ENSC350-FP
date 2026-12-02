@@ -1,0 +1,153 @@
+# Handoff: FP state, and your tasks (diagrams, netlist review, report deliverables)
+
+**From:** Madden · **Date:** 2026-12-02 · **Demo:** Thu 2026-12-03 (all three of us must be there)
+
+## TL;DR
+
+- The **ExecUnit works and is measured**:
+  - functional simulation (FS) passes;
+  - 16 design candidates are synthesised on Cyclone IV (C4) and Arria II (A2);
+  - timing simulation (TS) passes on all 16, and TS agrees with STA.
+
+  A shifter sweep (8 more candidates) is running now.
+- **Lab prep for the demo is a group job.** We'll do it together on the lab PC (the ILA handout asks for it at least 24 h before).
+- **Your tasks** (details in §4):
+  1. **Diagrams** for the demo and the report: the ExU, the shifter variants, the FS/TS flow.
+  2. **The RTL and post-fit netlist review** (spec p. 8): confirm the designs have the intended structure.
+  3. **Source-code PDF appendices** (spec deliverable 5).
+  4. **Your activity log**, FP worksheet, kept up to date (the handout requires it, and it's checked).
+  5. **Study for your individual demo questions** (§5): everyone gets asked, so you need to know the design.
+- Later, once the files are frozen after the lab: the **FileList PDF** and a **summary-report draft**.
+
+---
+
+## 1. What the ExecUnit is
+
+The RV64I execution unit: combinational, 64-bit. It's made of three subsystems plus the output muxes, following L10 p. 15.
+
+| Block | File | What it does |
+|---|---|---|
+| Adder | `SourceCode/Adder*.vhd` (8 architectures, from DP2) | A + B, or A − B (B xor AddnSub, Cin = AddnSub) |
+| LogicUnit | `SourceCode/LogicUnit.vhd` | LUI (pass B), xor, or, and |
+| BarrelShifter | `SourceCode/BarrelShifter*.vhd`, `Shift*.vhd` | sll / srl / sra, plus the 32-bit word versions |
+| Flags + output muxes | `SourceCode/ExecUnit.vhd` | Zero, AltB (signed A < B), AltBu (unsigned A < B); the W sign-extend; the FuncClass mux |
+
+**Encodings:**
+- FuncClass: 00 shift/arith, 01 logic, 10 slt, 11 sltu.
+- LogicFN: 00 LUI, 01 xor, 10 or, 11 and.
+- ShiftFN: 00 add/sub, 01 sll, 10 srl, 11 sra.
+- The flags are only checked when AddnSub = 1.
+
+**The shifter:**
+- Three separate chains (sll, srl, sra), each a row of mux **stages**. A `keep` attribute stops Quartus merging the stages.
+- Variant names: **Sep** + **S/E** + **stages**.
+  - **S = SWP:** for srlw/sraw, swap the 32-bit words so the word sits on top. This is L10's design.
+  - **E = EXT:** instead, overwrite the upper word with the fill bit. This is our variant; it's equivalent for shift amounts ≤ 31.
+  - **6x2** = six 2:1 stages, **3x4** = three 4:1, **2x8** = two 8:1, **842** = one 8:1 + one 4:1 + one 2:1.
+
+**Candidate names:** `<Adder><Shifter>_<FPGA>`, e.g. `RippleSepS6x2_CIV` (the baseline) or `FastRippleSepE3x4_AII`.
+
+## 2. Key results so far (Slow 85C STA; full tables in `Documentation/OutputFiles/CostResults.csv` and `TimingResults.csv`)
+
+| Candidate | C4 LE | C4 delay | A2 ALUT / ALM | A2 delay |
+|---|---|---|---|---|
+| Ripple + SepS6x2 (**baseline**) | 1,727 | 34.66 ns | 1,531 / 827 | 29.17 ns (29.58 at Slow 0C) |
+| **FastRipple** + SepS6x2 | 1,722 | 15.54 ns | 1,465 / 885 | 12.62 ns |
+| ConditionalSum, ConditionalSumKeep, BlockLookahead, BrentKung, KoggeStone + SepS6x2 | 1,870–2,239 | 15.3–17.0 ns | 1,713–2,034 | 12.9–13.8 ns |
+| CarrySkip + SepS6x2 | 1,785 | 40.42 ns | 1,577 / 891 | 35.23 ns |
+
+**The story, in five points:**
+1. **The shifter is ~75 % of the cost.** It's identical in every adder-sweep candidate (1,251 LE).
+2. **With Ripple, the 64-bit carry chain is the critical path:** AddnSub → carry → slt → Y[0], 65 LUTs.
+3. **With a fast adder, the ExU becomes shifter-limited:**
+   - all fast adders land at about 15.5 ns (C4) / 12.7 ns (A2);
+   - a fancier adder only adds cost;
+   - **FastRipple (the carry chain) is the cheapest and fastest.**
+4. **Routing is more than half of every delay.**
+   - The ExU's Ripple path is 7 ns faster than DP2's standalone Ripple with the same 65 LUTs, because the fitter placed the chain more compactly.
+   - Placement adds about ±20 % noise.
+5. **TS agrees with STA within 0.6 ns** for every candidate (CarrySkip A2: 2.7 ns). Two problems were found and fixed along the way:
+   - the TB's StableTime had to go from 20 to 60 ns: in slt, the outputs sit quiet while the carry ripples internally;
+   - CarrySkip's worst case is a full propagate with **carry-in 0** (A + ~A). A 300-vector probe found it, and it was added to the TS set.
+
+**Shifter sweep (running now):** FastRipple with S3x4, S2x8, S842 and E3x4.
+- Prediction: it changes **cost, not delay**.
+- On C4, any arrangement needs 6 LUT levels (6 shift-amount bits, one per LUT4 level).
+- On A2, 3x4 halves the chain ALUTs, and the ExU becomes adder-limited.
+
+## 3. How to run things (ModelSim, from `Simulation/`)
+
+| What | Command | Expected |
+|---|---|---|
+| FS of the baseline ExU | `do FSExecUnitRippleSepS6x2.do` | 63 measurements, 0 failures |
+| FS of a FastRipple ExU | `do FSExecUnitFastRippleSepE3x4.do` (etc.) | 63/0 |
+| FS of a shifter alone | `do FSBarrelShifterSepS3x4.do` (etc.) | 12,288 checks, 0 errors |
+| TS scripts, generated | `source MakeTS.tcl` | one `TS<Candidate>.vhd` + `.do` per compiled candidate |
+| TS of one candidate | `do TSRippleSepS6x2_CIV.do` | 29/0, worst Y ≈ 35 ns, with waves |
+| TS of all candidates | `do RunAllTS.do` | writes `Documentation/OutputFiles/TimingResults.csv` |
+
+Synthesis (PowerShell, from the FP root, Quartus GUI closed):
+```
+& "C:\intelFPGA_lite\20.1\quartus\bin64\quartus_sh.exe" -t Simulation/SynthAll.tcl RippleSepS6x2_CIV
+```
+
+---
+
+## 4. Your tasks
+
+### 4.1 Diagrams (priority: needed for the demo and the report)
+**Draw them yourself.** The guidelines forbid netlist-viewer and wave-window screenshots in the report. draw.io is fine, as in DP2.
+
+| # | Diagram | Must show |
+|---|---|---|
+| D1 | **ExU block diagram** | A, B in; Adder (B xor AddnSub, Cin = AddnSub); LogicUnit; BarrelShifter (SllY, RightY); flags (Zero = NOR of S, AltB = S63 xor Ovfl, AltBu = not Cout); then the output path: ShiftFN(0) mux (S vs SllY) → W sign-extend (`Lower`) → ShiftFN(1) mux (vs RightY) → FuncClass mux (shift/arith, logic, slt = AltB, sltu = AltBu). Base it on `SourceCode/ExecUnit.vhd`, signal names included |
+| D2 | **Shifter structure** | MaskAmt → WordPrep → three chains (SLL64 on A; SRL64 and SRA64 on Xr, the SRA fill = Xr(63)) → the srl/sra select → WordPost → SllY / RightY. From `ShiftCoreSep.vhd` |
+| D3 | **Stage variants** | One chain drawn as 6×2:1, 3×4:1, 2×8:1 and 8-4-2, with which shift-amount bits each stage uses (3x4: bits 1:0, 3:2, 5:4) and how far it moves (D = 1, 4, 16). From `ShiftChain.vhd` / `ShiftStage.vhd` |
+| D4 | **SWP vs EXT** | The srlw/sraw word handling side by side: SWP swaps the halves (the word on top, fill from bit 63); EXT overwrites the upper half with the fill bit. Use the worked example: sraw by 1 on `DEADBEEF_80000001` → `FFFFFFFF_C0000000` |
+| D5 | **Critical paths** | The baseline: AddnSub → 64 carry LUTs → slt logic → Y[0] (65 LUTs). The shifter path: input → prep → 6 stages → post → output muxes (about 12 LUTs). A simple chain of boxes with LUT counts is enough |
+| D6 | **Script flow** | `SynthAll.tcl` → Quartus → `output_files/` + `Simulation/ModelSim/*.vho/.sdo` → `CollectResults.tcl` → `CostResults.csv`; `GenExecUnitVectors.py` → `ExecUnit00/01.tvs`; `FS*.do` → `CompileExecUnit.do` → `TBExecUnit` + configuration; `MakeTS.tcl` → `TS*.vhd/.do` → `RunAllTS.do` → `CollectTiming.tcl` → `TimingResults.csv` |
+
+Put the source `.drawio` files and exported PNG/PDFs in `Documentation/Images/`, named after what they show (e.g. `ExecUnitBlock.png`).
+
+### 4.2 RTL and post-fit netlist review (spec p. 8: "ensure your VHDL coding methods produced the desired topological features")
+In Quartus, open `FP.qpf`, pick a revision, then use Tools → Netlist Viewers → **RTL Viewer** (what the VHDL describes) and **Technology Map Viewer (Post-Fitting)** (what got built). **Take notes; no screenshots go in the report.** Check:
+1. **Shift stages survived** (`keep`): in Fitter → Resource Utilization by Entity, every `ShiftStage` has 64 LE (6x2). Note any variant where the counts differ.
+2. **FastRipple uses the carry chain:** its adder LEs/ALMs are in **arithmetic mode** (Fitter report, "logic elements by mode").
+3. **CarrySkip's skip logic exists:** the block-propagate AND and the skip mux on each 4-bit block's carry.
+4. **The baseline's critical path:** in the Timing Analyzer (Report Timing, Full path), follow AddnSub → Y[0] and count the LUTs (expect 65).
+5. **The shifter-sweep variants:** count the LEs per stage for 3x4 / 2x8 / 842 once they're compiled, and compare with the predictions (C4: 4:1 = 2 LE per bit, 8:1 ≈ 5).
+
+Write the findings in `Teamnotes/NetlistReviewJoey.md` (a short list: what you checked, what you saw, which revision).
+
+### 4.3 Source-code PDF appendices (deliverable 5)
+- Every original source file (`SourceCode/*.vhd`, `Simulation/TB*.vhd`, the configurations, the `.do`/`.tcl` scripts, `GenExecUnitVectors.py`) as a PDF listing **with syntax highlighting**, in `Documentation/`, next to the report.
+- Use what we did in DP2. Wait until after the lab prep (Wednesday) for the final versions, but you can set up the tooling now.
+
+### 4.4 Activity log
+- `Documentation/ProjectLog-G06-4847-350-1267.xlsx`, **FP worksheet**.
+- Entries of 0.5–2 h, with start and end times and specific verbs ("drew D1 ExU block diagram from ExecUnit.vhd", not "worked on project").
+- DP1's comment on this log was "generic comments… 17 hr continuously", so please be specific this time.
+
+### 4.5 Later (after the files are frozen)
+- **FileList PDF** (`FP-FileList-G06-350-1267.pdf`): a one-page table mapping folders → files, with a short description each.
+- **Summary report draft** (`FP-Summary-G06-350-1267.pdf`): a business letter, max 2 pages, "a minor update of the DP2 summary". No cover page or table of contents.
+
+---
+
+## 5. Prepare for your individual demo questions
+The demo is 25 min of code review, 15 min of live synthesis + FS + TS from scripts, and 20 min of individual questions. Be able to answer these out loud:
+
+1. Walk through `ExecUnit.vhd`: which mux selects what, and why are slt/sltu just AltB/AltBu?
+2. How does the TB measure delay? ('X' on the inputs for 100 ns → apply at T0 → wait 60 ns of output quiet → delay = T0 to the **last** output change, using `'last_event`.)
+3. Why put 'X' on the inputs before each vector? (Every output then makes a real transition, so every delay is visible.)
+4. FS shows 0 ps delays: why? (RTL has no delays; only the netlist + `.sdo` has them.)
+5. What are the `.vho` and `.sdo`? (The post-fit VHDL netlist, and the SDF delay file for every cell and wire.)
+6. Why use configurations? (They bind the TB's DUT to the RTL or the netlist without editing the TB.)
+7. What does `ExecUnit.sdc` do? (A 1 ns max delay on every input → output path. Every path fails on purpose, so delay = 1 ns − slack, and the fitter optimises for speed.)
+8. What's the critical path, and why does it change with a fast adder? (§2 points 2–3.)
+9. How were the TS vectors chosen? (Each targets an STA path: A = B in slt/sub for a full carry ripple, A + ~A for a ripple with carry-in 0, shift amount 63 for every stage.)
+10. Why is the shifter so expensive? (3 chains × 6 stages × 64 bits = 1,152 mux LUTs, and `keep` stops merging.)
+
+Ask me anything that's unclear. Everything here comes from the files in the repo.
+
+**From:** Madden
