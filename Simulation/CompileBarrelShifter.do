@@ -19,6 +19,7 @@ vcom -2008 -work work ../SourceCode/ShiftCore.vhd
 
 # Family architectures (of ShiftCore)
 vcom -2008 -work work ../SourceCode/ShiftCoreSep.vhd
+vcom -2008 -work work ../SourceCode/ShiftCoreMrg.vhd
 
 # Variant wrappers (architectures of BarrelShifter)
 vcom -2008 -work work ../SourceCode/BarrelShifterSepS6x2.vhd
@@ -26,6 +27,11 @@ vcom -2008 -work work ../SourceCode/BarrelShifterSepS3x4.vhd
 vcom -2008 -work work ../SourceCode/BarrelShifterSepS2x8.vhd
 vcom -2008 -work work ../SourceCode/BarrelShifterSepS842.vhd
 vcom -2008 -work work ../SourceCode/BarrelShifterSepE3x4.vhd
+vcom -2008 -work work ../SourceCode/BarrelShifterMrgS6x2.vhd
+vcom -2008 -work work ../SourceCode/BarrelShifterMrgS3x4.vhd
+vcom -2008 -work work ../SourceCode/BarrelShifterMrgS2x8.vhd
+vcom -2008 -work work ../SourceCode/BarrelShifterMrgE3x4.vhd
+vcom -2008 -work work ../SourceCode/BarrelShifterMrgE2x8.vhd
 
 # Testbench and configurations
 vcom -2008 -work work TBBarrelShifter.vhd
@@ -34,3 +40,8 @@ vcom -2008 -work work CfgBarrelShifterSepS3x4.vhd
 vcom -2008 -work work CfgBarrelShifterSepS2x8.vhd
 vcom -2008 -work work CfgBarrelShifterSepS842.vhd
 vcom -2008 -work work CfgBarrelShifterSepE3x4.vhd
+vcom -2008 -work work CfgBarrelShifterMrgS6x2.vhd
+vcom -2008 -work work CfgBarrelShifterMrgS3x4.vhd
+vcom -2008 -work work CfgBarrelShifterMrgS2x8.vhd
+vcom -2008 -work work CfgBarrelShifterMrgE3x4.vhd
+vcom -2008 -work work CfgBarrelShifterMrgE2x8.vhd

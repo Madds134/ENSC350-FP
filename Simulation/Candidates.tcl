@@ -44,6 +44,11 @@ set Shifters {
     {SepS2x8 {ShiftCoreSep.vhd BarrelShifterSepS2x8.vhd}}
     {SepS842 {ShiftCoreSep.vhd BarrelShifterSepS842.vhd}}
     {SepE3x4 {ShiftCoreSep.vhd BarrelShifterSepE3x4.vhd}}
+    {MrgS6x2 {ShiftCoreMrg.vhd BarrelShifterMrgS6x2.vhd}}
+    {MrgS3x4 {ShiftCoreMrg.vhd BarrelShifterMrgS3x4.vhd}}
+    {MrgS2x8 {ShiftCoreMrg.vhd BarrelShifterMrgS2x8.vhd}}
+    {MrgE3x4 {ShiftCoreMrg.vhd BarrelShifterMrgE3x4.vhd}}
+    {MrgE2x8 {ShiftCoreMrg.vhd BarrelShifterMrgE2x8.vhd}}
 }
 
 # The {adder, shifter} pairs: one part changes at a time
@@ -57,8 +62,20 @@ foreach S [lrange $Shifters 1 end] {
     lappend Pairs [list [lsearch -inline -index 0 $Adders FastRipple] $S]
 }
 
-# Build the candidate list: each entry is {Revision Family Device Voltage Files}
+# Build the candidate list: each entry is {Revision Family Device Voltage Files Top}
+# Top is the top-level entity: ExecUnit for every design candidate.
 set Candidates {}
+
+# The baseline device (spec task 2): the 64-bit structural ripple adder on its own, top entity Adder.
+# Not a design candidate; it normalises cost and calibrates the LUT delay (task 5). Built on both
+# FPGAs so the LUT-delay bound can be estimated for Cyclone IV and Arria II.
+foreach F $FPGAs {
+    lassign $F Suffix Family Device Voltage
+    set Rev Baseline_${Suffix}
+    if {$N != 64} { append Rev _N$N }
+    lappend Candidates [list $Rev $Family $Device $Voltage {Adder.vhd AdderBaseline.vhd} Adder]
+}
+
 foreach P $Pairs {
     lassign $P A S
     lassign $A Adder AdderFiles
@@ -69,6 +86,6 @@ foreach P $Pairs {
         if {$N != 64} { append Rev _N$N }
         # Dependency order: common building blocks first, then the architectures, ExecUnit last
         set Files [concat [lrange $CommonFiles 0 end-1] $AdderFiles $ShifterFiles [lindex $CommonFiles end]]
-        lappend Candidates [list $Rev $Family $Device $Voltage $Files]
+        lappend Candidates [list $Rev $Family $Device $Voltage $Files ExecUnit]
     }
 }

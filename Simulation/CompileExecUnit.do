@@ -44,3 +44,8 @@ vcom -2008 -work work CfgExecUnitFastRippleSepS3x4.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepS2x8.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepS842.vhd
 vcom -2008 -work work CfgExecUnitFastRippleSepE3x4.vhd
+vcom -2008 -work work CfgExecUnitFastRippleMrgS6x2.vhd
+vcom -2008 -work work CfgExecUnitFastRippleMrgS3x4.vhd
+vcom -2008 -work work CfgExecUnitFastRippleMrgS2x8.vhd
+vcom -2008 -work work CfgExecUnitFastRippleMrgE3x4.vhd
+vcom -2008 -work work CfgExecUnitFastRippleMrgE2x8.vhd

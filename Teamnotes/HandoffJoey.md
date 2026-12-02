@@ -2,6 +2,55 @@
 
 **From:** Madden · **Date:** 2026-12-02 · **Demo:** Thu 2026-12-03 (all three of us must be there)
 
+## Update 2026-12-02 (afternoon): shifter sweep and the Mrg family are done
+
+**34 candidates** are now synthesised, and all pass FS and TS. The full numbers are in `Documentation/OutputFiles/CostResults.csv` (cost + STA) and `TimingResults.csv` (TS).
+
+**New shifter family: Mrg** (`SourceCode/ShiftCoreMrg.vhd`).
+- srl and sra share **one** right chain: Fill = ShiftFN(0) and Xr(63), so '0' for srl and the sign bit for sra.
+- That's 2 chains instead of 3, and no srl/sra select mux. It covers the spec's "combining logical shift operations into a single barrel shifter".
+
+**Shifter variations so far (10)**, all with the FastRipple adder:
+- Sep: S6x2, S3x4, S2x8, S842, E3x4;
+- Mrg: S6x2, S3x4, S2x8, E3x4, E2x8.
+
+| FastRipple + | C4 LE | C4 ns | A2 ALUT / ALM | A2 ns |
+|---|---|---|---|---|
+| SepS6x2 | 1,722 | 15.54 | 1,465 / 885 | 12.62 |
+| SepS3x4 | 1,608 | 14.77 | 973 / 741 | 11.86 |
+| SepS2x8 | 1,522 | 14.91 | 1,041 / 708 | 11.86 |
+| SepS842 | 1,589 | 14.87 | 1,058 / 748 | 12.07 |
+| SepE3x4 | 1,515 | 14.00 | 893 / 680 | 11.62 |
+| MrgS6x2 | 1,268 | 14.19 | 1,069 / 629 | 12.23 |
+| MrgS3x4 | 1,238 | 14.44 | 768 / 579 | 11.83 |
+| MrgS2x8 | 1,238 | 15.05 | 857 / 595 | 11.59 |
+| **MrgE3x4** | 1,212 | **13.59** | **711 / 547** | 11.92 |
+| MrgE2x8 | **1,188** | 14.40 | 845 / 577 | **11.54** |
+
+**Findings to know for the demo:**
+1. **The shifter sweep changed cost, not delay.** With FastRipple, the adder and shifter paths are tied (within about 0.5 ns), so every candidate lands at 13.6–15.5 ns (C4) and 11.5–12.6 ns (A2). Differences under about 1.5 ns are placement noise.
+   - On C4, every stage mix has about 6 LUT levels (6 shift-amount bits; a LUT4 mux resolves 1 select bit per level).
+   - On A2, a 4:1 mux fits one 6-input ALUT, so 3x4 cuts the shifter path from 9 to 7 LUTs.
+2. **Wider stages were cheaper than a per-bit count predicts** (2x8 on C4: 1,522 vs about 2,490 predicted).
+   - Neighbouring bits' 8:1 muxes overlap (bit i picks from X(i…i−7)), so Quartus builds the inner 2:1/4:1 levels once and shares them. `keep` only protects the stage outputs.
+   - It even shares across the SRL and SRA chains: the SRA stage 1 shrank to 65–79 LE.
+3. **EXT is cheaper than SWP** (about −90 LE on C4), at no delay cost.
+4. **Mrg is 16–26 % cheaper than Sep** (C4 LE) at the same delay.
+
+**Final topologies (spec p. 5: speed, complexity, balanced):**
+- **Balanced:** FastRipple + **MrgE3x4**, the best cost × delay on both FPGAs. Against the original Ripple + SepS6x2 it's 30 % cheaper and 2.55× faster on C4, and 34 % cheaper and 2.5× faster on A2.
+- **Cost:** FastRipple + **MrgE2x8** on C4 (1,188 LE); FastRipple + MrgE3x4 on A2.
+- **Speed:** FastRipple is the speed choice (from the adder sweep). Once it's used, the shifter choice doesn't change speed beyond the noise.
+
+**Changes to your tasks:**
+- **D2 (shifter structure):** show **both families** side by side: Sep (3 chains plus an srl/sra select mux) and Mrg (2 chains; the Fill AND gate in front of the right chain).
+- **D3 (stage variants):** add a small note or inset on **sub-mux sharing** in an 8:1 stage: two neighbouring bits sharing an inner 4:1.
+- **Netlist review, extra items:**
+  - (6) Mrg has exactly two `ShiftChain` instances (SLL64, SR64), and the Fill AND has been absorbed;
+  - (7) in FastRippleSepS2x8_CIV, look at the SRL vs SRA stage-1 sizes (270 vs 79 LE) and find the shared nodes in the Technology Map Viewer;
+  - (8) FastRipple's adder is in arithmetic mode (the carry chain) in every FastRipple candidate.
+- Possibly one more shifter family (**One**: sll on the same chain by bit reversal), if we get to it. I'll tell you.
+
 ## TL;DR
 
 - The **ExecUnit works and is measured**:

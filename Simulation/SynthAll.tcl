@@ -26,16 +26,17 @@ foreach W $Wanted {
 }
 set Failed {}
 
-# Open the project, creating it on the first run (its first revision is the baseline candidate)
-set Baseline [lindex $Candidates 0 0]
+# Open the project, creating it on the first run. Its home revision (what double-clicking FP.qpf
+# opens) is the first ExecUnit candidate, Ripple + SepS6x2 on Cyclone IV
+set Home [lindex [lsearch -inline -index 5 $Candidates ExecUnit] 0]
 if {[project_exists FP]} {
-    project_open FP -revision $Baseline
+    project_open FP -revision $Home
 } else {
-    project_new FP -revision $Baseline
+    project_new FP -revision $Home
 }
 
 foreach C $Candidates {
-    lassign $C Rev Family Device Voltage Files
+    lassign $C Rev Family Device Voltage Files Top
     if {[llength $Wanted] > 0 && [lsearch -exact $Wanted $Rev] < 0} { continue }
     post_message "==================== $Rev ($Device) ===================="
 
@@ -49,8 +50,8 @@ foreach C $Candidates {
     set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
     set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
 
-    # Design: VHDL-2008, top entity ExecUnit at width N
-    set_global_assignment -name TOP_LEVEL_ENTITY ExecUnit
+    # Design: VHDL-2008, top entity (ExecUnit, or Adder for the baseline device) at width N
+    set_global_assignment -name TOP_LEVEL_ENTITY $Top
     set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
     set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
     set_parameter -name N $N
@@ -78,8 +79,8 @@ foreach C $Candidates {
     }
 }
 
-# Leave the project on the baseline revision
-set_current_revision $Baseline
+# Leave the project on the home revision
+set_current_revision $Home
 project_close
 
 # Cost table + merged summary from the reports (CollectResults.tcl -sta adds the STA delays)

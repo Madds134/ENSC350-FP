@@ -33,8 +33,10 @@ set RunAll "# $RunAllName\n# Timing simulation of every ExecUnit candidate with 
 set Count 0
 
 foreach C $Candidates {
-    lassign $C Rev Family Device
-    # Only candidates that have been compiled (their netlist exists)
+    lassign $C Rev Family Device Voltage Files Top
+    # Only ExecUnit candidates (TBExecUnit cannot drive the standalone baseline Adder),
+    # and only those that have been compiled (their netlist exists)
+    if {$Top ne "ExecUnit"} { continue }
     if {![file exists [file join $Here ModelSim $Rev.vho]]} { continue }
     incr Count
 

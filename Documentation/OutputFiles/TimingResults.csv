@@ -9,6 +9,16 @@ ConditionalSumKeepSepS6x2_AII,ConditionalSumKeep,SepS6x2,AII,TS,29,0,13.275,18,1
 ConditionalSumKeepSepS6x2_CIV,ConditionalSumKeep,SepS6x2,CIV,TS,29,0,16.061,9,15.630,1
 ConditionalSumSepS6x2_AII,ConditionalSum,SepS6x2,AII,TS,29,0,13.290,14,13.002,1
 ConditionalSumSepS6x2_CIV,ConditionalSum,SepS6x2,CIV,TS,29,0,16.674,16,16.533,1
+FastRippleMrgE2x8_AII,,,AII,TS,29,0,10.997,18,10.677,2
+FastRippleMrgE2x8_CIV,,,CIV,TS,29,0,14.494,1,14.299,1
+FastRippleMrgE3x4_AII,,,AII,TS,29,0,11.582,18,11.117,2
+FastRippleMrgE3x4_CIV,,,CIV,TS,29,0,13.299,17,12.932,1
+FastRippleMrgS2x8_AII,,,AII,TS,29,0,11.044,27,10.407,2
+FastRippleMrgS2x8_CIV,,,CIV,TS,29,0,15.164,9,14.503,1
+FastRippleMrgS3x4_AII,,,AII,TS,29,0,11.139,16,11.265,2
+FastRippleMrgS3x4_CIV,,,CIV,TS,29,0,14.435,9,13.729,1
+FastRippleMrgS6x2_AII,,,AII,TS,29,0,11.661,16,10.866,2
+FastRippleMrgS6x2_CIV,,,CIV,TS,29,0,14.284,24,13.439,3
 FastRippleSepE3x4_AII,FastRipple,SepE3x4,AII,TS,29,0,11.175,13,10.836,2
 FastRippleSepE3x4_CIV,FastRipple,SepE3x4,CIV,TS,29,0,14.053,9,13.879,1
 FastRippleSepS2x8_AII,FastRipple,SepS2x8,AII,TS,29,0,11.309,18,10.815,2
