@@ -27,8 +27,8 @@ foreach W $Wanted {
 set Failed {}
 
 # Open the project, creating it on the first run. Its home revision (what double-clicking FP.qpf
-# opens) is the first ExecUnit candidate, Ripple + SepS6x2 on Cyclone IV
-set Home [lindex [lsearch -inline -index 5 $Candidates ExecUnit] 0]
+# opens) is the first ExecUnit candidate at N = 64, Ripple + SepS6x2 on Cyclone IV (also during the N-sweep)
+set Home [regsub {_N[0-9]+$} [lindex [lsearch -inline -index 5 $Candidates ExecUnit] 0] ""]
 if {[project_exists FP]} {
     project_open FP -revision $Home
 } else {

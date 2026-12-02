@@ -13,6 +13,11 @@ package ShiftPkg is
 
     function SelTotal(Mix: string) return natural;
 
+    -- Stage mix for an AW-bit shift amount built from Radix:1 stages (Radix = 2, 4 or 8):
+    -- as many full stages as fit, then one smaller stage for the leftover amount bits.
+    -- e.g. Radix 4: AW 6 -> "444", AW 5 -> "442", AW 4 -> "44"
+    function StageMix(Radix : positive; AW : positive) return string;
+
     function StageLo(Mix : string; i : positive) return natural;
 
     -- Helpers for the wiring
@@ -55,6 +60,19 @@ package body ShiftPkg is
         end loop;
         return total;
     end function SelTotal;
+
+    function StageMix(Radix : positive; AW : positive) return string is
+        constant SB    : positive := Log2(Radix);  -- select bits per full stage (2->1, 4->2, 8->3)
+        constant Full  : natural  := AW / SB;      -- number of full stages
+        constant Extra : natural  := AW mod SB;    -- leftover select bits (a smaller last stage)
+        constant Digit : string(1 to 3) := "248";  -- stage character for 1, 2, 3 select bits
+    begin
+        if Extra = 0 then
+            return (1 to Full => Digit(SB));
+        else
+            return (1 to Full => Digit(SB)) & Digit(Extra);
+        end if;
+    end function StageMix;
 
     function StageLo (Mix : string; i : positive) return natural is
         variable before : natural := 0; -- select bits used by the stages ahead of stage i

@@ -13,16 +13,32 @@ bit takes both values (checked and printed at the end). Each category below stat
 
 Expected values come from an independent Python reference model (golden_model, adapted from
 Arad's GenerateVectors.py), never from the VHDL.
-Run:  python GenExecUnitVectors.py
+Run:  python GenExecUnitVectors.py [N]      (N = 64 default; 16 or 32 for the N-sweep, spec section 6)
+Every constant below is built from N and the word width H = N/2, so at N = 64 they are exactly the
+original 64-bit literals (the generated files are unchanged), and at N = 16/32 they scale: e.g. the
+"word" of a word op is the low H bits. Files for N /= 64 get the suffix _N<N>.
 """
 
+import sys
 from pathlib import Path
 
-N = 64
-MASK64 = (1 << N) - 1
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 64
+assert N in (8, 16, 32, 64), "N must be 8, 16, 32 or 64"
+H = N // 2                                  # word width (32 at N = 64)
+MASK64 = (1 << N) - 1                       # all-ones mask of the operand width (name kept from N = 64)
+WMASK = (1 << H) - 1                        # low word all ones   (FFFFFFFF at N = 64)
+WMSB = 1 << (H - 1)                         # word sign bit       (80000000)
+WMAX = WMSB - 1                             # word max positive   (7FFFFFFF)
+HEX = N // 4                                # hex digits per operand
+SUFFIX = "" if N == 64 else f"_N{N}"
 OUT_DIR = Path(__file__).resolve().parent.parent
-OUT_FILE = OUT_DIR / "ExecUnit00.tvs"
-TS_FILE = OUT_DIR / "ExecUnit01.tvs"
+OUT_FILE = OUT_DIR / f"ExecUnit00{SUFFIX}.tvs"
+TS_FILE = OUT_DIR / f"ExecUnit01{SUFFIX}.tvs"
+
+
+def rep(pattern64):
+    """A 64-bit repeating pattern cut to N bits (e.g. 5555.., AAAA.., CCCC..)."""
+    return pattern64 & MASK64
 
 # Control-word encodings (spec p. 2)
 ARITH, LOGIC, SLT, SLTU = 0, 1, 2, 3          # FuncClass
@@ -41,8 +57,8 @@ def signed_value(value, width):
 
 
 def sign_extend_word(value):
-    """Sign-extend the low 32 bits to 64 bits."""
-    return signed_value(value, 32) & MASK64
+    """Sign-extend the low word (H bits) to N bits."""
+    return signed_value(value, H) & MASK64
 
 
 def golden_model(a, b, fc, lf, sf, add_sub, ext_word):
@@ -55,9 +71,9 @@ def golden_model(a, b, fc, lf, sf, add_sub, ext_word):
         if sf == ADDSUB:
             y = a - b if add_sub else a + b
         else:
-            width = 32 if ext_word else 64
+            width = H if ext_word else N
             operand = a & ((1 << width) - 1)
-            amount = b & (width - 1)            # 6-bit count, 5-bit for word ops
+            amount = b & (width - 1)            # log2(N)-bit count, one bit less for word ops
             if sf == SLL:
                 y = operand << amount
             elif sf == SRL:
@@ -81,17 +97,22 @@ def vec(category, a, b, fc, lf=0, sf=0, add_sub=0, ext_word=0, target=None):
     a &= MASK64
     b &= MASK64
     y, zero, alt_b, alt_bu = golden_model(a, b, fc, lf, sf, add_sub, ext_word)
-    line = (f"{a:016X} {b:016X} {fc:02b} {lf:02b} {sf:02b} {add_sub:b} {ext_word:b} "
-            f"{y:016X} {zero}{alt_b}{alt_bu}")
+    line = (f"{a:0{HEX}X} {b:0{HEX}X} {fc:02b} {lf:02b} {sf:02b} {add_sub:b} {ext_word:b} "
+            f"{y:0{HEX}X} {zero}{alt_b}{alt_bu}")
     (vectors if target is None else target).append((line, category))
 
 
 F = MASK64                    # all ones
-MSB = 1 << 63                 # 8000...0
+MSB = 1 << (N - 1)            # 8000...0
 MAXPOS = MSB - 1              # 7FFF...F
+FIVE = rep(0x5555555555555555)
+AAAA = rep(0xAAAAAAAAAAAAAAAA)
+CCCC = rep(0xCCCCCCCCCCCCCCCC)
+LOW12 = (1 << (12 * N // 64)) - 1          # LUI's low 12 bits (scaled: 12 at N = 64, 6 at 32, 3 at 16)
+JUNKHI = (0xDEADBEEFDEADBEEF & WMASK) << H  # junk upper word (DEADBEEF00000000 at N = 64)
 
 # 1. Spec example (p. 3): LUI with every other control bit set.  (1)
-vec("spec", 0xF0A5F0C3F0A5F0C3, 0x0F5AF03C0F5AF03C, LOGIC, LUI, ADDSUB, 1, 1)
+vec("spec", rep(0xF0A5F0C3F0A5F0C3), rep(0x0F5AF03C0F5AF03C), LOGIC, LUI, ADDSUB, 1, 1)
 
 # 2. add (AddnSub = 0): carry-chain cases from DP2.  (6)
 vec("add", 0, 0, ARITH)                                   # all outputs 0
@@ -99,7 +120,7 @@ vec("add", F, 1, ARITH)                                   # full carry, Cout, re
 vec("add", MAXPOS, 1, ARITH)                              # pos + pos -> neg (overflow)
 vec("add", MSB, MSB, ARITH)                               # neg + neg -> pos (overflow + Cout)
 vec("add", F, F, ARITH)                                   # generate at every bit
-vec("add", 0x5555555555555555, 0xAAAAAAAAAAAAAAAA, ARITH) # all ones, no carry
+vec("add", FIVE, AAAA, ARITH) # all ones, no carry
 
 # 3. sub / branch (AddnSub = 1): borrow chain and every flag value.  (5)
 vec("sub", 5, 5, ARITH, add_sub=1)                        # Zero = 1
@@ -109,33 +130,33 @@ vec("sub", MAXPOS, F, ARITH, add_sub=1)                   # pos - neg -> neg (ov
 vec("sub", 1, 2, ARITH, add_sub=1)                        # small negative result
 
 # 4. addw / subw (ExtWord = 1): result taken from bit 31 and sign-extended.  (5)
-vec("word-arith", 0x7FFFFFFF, 1, ARITH, ext_word=1)              # -> FFFFFFFF80000000
-vec("word-arith", 0xFFFFFFFF00000001, 1, ARITH, ext_word=1)      # junk upper A ignored -> 2
-vec("word-arith", 0xFFFFFFFF, 1, ARITH, ext_word=1)              # 32-bit wrap -> 0
+vec("word-arith", WMAX, 1, ARITH, ext_word=1)              # -> FFFFFFFF80000000
+vec("word-arith", (MASK64 ^ WMASK) | 1, 1, ARITH, ext_word=1)      # junk upper A ignored -> 2
+vec("word-arith", WMASK, 1, ARITH, ext_word=1)              # 32-bit wrap -> 0
 vec("word-arith", 0, 1, ARITH, add_sub=1, ext_word=1)            # subw -> all ones
-vec("word-arith", 0x80000000, 1, ARITH, add_sub=1, ext_word=1)   # -> 000000007FFFFFFF
+vec("word-arith", WMSB, 1, ARITH, add_sub=1, ext_word=1)   # -> 000000007FFFFFFF
 
 # 5. Logic: LUI passes B; A = CCCC.., B = AAAA.. puts all four (a, b) pairs on every bit.  (7)
-vec("logic", 0, 0xFFFFFFFFFFFFF000, LOGIC, LUI)           # negative immediate
-vec("logic", F, 0x000000007FFFF000, LOGIC, LUI)           # positive immediate, A ignored
-vec("logic", 0xCCCCCCCCCCCCCCCC, 0xAAAAAAAAAAAAAAAA, LOGIC, XOR)
-vec("logic", 0xCCCCCCCCCCCCCCCC, 0xAAAAAAAAAAAAAAAA, LOGIC, OR)
-vec("logic", 0xCCCCCCCCCCCCCCCC, 0xAAAAAAAAAAAAAAAA, LOGIC, AND)
+vec("logic", 0, F & ~LOW12, LOGIC, LUI)           # negative immediate
+vec("logic", F, WMAX & ~LOW12, LOGIC, LUI)           # positive immediate, A ignored
+vec("logic", CCCC, AAAA, LOGIC, XOR)
+vec("logic", CCCC, AAAA, LOGIC, OR)
+vec("logic", CCCC, AAAA, LOGIC, AND)
 vec("logic", F, F, LOGIC, AND)                            # all ones
 vec("logic", 0, 0, LOGIC, OR)                             # all zeros
 
 # 6. 64-bit shifts: both end bits set, amounts at the chain's ends and middle;
 #    junk in B's upper bits (amounts 1 and 63) checks the 6-bit mask.  (12)
 for sf in (SLL, SRL, SRA):
-    for amt in (0, 1, 32, 63):
-        b = (0xFFFFFFFFFFFFFF00 | amt) if amt in (1, 63) else amt
-        vec("shift", 0x8000000000000001, b, ARITH, sf=sf)
+    for amt in (0, 1, H, N - 1):
+        b = ((F & ~0xFF) | amt) if amt in (1, N - 1) else amt
+        vec("shift", MSB | 1, b, ARITH, sf=sf)
 
 # 7. Word shifts: junk upper half of A must be ignored, result sign-extended from bit 31.  (10)
 for sf in (SLL, SRL, SRA):
-    for amt in (0, 1, 31):
-        vec("word-shift", 0xDEADBEEF80000001, amt, ARITH, sf=sf, ext_word=1)
-vec("word-shift", 0xDEADBEEF80000001, 0x21, ARITH, sf=SLL, ext_word=1)   # 33 masked to 1
+    for amt in (0, 1, H - 1):
+        vec("word-shift", JUNKHI | WMSB | 1, amt, ARITH, sf=sf, ext_word=1)
+vec("word-shift", JUNKHI | WMSB | 1, H + 1, ARITH, sf=SLL, ext_word=1)   # H+1 masked to 1
 
 # 8. slt / sltu (AddnSub = 1): pairs where signed and unsigned order agree and disagree.  (14)
 pairs = [(5, 5), (MSB, MAXPOS), (MAXPOS, MSB), (F, 0), (0, F), (1, 2), (2, 1)]
@@ -144,8 +165,8 @@ for fc in (SLT, SLTU):
         vec("slt", a, b, fc, add_sub=1)
 
 # 9. Don't-care control bits: fields that the op ignores are set, Y must not change.  (3)
-vec("dont-care", 0x8000000000000001, 4, ARITH, lf=AND, sf=SRL, add_sub=1)   # srl, LogicFN/AddnSub set
-vec("dont-care", 0xCCCCCCCCCCCCCCCC, 0xAAAAAAAAAAAAAAAA, LOGIC, XOR, SRA)    # xor, ShiftFN set
+vec("dont-care", MSB | 1, 4, ARITH, lf=AND, sf=SRL, add_sub=1)   # srl, LogicFN/AddnSub set
+vec("dont-care", CCCC, AAAA, LOGIC, XOR, SRA)    # xor, ShiftFN set
 vec("dont-care", MSB, 1, SLT, lf=OR, sf=SLL, add_sub=1)                     # slt, LogicFN/ShiftFN set
 
 
@@ -158,8 +179,6 @@ vec("dont-care", MSB, 1, SLT, lf=OR, sf=SLL, add_sub=1)                     # sl
 def ts(category, *args, **kw):
     vec(category, *args, target=ts_vectors, **kw)
 
-AAAA = 0xAAAAAAAAAAAAAAAA
-
 # Adder full ripple to c64 -> slt/sltu -> Y(0) (Ripple's STA path: AddnSub -> Y[0]).  (8)
 for fc in (SLT, SLTU):
     for v in (0, F, AAAA, MSB):
@@ -171,32 +190,32 @@ ts("ripple-sub", AAAA, AAAA, ARITH, add_sub=1)
 ts("ripple-sub", MSB, MSB, ARITH, add_sub=1)
 ts("ripple-add", F, 1, ARITH)                          # carry from bit 0 out of bit 63 -> 0
 ts("ripple-add", MAXPOS, 1, ARITH)                     # ... ends by setting Y(63)
-ts("ripple-add", AAAA, 0x5555555555555556, ARITH)      # propagate everywhere, generate at bit 1
+ts("ripple-add", AAAA, FIVE + 1, ARITH)      # propagate everywhere, generate at bit 1
 
 # Full propagate with carry-in 0 (A + ~A, AddnSub = 0 -> all ones): a 0 must ripple the whole way.
 # Found by a 300-vector probe on CarrySkip: its netlist skips a rippling 1 quickly but not a 0,
 # so the A = B subtractions above (carry-in 1) reached only 24 of its 40 ns STA delay.  (3)
 ts("ripple-add0", 0, F, ARITH)
-ts("ripple-add0", AAAA, 0x5555555555555555, ARITH)
-ts("ripple-add0", 0x3DE03485FBC0F04D, 0xC21FCB7A043F0FB2, ARITH)   # the probe's worst vector
+ts("ripple-add0", AAAA, FIVE, ARITH)
+ts("ripple-add0", rep(0x3DE03485FBC0F04D), rep(0x3DE03485FBC0F04D) ^ F, ARITH)   # the probe's worst (B = ~A)
 
 # Word arithmetic: ripple to bit 31, then the sign-extension of Y(63 downto 32).  (2)
-ts("ripple-word", 0x7FFFFFFF, 1, ARITH, ext_word=1)    # -> FFFFFFFF80000000
-ts("ripple-word", 0xFFFFFFFF, 0xFFFFFFFF, ARITH, add_sub=1, ext_word=1)   # subw A = B -> 0
+ts("ripple-word", WMAX, 1, ARITH, ext_word=1)    # -> FFFFFFFF80000000
+ts("ripple-word", WMASK, WMASK, ARITH, add_sub=1, ext_word=1)   # subw A = B -> 0
 
 # Shifter: long shifts use every stage select (amount 63 = all six bits set).  (8)
-ts("shift", MSB, 63, ARITH, sf=SRL)                    # bit 63 -> Y(0)
-ts("shift", MSB, 63, ARITH, sf=SRA)                    # sign fill of every bit
-ts("shift", 1, 63, ARITH, sf=SLL)                      # bit 0 -> Y(63)
-ts("shift", 1 << 27, 27, ARITH, sf=SRL)                # Ripple C4 shifter STA path: A[27] -> Y[0]
-ts("shift", F, 0x3F, ARITH, sf=SRL)                    # all ones -> 1
+ts("shift", MSB, N - 1, ARITH, sf=SRL)                    # bit 63 -> Y(0)
+ts("shift", MSB, N - 1, ARITH, sf=SRA)                    # sign fill of every bit
+ts("shift", 1, N - 1, ARITH, sf=SLL)                      # bit 0 -> Y(63)
+ts("shift", 1 << (27 * N // 64), 27 * N // 64, ARITH, sf=SRL)   # C4 shifter STA path A[27] -> Y[0] at N = 64
+ts("shift", F, N - 1, ARITH, sf=SRL)                    # all ones -> 1
 ts("shift", MSB, 1, ARITH, sf=SRA)
-ts("word-shift", 0x0000000080000001, 31, ARITH, sf=SRL, ext_word=1)   # -> 1
-ts("word-shift", 0x0000000080000001, 1, ARITH, sf=SRA, ext_word=1)    # sraw: fill from bit 31
+ts("word-shift", WMSB | 1, H - 1, ARITH, sf=SRL, ext_word=1)   # -> 1
+ts("word-shift", WMSB | 1, 1, ARITH, sf=SRA, ext_word=1)    # sraw: fill from bit 31
 
 # Logic and LUI: short paths, included so every FuncClass appears in TS.  (2)
-ts("logic", 0xCCCCCCCCCCCCCCCC, AAAA, LOGIC, XOR)
-ts("logic", 0, 0xFFFFFFFFFFFFF000, LOGIC, LUI)
+ts("logic", CCCC, AAAA, LOGIC, XOR)
+ts("logic", 0, F & ~LOW12, LOGIC, LUI)
 
 
 # ---------------------------------------------------------------- coverage and output

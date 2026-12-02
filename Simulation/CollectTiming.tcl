@@ -21,7 +21,7 @@ proc ToNs {Value Unit} {
 }
 
 set Csv [open [file join $OutDir TimingResults.csv] w]
-puts $Csv "Candidate,Adder,Shifter,FPGA,VectorSet,Measurements,Failures,WorstY_ns,WorstYMeas,WorstFlags_ns,WorstFlagsMeas"
+puts $Csv "Candidate,Adder,Shifter,FPGA,N,VectorSet,Measurements,Failures,WorstY_ns,WorstYMeas,WorstFlags_ns,WorstFlagsMeas"
 
 foreach Transcript [lsort [glob -nocomplain -directory $Here TS*.txt]] {
     # TS<Candidate>.txt = TS set (ExecUnit01.tvs); TSFull_<Candidate>.txt = the EXU_VECTORS set
@@ -33,11 +33,14 @@ foreach Transcript [lsort [glob -nocomplain -directory $Here TS*.txt]] {
         set VectorSet TS
         set Rev [string range $Name 2 end]
     }
-    # Revision name = <Adder><Shifter>_<FPGA>[_N<width>]; the shifter names start with "Sep"
+    # Revision name = <Adder><Shifter>_<FPGA>[_N<width>]; the shifter names start with a family:
+    # Sep (3 chains), Mrg (2 chains), One (1 chain). No _N suffix means N = 64
     set Fpga [lindex [split $Rev _] 1]
     set Adder ""
     set Shifter ""
-    regexp {^(.+?)(Sep[A-Za-z0-9]+)_} $Rev -> Adder Shifter
+    regexp {^(.+?)((?:Sep|Mrg|One)[A-Za-z0-9]+)_} $Rev -> Adder Shifter
+    set Width 64
+    regexp {_N(\d+)$} $Rev -> Width
 
     set In [open $Transcript r]
     set Text [read $In]
@@ -47,10 +50,10 @@ foreach Transcript [lsort [glob -nocomplain -directory $Here TS*.txt]] {
     # "Simulation Completed: K measurements, F failures | worst Y delay=T (meas i) | worst Flags delay=T (meas j)"
     set Pattern {Simulation Completed: (\d+) measurements, (\d+) failures \| worst Y delay=([\d.]+) (\w+) \(meas (\d+)\) \| worst Flags delay=([\d.]+) (\w+) \(meas (\d+)\)}
     if {[regexp $Pattern $Text -> Count Fails YVal YUnit YMeas FVal FUnit FMeas]} {
-        puts $Csv [join [list $Rev $Adder $Shifter $Fpga $VectorSet $Count $Fails [ToNs $YVal $YUnit] $YMeas [ToNs $FVal $FUnit] $FMeas] ,]
+        puts $Csv [join [list $Rev $Adder $Shifter $Fpga $Width $VectorSet $Count $Fails [ToNs $YVal $YUnit] $YMeas [ToNs $FVal $FUnit] $FMeas] ,]
     } else {
         puts "CollectTiming: no completed run found in [file tail $Transcript]"
-        puts $Csv "$Rev,$Adder,$Shifter,$Fpga,$VectorSet,,,,,,"
+        puts $Csv "$Rev,$Adder,$Shifter,$Fpga,$Width,$VectorSet,,,,,,"
     }
 }
 close $Csv

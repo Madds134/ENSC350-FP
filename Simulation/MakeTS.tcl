@@ -20,14 +20,20 @@ proc WriteFile {Path Text} {
     close $Out
 }
 
+# Width: Candidates.tcl reads EXU_N (default 64). At N /= 64 the TB gets -gN=<N>, the vectors are the
+# _N<N> files from GenExecUnitVectors.py, and the run-all script is RunAllTS_N<N>.do
+# (the revision names already end in _N<N>, so configurations, scripts and transcripts are distinct)
+set NSuffix [expr {$N == 64 ? "" : "_N$N"}]
+set NGeneric [expr {$N == 64 ? "" : " -gN=$N"}]
+
 if {[info exists ::env(EXU_VECTORS)]} {
     set Vectors $::env(EXU_VECTORS)
     set Prefix TSFull_
-    set RunAllName RunAllTS_Full.do
+    set RunAllName RunAllTS_Full$NSuffix.do
 } else {
-    set Vectors ExecUnit01.tvs
+    set Vectors ExecUnit01$NSuffix.tvs
     set Prefix TS
-    set RunAllName RunAllTS.do
+    set RunAllName RunAllTS$NSuffix.do
 }
 set RunAll "# $RunAllName\n# Timing simulation of every ExecUnit candidate with $Vectors, then the worst-case delay table\n\n"
 set Count 0
@@ -81,7 +87,7 @@ vcom -2008 -quiet TS$Rev.vhd
 
 # Load the configuration with the SDF delays on the DUT
 # (-t 1ps matches the SDF time scale; -sdfmax takes the maximum delays from that corner's file)
-vsim -t 1ps -voptargs=+acc -gTestVectorFile=$Vectors -sdfmax /TBExecUnit/DUT=ModelSim/${Rev}_vhd.sdo work.TS$Rev
+vsim -t 1ps -voptargs=+acc${NGeneric} -gTestVectorFile=$Vectors -sdfmax /TBExecUnit/DUT=ModelSim/${Rev}_vhd.sdo work.TS$Rev
 
 # Wave window (GUI only; skipped in batch runs), run every vector, then fit the whole run on screen
 if {!\[batch_mode\]} { do WaveExecUnit.do }

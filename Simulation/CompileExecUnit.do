@@ -52,3 +52,7 @@ vcom -2008 -work work CfgExecUnitFastRippleMrgE2x8.vhd
 vcom -2008 -work work CfgExecUnitFastRippleOneS6x2.vhd
 vcom -2008 -work work CfgExecUnitFastRippleOneE3x4.vhd
 vcom -2008 -work work CfgExecUnitFastRippleOneE2x8.vhd
+vcom -2008 -work work CfgExecUnitRippleMrgE3x4.vhd
+vcom -2008 -work work CfgExecUnitRippleOneE3x4.vhd
+vcom -2008 -work work CfgExecUnitKoggeStoneMrgE3x4.vhd
+vcom -2008 -work work CfgExecUnitKoggeStoneOneE3x4.vhd

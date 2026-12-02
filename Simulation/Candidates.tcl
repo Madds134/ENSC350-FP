@@ -62,7 +62,17 @@ foreach A $Adders {
     lappend Pairs [list $A [lindex $Shifters 0]]
 }
 foreach S [lrange $Shifters 1 end] {
+    # SepS842's fixed "842" mix uses exactly 6 amount bits, so it exists only at N = 64
+    # (every other wrapper builds its mix from N with ShiftPkg.StageMix)
+    if {$N != 64 && [lindex $S 0] eq "SepS842"} { continue }
     lappend Pairs [list [lsearch -inline -index 0 $Adders FastRipple] $S]
+}
+#   N-sweep grid (spec section 6): {Ripple, FastRipple, KoggeStone} x {SepS6x2, MrgE3x4, OneE3x4}.
+#   The pairs above already cover 5 of the 9; these add the other 4, so the grid is complete at every N.
+foreach AName {Ripple KoggeStone} {
+    foreach SName {MrgE3x4 OneE3x4} {
+        lappend Pairs [list [lsearch -inline -index 0 $Adders $AName] [lsearch -inline -index 0 $Shifters $SName]]
+    }
 }
 
 # Build the candidate list: each entry is {Revision Family Device Voltage Files Top}
