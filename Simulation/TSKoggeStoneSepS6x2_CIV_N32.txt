@@ -1,0 +1,96 @@
+# === TSKoggeStoneSepS6x2_CIV_N32: KoggeStoneSepS6x2_CIV_N32.vho + KoggeStoneSepS6x2_CIV_N32_vhd.sdo, ExecUnit01_N32.tvs, timing ===
+# vsim -t 1ps -voptargs="+acc" -sdfmax "/TBExecUnit/DUT=ModelSim/KoggeStoneSepS6x2_CIV_N32_vhd.sdo" work.TSKoggeStoneSepS6x2_CIV_N32 -gN=32 -gTestVectorFile=ExecUnit01_N32.tvs 
+# Start time: 17:17:30 on Dec 02,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading ieee.vital_timing(body)
+# Loading ieee.vital_primitives(body)
+# Loading cycloneive.cycloneive_atom_pack(body)
+# Loading cycloneive.cycloneive_components
+# Loading work.tskoggestoneseps6x2_civ_n32
+# SDF 2020.1 Compiler 2020.02 Feb 28 2020
+# 
+# Loading work.tbexecunit(test)
+# Loading koggestoneseps6x2_civ_n32.execunit(structure)
+# ** Warning: (vsim-8713) Suspect default binding for component instance 'DUT'.
+# Entity has no generics at all; the component has generic:
+#           N
+#    Time: 0 ps  Iteration: 0  Instance: /TBExecUnit/DUT File: TBExecUnit.vhd Line: 59
+# Loading koggestoneseps6x2_civ_n32.hard_block(structure)
+# Loading ieee.std_logic_arith(body)
+# Loading cycloneive.cycloneive_io_obuf(arch)
+# Loading cycloneive.cycloneive_io_ibuf(arch)
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)
+# Loading instances from ModelSim/KoggeStoneSepS6x2_CIV_N32_vhd.sdo
+# Loading timing data from ModelSim/KoggeStoneSepS6x2_CIV_N32_vhd.sdo
+# ** Warning: Design size of 108000 statements exceeds ModelSim-Intel FPGA Starter Edition recommended capacity.
+# Expect performance to be adversely affected.
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tbexecunit File: TBExecUnit.vhd
+# .main_pane.wave.interior.cs.body.pw.wf
+# ** Note: TBExecUnit: N=32, vectors from ExecUnit01_N32.tvs, PreStimTime=100000 ps, StableTime=60000 ps, Timeout=500000 ps
+#    Time: 0 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 1 PASS | A=00000000 B=00000000 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11853 ps Flags=12100 ps
+#    Time: 172100 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 2 PASS | A=FFFFFFFF B=FFFFFFFF FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11717 ps Flags=12076 ps
+#    Time: 344176 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 3 PASS | A=AAAAAAAA B=AAAAAAAA FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11620 ps Flags=12076 ps
+#    Time: 516252 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 4 PASS | A=80000000 B=80000000 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11853 ps Flags=12100 ps
+#    Time: 688352 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 5 PASS | A=00000000 B=00000000 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11853 ps Flags=12100 ps
+#    Time: 860452 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 6 PASS | A=FFFFFFFF B=FFFFFFFF FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11717 ps Flags=12076 ps
+#    Time: 1032528 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 7 PASS | A=AAAAAAAA B=AAAAAAAA FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11620 ps Flags=12076 ps
+#    Time: 1204604 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 8 PASS | A=80000000 B=80000000 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=11853 ps Flags=12100 ps
+#    Time: 1376704 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 9 PASS | A=00000000 B=00000000 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=12222 ps Flags=12100 ps
+#    Time: 1548926 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 10 PASS | A=AAAAAAAA B=AAAAAAAA FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=12116 ps Flags=12076 ps
+#    Time: 1721042 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 11 PASS | A=80000000 B=80000000 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=12222 ps Flags=12100 ps
+#    Time: 1893264 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 12 PASS | A=FFFFFFFF B=00000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=00000000 Flags=010 | actual Y=00000000 Flags=100 FlagsChecked=false | delay Y=12123 ps Flags=12160 ps
+#    Time: 2065424 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 13 PASS | A=7FFFFFFF B=00000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=80000000 Flags=000 | actual Y=80000000 Flags=001 FlagsChecked=false | delay Y=12123 ps Flags=11655 ps
+#    Time: 2237547 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 14 PASS | A=AAAAAAAA B=55555556 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=00000000 Flags=010 | actual Y=00000000 Flags=100 FlagsChecked=false | delay Y=12303 ps Flags=12164 ps
+#    Time: 2409850 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 15 PASS | A=00000000 B=FFFFFFFF FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFF Flags=001 | actual Y=FFFFFFFF Flags=011 FlagsChecked=false | delay Y=12211 ps Flags=11135 ps
+#    Time: 2582061 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 16 PASS | A=AAAAAAAA B=55555555 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFF Flags=010 | actual Y=FFFFFFFF Flags=011 FlagsChecked=false | delay Y=12177 ps Flags=11351 ps
+#    Time: 2754238 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 17 PASS | A=FBC0F04D B=043F0FB2 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFF Flags=010 | actual Y=FFFFFFFF Flags=011 FlagsChecked=false | delay Y=12175 ps Flags=11275 ps
+#    Time: 2926413 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 18 PASS | A=00007FFF B=00000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=1 | expected Y=FFFF8000 Flags=000 | actual Y=FFFF8000 Flags=001 FlagsChecked=false | delay Y=12534 ps Flags=11174 ps
+#    Time: 3098947 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 19 PASS | A=0000FFFF B=0000FFFF FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=1 | expected Y=00000000 Flags=100 | actual Y=00000000 Flags=100 FlagsChecked=true | delay Y=12396 ps Flags=12076 ps
+#    Time: 3271343 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 20 PASS | A=80000000 B=0000001F FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=00000001 Flags=010 | actual Y=00000001 Flags=011 FlagsChecked=false | delay Y=11712 ps Flags=8711 ps
+#    Time: 3443055 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 21 PASS | A=80000000 B=0000001F FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFF Flags=010 | actual Y=FFFFFFFF Flags=011 FlagsChecked=false | delay Y=12208 ps Flags=8711 ps
+#    Time: 3615263 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 22 PASS | A=00000001 B=0000001F FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=0 | expected Y=80000000 Flags=011 | actual Y=80000000 Flags=001 FlagsChecked=false | delay Y=10508 ps Flags=11430 ps
+#    Time: 3786693 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 23 PASS | A=00002000 B=0000000D FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=00000001 Flags=000 | actual Y=00000001 Flags=001 FlagsChecked=false | delay Y=11872 ps Flags=8711 ps
+#    Time: 3958565 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 24 PASS | A=FFFFFFFF B=0000001F FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=00000001 Flags=010 | actual Y=00000001 Flags=000 FlagsChecked=false | delay Y=11637 ps Flags=11551 ps
+#    Time: 4130202 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 25 PASS | A=80000000 B=00000001 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=C0000000 Flags=010 | actual Y=C0000000 Flags=011 FlagsChecked=false | delay Y=12083 ps Flags=8711 ps
+#    Time: 4302285 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 26 PASS | A=00008001 B=0000000F FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=1 | expected Y=00000001 Flags=000 | actual Y=00000001 Flags=001 FlagsChecked=false | delay Y=11354 ps Flags=10551 ps
+#    Time: 4473639 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 27 PASS | A=00008001 B=00000001 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=1 | expected Y=FFFFC000 Flags=000 | actual Y=FFFFC000 Flags=001 FlagsChecked=false | delay Y=11702 ps Flags=9903 ps
+#    Time: 4645341 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 28 PASS | A=CCCCCCCC B=AAAAAAAA FuncClass=01 LogicFN=01 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=66666666 Flags=000 | actual Y=66666666 Flags=010 FlagsChecked=false | delay Y=9654 ps Flags=9687 ps
+#    Time: 4815028 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 29 PASS | A=00000000 B=FFFFFFC0 FuncClass=01 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFC0 Flags=001 | actual Y=FFFFFFC0 Flags=011 FlagsChecked=false | delay Y=10054 ps Flags=10799 ps
+#    Time: 4985827 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Simulation Completed: 29 measurements, 0 failures | worst Y delay=12534 ps (meas 18) | worst Flags delay=12100 ps (meas 1)
+#    Time: 4985827 ps  Iteration: 0  Instance: /tbexecunit
+# 0 ps
+# 5235118 ps

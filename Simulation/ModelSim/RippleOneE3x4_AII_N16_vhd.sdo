@@ -1,0 +1,3250 @@
+// Copyright (C) 2020  Intel Corporation. All rights reserved.
+// Your use of Intel Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Intel Program License 
+// Subscription Agreement, the Intel Quartus Prime License Agreement,
+// the Intel FPGA IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Intel and sold by Intel or its authorized distributors.  Please
+// refer to the applicable agreement for further details, at
+// https://fpgasoftware.intel.com/eula.
+
+
+// 
+// Device: Altera EP2AGX45DF29C6 Package FBGA780
+// 
+
+//
+// This file contains Slow Corner delays for the design using part EP2AGX45DF29C6,
+// with speed grade 6, core voltage 0.9VmV, and temperature 0 Celsius
+//
+
+// 
+// This SDF file should be used for ModelSim (VHDL) only
+// 
+
+(DELAYFILE
+  (SDFVERSION "2.1")
+  (DESIGN "ExecUnit")
+  (DATE "12/02/2026 16:49:01")
+  (VENDOR "Altera")
+  (PROGRAM "Quartus Prime")
+  (VERSION "Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition")
+  (DIVIDER .)
+  (TIMESCALE 1 ps)
+
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[0\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (338:338:338) (321:321:321))
+        (IOPATH i o (2539:2539:2539) (2546:2546:2546))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[1\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (886:886:886) (777:777:777))
+        (IOPATH i o (2529:2529:2529) (2536:2536:2536))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[2\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (976:976:976) (812:812:812))
+        (IOPATH i o (2564:2564:2564) (2573:2573:2573))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[3\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (992:992:992) (807:807:807))
+        (IOPATH i o (2702:2702:2702) (2707:2707:2707))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[4\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (255:255:255) (265:265:265))
+        (IOPATH i o (2643:2643:2643) (2650:2650:2650))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[5\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (926:926:926) (825:825:825))
+        (IOPATH i o (2529:2529:2529) (2536:2536:2536))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[6\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (865:865:865) (743:743:743))
+        (IOPATH i o (2662:2662:2662) (2667:2667:2667))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[7\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (255:255:255) (263:263:263))
+        (IOPATH i o (2529:2529:2529) (2536:2536:2536))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[8\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (336:336:336) (319:319:319))
+        (IOPATH i o (2682:2682:2682) (2687:2687:2687))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[9\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (256:256:256) (266:266:266))
+        (IOPATH i o (2574:2574:2574) (2583:2583:2583))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[10\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (255:255:255) (265:265:265))
+        (IOPATH i o (2653:2653:2653) (2660:2660:2660))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[11\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (612:612:612) (727:727:727))
+        (IOPATH i o (2693:2693:2693) (2700:2700:2700))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[12\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (255:255:255) (263:263:263))
+        (IOPATH i o (2569:2569:2569) (2576:2576:2576))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[13\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (256:256:256) (266:266:266))
+        (IOPATH i o (2683:2683:2683) (2690:2690:2690))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[14\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (254:254:254) (262:262:262))
+        (IOPATH i o (2662:2662:2662) (2667:2667:2667))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Y\[15\]\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (255:255:255) (264:264:264))
+        (IOPATH i o (2652:2652:2652) (2657:2657:2657))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\Zero\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (221:221:221) (244:244:244))
+        (IOPATH i o (2653:2653:2653) (2660:2660:2660))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\AltB\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (255:255:255) (263:263:263))
+        (IOPATH i o (2539:2539:2539) (2546:2546:2546))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_obuf")
+    (INSTANCE \\AltBu\~output\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (763:763:763) (647:647:647))
+        (IOPATH i o (2604:2604:2604) (2581:2581:2581))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\FuncClass\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (646:646:646) (664:664:664))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\AddnSub\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (599:599:599) (622:622:622))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[15\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (666:666:666) (684:684:684))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[15\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (691:691:691) (703:703:703))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1544:1544:1544) (1510:1510:1510))
+        (PORT datae (2394:2394:2394) (2401:2401:2401))
+        (PORT dataf (1994:1994:1994) (2024:2024:2024))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (656:656:656) (674:674:674))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\ShiftFN\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (681:681:681) (693:693:693))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[3\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (599:599:599) (622:622:622))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\ExtWord\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (646:646:646) (664:664:664))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Amt\[3\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (1781:1781:1781) (1738:1738:1738))
+        (PORT dataf (2228:2228:2228) (2271:2271:2271))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\ShiftFN\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (587:587:587) (615:615:615))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[7\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (567:567:567) (595:595:595))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Fill\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1789:1789:1789) (1725:1725:1725))
+        (PORT datab (1915:1915:1915) (1941:1941:1941))
+        (PORT datac (1848:1848:1848) (1811:1811:1811))
+        (PORT datad (1810:1810:1810) (1727:1727:1727))
+        (PORT dataf (1799:1799:1799) (1723:1723:1723))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[2\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (649:649:649) (672:672:672))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (597:597:597) (625:625:625))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Prep\|Xr\[15\]\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1797:1797:1797) (1744:1744:1744))
+        (PORT datad (1726:1726:1726) (1679:1679:1679))
+        (PORT dataf (1909:1909:1909) (1937:1937:1937))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (691:691:691) (703:703:703))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[15\]\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1863:1863:1863) (1779:1779:1779))
+        (PORT datab (1935:1935:1935) (1959:1959:1959))
+        (PORT datac (222:222:222) (222:222:222))
+        (PORT datad (1830:1830:1830) (1785:1785:1785))
+        (PORT dataf (1801:1801:1801) (1746:1746:1746))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[15\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1975:1975:1975) (1985:1985:1985))
+        (PORT datac (1730:1730:1730) (1721:1721:1721))
+        (PORT datad (713:713:713) (765:765:765))
+        (PORT dataf (616:616:616) (679:679:679))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[15\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (662:662:662) (769:769:769))
+        (PORT datac (1012:1012:1012) (1131:1131:1131))
+        (PORT datad (1912:1912:1912) (1895:1895:1895))
+        (PORT dataf (523:523:523) (601:601:601))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[3\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (619:619:619) (642:642:642))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[12\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (701:701:701) (713:713:713))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[12\]\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1880:1880:1880) (1794:1794:1794))
+        (PORT datab (1723:1723:1723) (1668:1668:1668))
+        (PORT datac (1925:1925:1925) (1963:1963:1963))
+        (PORT datad (217:217:217) (205:205:205))
+        (PORT dataf (1964:1964:1964) (2001:2001:2001))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (639:639:639) (662:662:662))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[14\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (691:691:691) (703:703:703))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[14\]\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1721:1721:1721) (1680:1680:1680))
+        (PORT datac (1771:1771:1771) (1725:1725:1725))
+        (PORT datad (1922:1922:1922) (1961:1961:1961))
+        (PORT datae (1871:1871:1871) (1782:1782:1782))
+        (PORT dataf (310:310:310) (350:350:350))
+        (IOPATH dataa combout (593:593:593) (553:553:553))
+        (IOPATH datac combout (444:444:444) (367:367:367))
+        (IOPATH datad combout (437:437:437) (390:390:390))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[13\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (589:589:589) (612:612:612))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[2\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (656:656:656) (674:674:674))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[13\]\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1863:1863:1863) (1779:1779:1779))
+        (PORT datab (1935:1935:1935) (1959:1959:1959))
+        (PORT datac (1777:1777:1777) (1730:1730:1730))
+        (PORT datad (210:210:210) (197:197:197))
+        (PORT dataf (1712:1712:1712) (1671:1671:1671))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[12\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1858:1858:1858) (1783:1783:1783))
+        (PORT datab (1958:1958:1958) (1935:1935:1935))
+        (PORT datac (225:225:225) (222:222:222))
+        (PORT datad (213:213:213) (206:206:206))
+        (PORT datae (195:195:195) (183:183:183))
+        (PORT dataf (193:193:193) (171:171:171))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[8\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (681:681:681) (693:693:693))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[10\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (579:579:579) (602:602:602))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[5\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (599:599:599) (622:622:622))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1852:1852:1852) (1778:1778:1778))
+        (PORT datab (1722:1722:1722) (1677:1677:1677))
+        (PORT datac (1858:1858:1858) (1789:1789:1789))
+        (PORT datad (1935:1935:1935) (1980:1980:1980))
+        (PORT datae (1943:1943:1943) (1986:1986:1986))
+        (PORT dataf (1762:1762:1762) (1692:1692:1692))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[4\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (646:646:646) (664:664:664))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[11\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (671:671:671) (683:683:683))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[6\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (567:567:567) (595:595:595))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\A\[9\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (599:599:599) (622:622:622))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1839:1839:1839) (1764:1764:1764))
+        (PORT datab (1853:1853:1853) (1827:1827:1827))
+        (PORT datac (1863:1863:1863) (1791:1791:1791))
+        (PORT datad (2043:2043:2043) (2148:2148:2148))
+        (PORT datae (1956:1956:1956) (2034:2034:2034))
+        (PORT dataf (2006:2006:2006) (2078:2078:2078))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[4\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (362:362:362) (437:437:437))
+        (PORT datad (1969:1969:1969) (1947:1947:1947))
+        (PORT dataf (178:178:178) (167:167:167))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Prep\|Xr\[8\]\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1920:1920:1920) (1967:1967:1967))
+        (PORT datad (1940:1940:1940) (1957:1957:1957))
+        (PORT dataf (245:245:245) (278:278:278))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Prep\|Xr\[10\]\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1911:1911:1911) (1970:1970:1970))
+        (PORT datad (1935:1935:1935) (1954:1954:1954))
+        (PORT dataf (240:240:240) (272:272:272))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1834:1834:1834) (1747:1747:1747))
+        (PORT datab (1772:1772:1772) (1757:1757:1757))
+        (PORT datac (1801:1801:1801) (1739:1739:1739))
+        (PORT datad (1753:1753:1753) (1745:1745:1745))
+        (PORT datae (219:219:219) (251:251:251))
+        (PORT dataf (177:177:177) (159:159:159))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Prep\|Xr\[9\]\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2113:2113:2113) (2231:2231:2231))
+        (PORT datad (1959:1959:1959) (1974:1974:1974))
+        (PORT dataf (266:266:266) (295:295:295))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|Prep\|Xr\[11\]\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2054:2054:2054) (2162:2162:2162))
+        (PORT datad (1879:1879:1879) (1911:1911:1911))
+        (PORT dataf (278:278:278) (323:323:323))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1827:1827:1827) (1753:1753:1753))
+        (PORT datab (1857:1857:1857) (1830:1830:1830))
+        (PORT datac (1874:1874:1874) (1801:1801:1801))
+        (PORT datad (2020:2020:2020) (2127:2127:2127))
+        (PORT datae (170:170:170) (168:168:168))
+        (PORT dataf (252:252:252) (280:280:280))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[8\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (209:209:209) (200:200:200))
+        (PORT datad (1975:1975:1975) (1949:1949:1949))
+        (PORT dataf (171:171:171) (156:156:156))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~26\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1521:1521:1521) (1470:1470:1470))
+        (PORT datab (1428:1428:1428) (1391:1391:1391))
+        (PORT datac (1488:1488:1488) (1472:1472:1472))
+        (PORT datad (1900:1900:1900) (1895:1895:1895))
+        (PORT datae (1894:1894:1894) (1912:1912:1912))
+        (PORT dataf (2208:2208:2208) (2185:2185:2185))
+        (PORT datag (2018:2018:2018) (2128:2128:2128))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+        (IOPATH datag combout (326:326:326) (305:305:305))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2218:2218:2218) (2178:2178:2178))
+        (PORT datae (1917:1917:1917) (1931:1931:1931))
+        (PORT dataf (1938:1938:1938) (1922:1922:1922))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[3\]\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1888:1888:1888) (1892:1892:1892))
+        (PORT datad (1811:1811:1811) (1743:1743:1743))
+        (PORT dataf (2384:2384:2384) (2438:2438:2438))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[0\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1482:1482:1482) (1431:1431:1431))
+        (PORT datac (188:188:188) (194:194:194))
+        (PORT datad (1899:1899:1899) (1893:1893:1893))
+        (PORT datae (160:160:160) (151:151:151))
+        (PORT dataf (237:237:237) (266:266:266))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[0\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1945:1945:1945) (1929:1929:1929))
+        (PORT datab (754:754:754) (856:856:856))
+        (PORT datac (809:809:809) (930:930:930))
+        (PORT datad (793:793:793) (909:909:909))
+        (PORT datae (777:777:777) (881:881:881))
+        (PORT dataf (685:685:685) (771:771:771))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\ShiftArith\[0\]\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1485:1485:1485) (1430:1430:1430))
+        (PORT datab (1929:1929:1929) (1897:1897:1897))
+        (PORT datac (192:192:192) (188:188:188))
+        (PORT datad (2080:2080:2080) (2197:2197:2197))
+        (PORT datae (394:394:394) (478:478:478))
+        (PORT dataf (1872:1872:1872) (1888:1888:1888))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\FuncClass\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (589:589:589) (612:612:612))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\LogicFN\[1\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (589:589:589) (612:612:612))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\LogicFN\[0\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (691:691:691) (703:703:703))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Logic\|Mux15\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2250:2250:2250) (2257:2257:2257))
+        (PORT datac (1505:1505:1505) (1459:1459:1459))
+        (PORT datad (1780:1780:1780) (1770:1770:1770))
+        (PORT dataf (2191:2191:2191) (2209:2209:2209))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[14\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (676:676:676) (694:694:694))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[13\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (597:597:597) (625:625:625))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[12\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (671:671:671) (683:683:683))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[11\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (731:731:731) (743:743:743))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[10\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (666:666:666) (684:684:684))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[9\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (547:547:547) (575:575:575))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[8\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (599:599:599) (622:622:622))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[7\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (567:567:567) (595:595:595))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[6\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (587:587:587) (615:615:615))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[5\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (646:646:646) (664:664:664))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_io_ibuf")
+    (INSTANCE \\B\[4\]\~input\\)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (696:696:696) (714:714:714))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\BB\[1\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (1400:1400:1400) (1298:1298:1298))
+        (PORT dataf (1726:1726:1726) (1668:1668:1668))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1422:1422:1422) (1336:1336:1336))
+        (PORT dataf (1364:1364:1364) (1293:1293:1293))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1483:1483:1483) (1441:1441:1441))
+        (PORT datad (1373:1373:1373) (1299:1299:1299))
+        (PORT dataf (1733:1733:1733) (1674:1674:1674))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[2\]\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1718:1718:1718) (1664:1664:1664))
+        (PORT datac (188:188:188) (192:192:192))
+        (PORT datad (173:173:173) (166:166:166))
+        (PORT dataf (232:232:232) (262:262:262))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[3\]\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1400:1400:1400) (1302:1302:1302))
+        (PORT datac (1882:1882:1882) (1840:1840:1840))
+        (PORT datad (1779:1779:1779) (1723:1723:1723))
+        (PORT dataf (176:176:176) (165:165:165))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[4\]\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1414:1414:1414) (1312:1312:1312))
+        (PORT datac (1779:1779:1779) (1750:1750:1750))
+        (PORT datad (1927:1927:1927) (1968:1968:1968))
+        (PORT dataf (241:241:241) (269:269:269))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[5\]\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1545:1545:1545) (1502:1502:1502))
+        (PORT datac (1779:1779:1779) (1730:1730:1730))
+        (PORT datad (1879:1879:1879) (1913:1913:1913))
+        (PORT dataf (175:175:175) (167:167:167))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[6\]\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1858:1858:1858) (1893:1893:1893))
+        (PORT datac (1481:1481:1481) (1439:1439:1439))
+        (PORT datad (1905:1905:1905) (1878:1878:1878))
+        (PORT dataf (178:178:178) (167:167:167))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[7\]\~7\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1567:1567:1567) (1522:1522:1522))
+        (PORT datac (2200:2200:2200) (2191:2191:2191))
+        (PORT datad (1977:1977:1977) (2076:2076:2076))
+        (PORT dataf (191:191:191) (182:182:182))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[8\]\~8\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1545:1545:1545) (1502:1502:1502))
+        (PORT datac (2303:2303:2303) (2421:2421:2421))
+        (PORT datad (2049:2049:2049) (2071:2071:2071))
+        (PORT dataf (256:256:256) (306:306:306))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[9\]\~9\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1560:1560:1560) (1516:1516:1516))
+        (PORT datac (1946:1946:1946) (1998:1998:1998))
+        (PORT datad (2000:2000:2000) (2101:2101:2101))
+        (PORT dataf (226:226:226) (256:256:256))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[10\]\~10\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1570:1570:1570) (1525:1525:1525))
+        (PORT datac (2314:2314:2314) (2480:2480:2480))
+        (PORT datad (2088:2088:2088) (2195:2195:2195))
+        (PORT dataf (174:174:174) (166:166:166))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[11\]\~11\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1538:1538:1538) (1495:1495:1495))
+        (PORT datab (2223:2223:2223) (2286:2286:2286))
+        (PORT datad (2317:2317:2317) (2510:2510:2510))
+        (PORT dataf (201:201:201) (192:192:192))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[12\]\~12\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1538:1538:1538) (1495:1495:1495))
+        (PORT datac (2304:2304:2304) (2439:2439:2439))
+        (PORT datad (2286:2286:2286) (2289:2289:2289))
+        (PORT dataf (174:174:174) (164:164:164))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[13\]\~13\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1475:1475:1475) (1425:1425:1425))
+        (PORT datac (2325:2325:2325) (2395:2395:2395))
+        (PORT datad (2296:2296:2296) (2400:2400:2400))
+        (PORT dataf (234:234:234) (260:260:260))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[14\]\~14\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1567:1567:1567) (1522:1522:1522))
+        (PORT datac (2247:2247:2247) (2342:2342:2342))
+        (PORT datad (2171:2171:2171) (2302:2302:2302))
+        (PORT dataf (249:249:249) (279:279:279))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|C\[15\]\~15\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1570:1570:1570) (1525:1525:1525))
+        (PORT datac (2310:2310:2310) (2264:2264:2264))
+        (PORT datad (2504:2504:2504) (2646:2646:2646))
+        (PORT dataf (177:177:177) (165:165:165))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|Cout\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1479:1479:1479) (1429:1429:1429))
+        (PORT datac (2485:2485:2485) (2610:2610:2610))
+        (PORT datad (2284:2284:2284) (2306:2306:2306))
+        (PORT dataf (223:223:223) (249:249:249))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux15\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2474:2474:2474) (2681:2681:2681))
+        (PORT datab (383:383:383) (443:443:443))
+        (PORT datac (171:171:171) (171:171:171))
+        (PORT datad (2670:2670:2670) (2652:2652:2652))
+        (PORT datae (199:199:199) (185:185:185))
+        (PORT dataf (322:322:322) (400:400:400))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[1\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1803:1803:1803) (1808:1808:1808))
+        (PORT datac (569:569:569) (648:648:648))
+        (PORT datad (602:602:602) (721:721:721))
+        (PORT dataf (738:738:738) (878:878:878))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux14\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1912:1912:1912) (1837:1837:1837))
+        (PORT datad (2109:2109:2109) (2268:2268:2268))
+        (PORT dataf (1885:1885:1885) (1810:1810:1810))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[13\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1855:1855:1855) (1780:1780:1780))
+        (PORT datab (1956:1956:1956) (1933:1933:1933))
+        (PORT datac (252:252:252) (291:291:291))
+        (PORT datad (212:212:212) (204:204:204))
+        (PORT datae (193:193:193) (182:182:182))
+        (PORT dataf (191:191:191) (170:170:170))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~12\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2046:2046:2046) (2167:2167:2167))
+        (PORT datad (1477:1477:1477) (1446:1446:1446))
+        (PORT dataf (1837:1837:1837) (1760:1760:1760))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~11\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1514:1514:1514) (1464:1464:1464))
+        (PORT datab (1944:1944:1944) (1928:1928:1928))
+        (PORT datac (1960:1960:1960) (1957:1957:1957))
+        (PORT datad (2237:2237:2237) (2196:2196:2196))
+        (PORT datae (1898:1898:1898) (1916:1916:1916))
+        (PORT dataf (2345:2345:2345) (2457:2457:2457))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[1\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1363:1363:1363) (1272:1272:1272))
+        (PORT datab (1889:1889:1889) (1872:1872:1872))
+        (PORT datac (180:180:180) (176:176:176))
+        (PORT datad (332:332:332) (419:419:419))
+        (PORT dataf (172:172:172) (163:163:163))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~15\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1822:1822:1822) (1748:1748:1748))
+        (PORT datab (1781:1781:1781) (1711:1711:1711))
+        (PORT datac (2022:2022:2022) (2129:2129:2129))
+        (PORT datad (2009:2009:2009) (2096:2096:2096))
+        (PORT datae (1864:1864:1864) (1774:1774:1774))
+        (PORT dataf (187:187:187) (176:176:176))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[5\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1890:1890:1890) (1881:1881:1881))
+        (PORT datae (605:605:605) (657:657:657))
+        (PORT dataf (590:590:590) (697:697:697))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[10\]\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1850:1850:1850) (1779:1779:1779))
+        (PORT datad (1790:1790:1790) (1717:1717:1717))
+        (PORT dataf (175:175:175) (158:158:158))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[9\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1807:1807:1807) (1735:1735:1735))
+        (PORT datab (1963:1963:1963) (1945:1945:1945))
+        (PORT datac (362:362:362) (462:462:462))
+        (PORT datad (182:182:182) (178:178:178))
+        (PORT dataf (173:173:173) (158:158:158))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[1\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (560:560:560) (643:643:643))
+        (PORT datab (2306:2306:2306) (2362:2362:2362))
+        (PORT datac (631:631:631) (716:716:716))
+        (PORT datad (200:200:200) (196:196:196))
+        (PORT datae (218:218:218) (249:249:249))
+        (PORT dataf (603:603:603) (723:723:723))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux14\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1519:1519:1519) (1482:1482:1482))
+        (PORT datad (2026:2026:2026) (2132:2132:2132))
+        (PORT datae (1475:1475:1475) (1445:1445:1445))
+        (PORT dataf (2235:2235:2235) (2250:2250:2250))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[14\]\~2DUPLICATE\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1721:1721:1721) (1680:1680:1680))
+        (PORT datac (1922:1922:1922) (1961:1961:1961))
+        (PORT datad (1771:1771:1771) (1725:1725:1725))
+        (PORT datae (1870:1870:1870) (1784:1784:1784))
+        (PORT dataf (308:308:308) (352:352:352))
+        (IOPATH dataa combout (582:582:582) (549:549:549))
+        (IOPATH datac combout (394:394:394) (357:357:357))
+        (IOPATH datad combout (436:436:436) (410:410:410))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[14\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1860:1860:1860) (1785:1785:1785))
+        (PORT datab (1959:1959:1959) (1936:1936:1936))
+        (PORT datac (242:242:242) (281:281:281))
+        (PORT datad (196:196:196) (185:185:185))
+        (PORT dataf (193:193:193) (179:179:179))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[14\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2323:2323:2323) (2378:2378:2378))
+        (PORT datac (648:648:648) (775:775:775))
+        (PORT datad (602:602:602) (676:676:676))
+        (PORT dataf (584:584:584) (645:645:645))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux14\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2426:2426:2426) (2563:2563:2563))
+        (PORT datab (1855:1855:1855) (1782:1782:1782))
+        (PORT datac (186:186:186) (188:188:188))
+        (PORT datad (210:210:210) (242:242:242))
+        (PORT dataf (184:184:184) (169:169:169))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux14\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2349:2349:2349) (2287:2287:2287))
+        (PORT datac (522:522:522) (621:621:621))
+        (PORT datad (532:532:532) (610:610:610))
+        (PORT dataf (173:173:173) (163:163:163))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[2\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1750:1750:1750) (1703:1703:1703))
+        (PORT datac (1922:1922:1922) (1925:1925:1925))
+        (PORT datad (1920:1920:1920) (1961:1961:1961))
+        (PORT dataf (636:636:636) (710:710:710))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux13\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1938:1938:1938) (1983:1983:1983))
+        (PORT datac (1918:1918:1918) (1921:1921:1921))
+        (PORT datad (1982:1982:1982) (2013:2013:2013))
+        (PORT dataf (2245:2245:2245) (2211:2211:2211))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|X\[11\]\~6\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1862:1862:1862) (1862:1862:1862))
+        (PORT datad (1876:1876:1876) (1786:1786:1786))
+        (PORT dataf (181:181:181) (176:176:176))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[10\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1837:1837:1837) (1762:1762:1762))
+        (PORT datab (1957:1957:1957) (1934:1934:1934))
+        (PORT datac (208:208:208) (207:207:207))
+        (PORT datad (197:197:197) (192:192:192))
+        (PORT datae (216:216:216) (253:253:253))
+        (PORT dataf (187:187:187) (165:165:165))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~21\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1847:1847:1847) (1772:1772:1772))
+        (PORT datab (1917:1917:1917) (1957:1957:1957))
+        (PORT datac (1954:1954:1954) (2047:2047:2047))
+        (PORT datad (1798:1798:1798) (1733:1733:1733))
+        (PORT datae (1821:1821:1821) (1737:1737:1737))
+        (PORT dataf (241:241:241) (270:270:270))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[6\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1843:1843:1843) (1839:1839:1839))
+        (PORT datad (604:604:604) (685:685:685))
+        (PORT dataf (580:580:580) (661:661:661))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\~18\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1365:1365:1365) (1274:1274:1274))
+        (PORT datab (1827:1827:1827) (1760:1760:1760))
+        (PORT datac (2246:2246:2246) (2324:2324:2324))
+        (PORT datad (1797:1797:1797) (1734:1734:1734))
+        (PORT dataf (171:171:171) (162:162:162))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[2\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (1839:1839:1839) (1839:1839:1839))
+        (PORT datae (497:497:497) (576:576:576))
+        (PORT dataf (530:530:530) (608:608:608))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[2\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (303:303:303) (325:325:325))
+        (PORT datab (1957:1957:1957) (1995:1995:1995))
+        (PORT datac (627:627:627) (713:713:713))
+        (PORT datad (600:600:600) (670:670:670))
+        (PORT datae (170:170:170) (156:156:156))
+        (PORT dataf (174:174:174) (163:163:163))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[13\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (300:300:300) (322:322:322))
+        (PORT datac (724:724:724) (790:790:790))
+        (PORT datae (646:646:646) (721:721:721))
+        (PORT dataf (1948:1948:1948) (1988:1988:1988))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux13\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (246:246:246) (274:274:274))
+        (PORT datac (2160:2160:2160) (2324:2324:2324))
+        (PORT datad (1932:1932:1932) (1860:1860:1860))
+        (PORT datae (180:180:180) (175:175:175))
+        (PORT dataf (183:183:183) (177:177:177))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux13\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2420:2420:2420) (2418:2418:2418))
+        (PORT datad (260:260:260) (296:296:296))
+        (PORT datae (403:403:403) (479:479:479))
+        (PORT dataf (173:173:173) (163:163:163))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[3\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1784:1784:1784) (1739:1739:1739))
+        (PORT datac (1756:1756:1756) (1714:1714:1714))
+        (PORT datad (1829:1829:1829) (1766:1766:1766))
+        (PORT dataf (505:505:505) (567:567:567))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[12\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (662:662:662) (735:735:735))
+        (PORT datac (731:731:731) (799:799:799))
+        (PORT datad (1878:1878:1878) (1821:1821:1821))
+        (PORT dataf (743:743:743) (806:806:806))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux12\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1786:1786:1786) (1741:1741:1741))
+        (PORT datac (1845:1845:1845) (1789:1789:1789))
+        (PORT datad (1956:1956:1956) (1989:1989:1989))
+        (PORT dataf (2283:2283:2283) (2244:2244:2244))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[7\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1960:1960:1960) (1950:1950:1950))
+        (PORT datae (187:187:187) (179:179:179))
+        (PORT dataf (190:190:190) (176:176:176))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[11\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1828:1828:1828) (1754:1754:1754))
+        (PORT datab (1958:1958:1958) (1936:1936:1936))
+        (PORT datac (200:200:200) (191:191:191))
+        (PORT datad (192:192:192) (183:183:183))
+        (PORT datae (181:181:181) (168:168:168))
+        (PORT dataf (189:189:189) (177:177:177))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:1\:Stage\|YStage\[3\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1889:1889:1889) (1872:1872:1872))
+        (PORT datac (183:183:183) (189:189:189))
+        (PORT dataf (600:600:600) (704:704:704))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[3\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1892:1892:1892) (1835:1835:1835))
+        (PORT datab (764:764:764) (825:825:825))
+        (PORT datac (266:266:266) (330:330:330))
+        (PORT datad (623:623:623) (714:714:714))
+        (PORT datae (608:608:608) (671:671:671))
+        (PORT dataf (581:581:581) (660:660:660))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux12\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2426:2426:2426) (2597:2597:2597))
+        (PORT datab (2167:2167:2167) (2165:2165:2165))
+        (PORT datac (180:180:180) (188:188:188))
+        (PORT datad (557:557:557) (618:618:618))
+        (PORT dataf (188:188:188) (180:180:180))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux12\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (581:581:581) (639:639:639))
+        (PORT datac (702:702:702) (822:822:822))
+        (PORT datad (2840:2840:2840) (2837:2837:2837))
+        (PORT dataf (172:172:172) (159:159:159))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[4\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1715:1715:1715) (1672:1672:1672))
+        (PORT datac (1886:1886:1886) (1927:1927:1927))
+        (PORT datad (1932:1932:1932) (1919:1919:1919))
+        (PORT dataf (645:645:645) (719:719:719))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux11\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1831:1831:1831) (1767:1767:1767))
+        (PORT datac (2073:2073:2073) (2197:2197:2197))
+        (PORT datad (2121:2121:2121) (2142:2142:2142))
+        (PORT dataf (2162:2162:2162) (2118:2118:2118))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[4\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (708:708:708) (763:763:763))
+        (PORT datab (1972:1972:1972) (1952:1952:1952))
+        (PORT datac (657:657:657) (750:750:750))
+        (PORT datad (757:757:757) (831:831:831))
+        (PORT datae (632:632:632) (715:715:715))
+        (PORT dataf (659:659:659) (734:734:734))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[11\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (712:712:712) (768:768:768))
+        (PORT datab (752:752:752) (815:815:815))
+        (PORT datac (1976:1976:1976) (1962:1962:1962))
+        (PORT datad (624:624:624) (682:682:682))
+        (PORT dataf (175:175:175) (164:164:164))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux11\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2426:2426:2426) (2597:2597:2597))
+        (PORT datab (2167:2167:2167) (2165:2165:2165))
+        (PORT datac (171:171:171) (173:173:173))
+        (PORT datad (191:191:191) (183:183:183))
+        (PORT dataf (173:173:173) (168:168:168))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux11\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (726:726:726) (851:851:851))
+        (PORT datad (1781:1781:1781) (1738:1738:1738))
+        (PORT datae (626:626:626) (709:709:709))
+        (PORT dataf (972:972:972) (1113:1113:1113))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[5\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1728:1728:1728) (1684:1684:1684))
+        (PORT datac (2079:2079:2079) (2111:2111:2111))
+        (PORT datad (1871:1871:1871) (1795:1795:1795))
+        (PORT dataf (508:508:508) (572:572:572))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux10\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1976:1976:1976) (2011:2011:2011))
+        (PORT datac (2283:2283:2283) (2263:2263:2263))
+        (PORT datad (1873:1873:1873) (1798:1798:1798))
+        (PORT dataf (2071:2071:2071) (2088:2088:2088))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[10\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2114:2114:2114) (2143:2143:2143))
+        (PORT datab (256:256:256) (282:282:282))
+        (PORT datac (616:616:616) (688:688:688))
+        (PORT datad (260:260:260) (284:284:284))
+        (PORT dataf (220:220:220) (248:248:248))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[5\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (557:557:557) (641:641:641))
+        (PORT datab (2308:2308:2308) (2364:2364:2364))
+        (PORT datac (628:628:628) (713:713:713))
+        (PORT datad (606:606:606) (676:676:676))
+        (PORT datae (216:216:216) (247:247:247))
+        (PORT dataf (607:607:607) (727:727:727))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux10\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (163:163:163) (159:159:159))
+        (PORT datac (665:665:665) (798:798:798))
+        (PORT datad (1947:1947:1947) (1870:1870:1870))
+        (PORT datae (2132:2132:2132) (2292:2292:2292))
+        (PORT dataf (483:483:483) (549:549:549))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux10\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (200:200:200) (184:184:184))
+        (PORT datac (177:177:177) (179:179:179))
+        (PORT datad (2381:2381:2381) (2365:2365:2365))
+        (PORT dataf (183:183:183) (172:172:172))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[6\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (273:273:273) (293:293:293))
+        (PORT datab (1936:1936:1936) (1977:1977:1977))
+        (PORT datac (607:607:607) (694:694:694))
+        (PORT datad (676:676:676) (747:747:747))
+        (PORT datae (181:181:181) (167:167:167))
+        (PORT dataf (605:605:605) (661:661:661))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux9\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2267:2267:2267) (2283:2283:2283))
+        (PORT datac (2274:2274:2274) (2418:2418:2418))
+        (PORT datad (2229:2229:2229) (2340:2340:2340))
+        (PORT dataf (1951:1951:1951) (1989:1989:1989))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[9\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (306:306:306) (328:328:328))
+        (PORT datac (732:732:732) (798:798:798))
+        (PORT datad (1967:1967:1967) (2014:2014:2014))
+        (PORT datae (654:654:654) (729:729:729))
+        (PORT dataf (699:699:699) (808:808:808))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux9\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1921:1921:1921) (1838:1838:1838))
+        (PORT datab (2148:2148:2148) (2303:2303:2303))
+        (PORT datac (177:177:177) (180:180:180))
+        (PORT datad (188:188:188) (191:191:191))
+        (PORT dataf (183:183:183) (179:179:179))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[6\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1529:1529:1529) (1485:1485:1485))
+        (PORT datac (1964:1964:1964) (2059:2059:2059))
+        (PORT datad (2377:2377:2377) (2425:2425:2425))
+        (PORT dataf (334:334:334) (413:413:413))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux9\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2411:2411:2411) (2394:2394:2394))
+        (PORT datac (177:177:177) (177:177:177))
+        (PORT datad (397:397:397) (470:470:470))
+        (PORT dataf (499:499:499) (563:563:563))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Logic\|Mux8\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1850:1850:1850) (1848:1848:1848))
+        (PORT datad (2111:2111:2111) (2141:2141:2141))
+        (PORT datae (2016:2016:2016) (2111:2111:2111))
+        (PORT dataf (2233:2233:2233) (2249:2249:2249))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[7\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1895:1895:1895) (1836:1836:1836))
+        (PORT datab (767:767:767) (827:827:827))
+        (PORT datac (751:751:751) (817:817:817))
+        (PORT datad (619:619:619) (690:690:690))
+        (PORT datae (616:616:616) (698:698:698))
+        (PORT dataf (194:194:194) (183:183:183))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[7\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1529:1529:1529) (1485:1485:1485))
+        (PORT datac (1967:1967:1967) (1960:1960:1960))
+        (PORT datad (1871:1871:1871) (1902:1902:1902))
+        (PORT dataf (337:337:337) (416:416:416))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Shift\|Core\|SR64\|Stages\:2\:Stage\|YStage\[8\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (712:712:712) (768:768:768))
+        (PORT datab (752:752:752) (815:815:815))
+        (PORT datac (654:654:654) (747:747:747))
+        (PORT datad (1881:1881:1881) (1824:1824:1824))
+        (PORT dataf (657:657:657) (733:733:733))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\lower\[7\]\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (182:182:182) (176:176:176))
+        (PORT datad (2084:2084:2084) (2184:2184:2184))
+        (PORT dataf (524:524:524) (608:608:608))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux8\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1751:1751:1751) (1709:1709:1709))
+        (PORT datab (1765:1765:1765) (1762:1762:1762))
+        (PORT datac (871:871:871) (987:987:987))
+        (PORT datad (1736:1736:1736) (1692:1692:1692))
+        (PORT datae (961:961:961) (1048:1048:1048))
+        (PORT dataf (1017:1017:1017) (1156:1156:1156))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Logic\|Mux7\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1931:1931:1931) (1985:1985:1985))
+        (PORT datad (2266:2266:2266) (2336:2336:2336))
+        (PORT datae (1795:1795:1795) (1751:1751:1751))
+        (PORT dataf (2304:2304:2304) (2405:2405:2405))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[8\]\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1830:1830:1830) (1826:1826:1826))
+        (PORT datad (2231:2231:2231) (2288:2288:2288))
+        (PORT dataf (2351:2351:2351) (2518:2518:2518))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\ArithSll\[8\]\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2383:2383:2383) (2358:2358:2358))
+        (PORT datac (216:216:216) (218:218:218))
+        (PORT datad (339:339:339) (408:408:408))
+        (PORT dataf (811:811:811) (925:925:925))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\ShiftArith\[8\]\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (203:203:203) (196:196:196))
+        (PORT datab (1924:1924:1924) (1948:1948:1948))
+        (PORT datac (196:196:196) (199:199:199))
+        (PORT datad (2185:2185:2185) (2189:2189:2189))
+        (PORT datae (179:179:179) (169:169:169))
+        (PORT dataf (551:551:551) (632:632:632))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux7\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2845:2845:2845) (2845:2845:2845))
+        (PORT datac (522:522:522) (615:615:615))
+        (PORT datae (2432:2432:2432) (2602:2602:2602))
+        (PORT dataf (159:159:159) (152:152:152))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux6\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2164:2164:2164) (2169:2169:2169))
+        (PORT datad (1931:1931:1931) (1845:1845:1845))
+        (PORT dataf (2156:2156:2156) (2311:2311:2311))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux6\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2133:2133:2133) (2305:2305:2305))
+        (PORT dataf (2243:2243:2243) (2284:2284:2284))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux6\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2206:2206:2206) (2219:2219:2219))
+        (PORT datac (2298:2298:2298) (2276:2276:2276))
+        (PORT datad (1951:1951:1951) (1989:1989:1989))
+        (PORT dataf (2242:2242:2242) (2330:2330:2330))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[9\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1532:1532:1532) (1488:1488:1488))
+        (PORT datac (2431:2431:2431) (2556:2556:2556))
+        (PORT datad (2004:2004:2004) (2073:2073:2073))
+        (PORT dataf (237:237:237) (266:266:266))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux6\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2072:2072:2072) (2189:2189:2189))
+        (PORT datad (205:205:205) (189:189:189))
+        (PORT dataf (520:520:520) (583:583:583))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux6\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (569:569:569) (628:628:628))
+        (PORT datab (2195:2195:2195) (2147:2147:2147))
+        (PORT datac (612:612:612) (746:746:746))
+        (PORT datad (573:573:573) (658:658:658))
+        (PORT dataf (564:564:564) (664:664:664))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux6\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2720:2720:2720) (2686:2686:2686))
+        (PORT datab (560:560:560) (621:621:621))
+        (PORT datac (607:607:607) (740:740:740))
+        (PORT datad (411:411:411) (506:506:506))
+        (PORT datae (585:585:585) (658:658:658))
+        (PORT dataf (221:221:221) (248:248:248))
+        (IOPATH dataa combout (582:582:582) (549:549:549))
+        (IOPATH datab combout (562:562:562) (554:554:554))
+        (IOPATH datac combout (394:394:394) (357:357:357))
+        (IOPATH datad combout (436:436:436) (410:410:410))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux5\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2143:2143:2143) (2120:2120:2120))
+        (PORT datac (2606:2606:2606) (2827:2827:2827))
+        (PORT datad (1937:1937:1937) (1977:1977:1977))
+        (PORT dataf (2232:2232:2232) (2285:2285:2285))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux5\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1895:1895:1895) (1914:1914:1914))
+        (PORT datab (2266:2266:2266) (2210:2210:2210))
+        (PORT datac (1951:1951:1951) (2004:2004:2004))
+        (PORT datad (2607:2607:2607) (2828:2828:2828))
+        (PORT datae (636:636:636) (735:735:735))
+        (PORT dataf (496:496:496) (559:559:559))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux5\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (587:587:587) (645:645:645))
+        (PORT datab (2230:2230:2230) (2175:2175:2175))
+        (PORT datac (167:167:167) (170:170:170))
+        (PORT datad (705:705:705) (819:819:819))
+        (PORT dataf (160:160:160) (150:150:150))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux5\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2743:2743:2743) (2712:2712:2712))
+        (PORT datab (585:585:585) (651:651:651))
+        (PORT datac (606:606:606) (692:692:692))
+        (PORT datad (664:664:664) (799:799:799))
+        (PORT datae (638:638:638) (762:762:762))
+        (PORT dataf (548:548:548) (627:627:627))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux4\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1781:1781:1781) (1752:1752:1752))
+        (PORT datad (1936:1936:1936) (1989:1989:1989))
+        (PORT datae (1796:1796:1796) (1749:1749:1749))
+        (PORT dataf (2197:2197:2197) (2172:2172:2172))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux4\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1882:1882:1882) (1901:1901:1901))
+        (PORT datab (2289:2289:2289) (2233:2233:2233))
+        (PORT datac (2022:2022:2022) (2128:2128:2128))
+        (PORT datad (2197:2197:2197) (2224:2224:2224))
+        (PORT datae (202:202:202) (238:238:238))
+        (PORT dataf (584:584:584) (682:682:682))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux4\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (580:580:580) (638:638:638))
+        (PORT datab (2222:2222:2222) (2169:2169:2169))
+        (PORT datac (479:479:479) (561:561:561))
+        (PORT datad (226:226:226) (261:261:261))
+        (PORT dataf (185:185:185) (173:173:173))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux4\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (577:577:577) (635:635:635))
+        (PORT datab (578:578:578) (651:651:651))
+        (PORT datac (392:392:392) (492:492:492))
+        (PORT datad (2734:2734:2734) (2714:2714:2714))
+        (PORT datae (611:611:611) (729:729:729))
+        (PORT dataf (164:164:164) (153:153:153))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux3\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1965:1965:1965) (2000:2000:2000))
+        (PORT datac (2337:2337:2337) (2403:2403:2403))
+        (PORT datad (2329:2329:2329) (2315:2315:2315))
+        (PORT dataf (2278:2278:2278) (2243:2243:2243))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[12\]\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1752:1752:1752) (1705:1705:1705))
+        (PORT datad (2335:2335:2335) (2321:2321:2321))
+        (PORT dataf (2368:2368:2368) (2431:2431:2431))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux3\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2381:2381:2381) (2356:2356:2356))
+        (PORT datac (558:558:558) (648:648:648))
+        (PORT datad (239:239:239) (269:269:269))
+        (PORT dataf (510:510:510) (591:591:591))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux3\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (569:569:569) (628:628:628))
+        (PORT datab (2195:2195:2195) (2147:2147:2147))
+        (PORT datac (539:539:539) (631:631:631))
+        (PORT datad (221:221:221) (253:253:253))
+        (PORT dataf (202:202:202) (234:234:234))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux3\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2720:2720:2720) (2686:2686:2686))
+        (PORT datab (560:560:560) (621:621:621))
+        (PORT datac (411:411:411) (506:506:506))
+        (PORT datad (607:607:607) (740:740:740))
+        (PORT datae (587:587:587) (654:654:654))
+        (PORT dataf (166:166:166) (153:153:153))
+        (IOPATH dataa combout (593:593:593) (553:553:553))
+        (IOPATH datab combout (570:570:570) (556:556:556))
+        (IOPATH datac combout (444:444:444) (367:367:367))
+        (IOPATH datad combout (437:437:437) (390:390:390))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux2\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (2143:2143:2143) (2120:2120:2120))
+        (PORT datac (1987:1987:1987) (2152:2152:2152))
+        (PORT datad (1979:1979:1979) (2019:2019:2019))
+        (PORT dataf (2232:2232:2232) (2284:2284:2284))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux2\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1975:1975:1975) (2128:2128:2128))
+        (PORT datab (1949:1949:1949) (1993:1993:1993))
+        (PORT datac (540:540:540) (623:623:623))
+        (PORT datad (1819:1819:1819) (1817:1817:1817))
+        (PORT datae (2274:2274:2274) (2218:2218:2218))
+        (PORT dataf (592:592:592) (713:713:713))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux2\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (587:587:587) (645:645:645))
+        (PORT datab (2230:2230:2230) (2175:2175:2175))
+        (PORT datac (174:174:174) (178:178:178))
+        (PORT datad (621:621:621) (742:742:742))
+        (PORT dataf (169:169:169) (160:160:160))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux2\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2720:2720:2720) (2686:2686:2686))
+        (PORT datab (559:559:559) (620:620:620))
+        (PORT datac (593:593:593) (674:674:674))
+        (PORT datad (608:608:608) (742:742:742))
+        (PORT datae (395:395:395) (482:482:482))
+        (PORT dataf (180:180:180) (170:170:170))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux1\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2011:2011:2011) (2110:2110:2110))
+        (PORT datac (2044:2044:2044) (2166:2166:2166))
+        (PORT datad (2339:2339:2339) (2392:2392:2392))
+        (PORT dataf (2389:2389:2389) (2527:2527:2527))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux1\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (642:642:642) (747:747:747))
+        (PORT datac (540:540:540) (637:637:637))
+        (PORT datad (536:536:536) (596:596:596))
+        (PORT dataf (185:185:185) (177:177:177))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[14\]\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2030:2030:2030) (2153:2153:2153))
+        (PORT datad (1732:1732:1732) (1691:1691:1691))
+        (PORT dataf (2398:2398:2398) (2535:2535:2535))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux1\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1901:1901:1901) (1823:1823:1823))
+        (PORT datab (1857:1857:1857) (1784:1784:1784))
+        (PORT datac (182:182:182) (184:184:184))
+        (PORT datad (196:196:196) (189:189:189))
+        (PORT datae (166:166:166) (162:162:162))
+        (PORT dataf (553:553:553) (636:636:636))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux1\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (168:168:168) (161:161:161))
+        (PORT datab (2354:2354:2354) (2292:2292:2292))
+        (PORT datac (606:606:606) (736:736:736))
+        (PORT datad (533:533:533) (602:602:602))
+        (PORT datae (625:625:625) (750:750:750))
+        (PORT dataf (181:181:181) (171:171:171))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (411:411:411) (354:354:354))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux0\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1868:1868:1868) (1797:1797:1797))
+        (PORT datac (2256:2256:2256) (2306:2306:2306))
+        (PORT datad (2130:2130:2130) (2287:2287:2287))
+        (PORT dataf (1931:1931:1931) (1847:1847:1847))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux0\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2477:2477:2477) (2684:2684:2684))
+        (PORT datac (1939:1939:1939) (1913:1913:1913))
+        (PORT datad (2268:2268:2268) (2309:2309:2309))
+        (PORT dataf (2133:2133:2133) (2275:2275:2275))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux0\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (2029:2029:2029) (2136:2136:2136))
+        (PORT datad (2215:2215:2215) (2207:2207:2207))
+        (PORT datae (2200:2200:2200) (2217:2217:2217))
+        (PORT dataf (2214:2214:2214) (2232:2232:2232))
+        (IOPATH datac combout (449:449:449) (455:455:455))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux0\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2222:2222:2222) (2268:2268:2268))
+        (PORT datab (1935:1935:1935) (1902:1902:1902))
+        (PORT datac (198:198:198) (195:195:195))
+        (PORT datad (2475:2475:2475) (2681:2681:2681))
+        (PORT dataf (620:620:620) (734:734:734))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux0\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (176:176:176) (168:168:168))
+        (PORT datac (189:189:189) (192:192:192))
+        (PORT datad (403:403:403) (486:486:486))
+        (PORT dataf (175:175:175) (170:170:170))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Mux0\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (736:736:736) (819:819:819))
+        (PORT datac (631:631:631) (721:721:721))
+        (PORT datad (2755:2755:2755) (2735:2735:2735))
+        (PORT datae (546:546:546) (628:628:628))
+        (PORT dataf (558:558:558) (636:636:636))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (411:411:411) (354:354:354))
+        (IOPATH datad combout (374:374:374) (341:341:341))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[10\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1532:1532:1532) (1488:1488:1488))
+        (PORT datab (2245:2245:2245) (2403:2403:2403))
+        (PORT datac (271:271:271) (306:306:306))
+        (PORT datad (2113:2113:2113) (2138:2138:2138))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datab combout (551:551:551) (557:557:557))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Equal0\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (1869:1869:1869) (1901:1901:1901))
+        (PORT datad (1708:1708:1708) (1664:1664:1664))
+        (PORT dataf (182:182:182) (172:172:172))
+        (IOPATH datac combout (338:338:338) (322:322:322))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Equal0\~1\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (190:190:190) (177:177:177))
+        (PORT datab (167:167:167) (167:167:167))
+        (PORT datac (206:206:206) (214:214:214))
+        (PORT datad (172:172:172) (167:167:167))
+        (PORT dataf (198:198:198) (182:182:182))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Equal0\~2\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (678:678:678) (778:778:778))
+        (PORT datab (176:176:176) (164:164:164))
+        (PORT datac (254:254:254) (292:292:292))
+        (PORT datad (180:180:180) (167:167:167))
+        (PORT dataf (504:504:504) (584:584:584))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Add\|S\[11\]\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (1535:1535:1535) (1490:1490:1490))
+        (PORT datac (2461:2461:2461) (2629:2629:2629))
+        (PORT datad (2288:2288:2288) (2291:2291:2291))
+        (PORT dataf (233:233:233) (261:261:261))
+        (IOPATH dataa combout (554:554:554) (558:558:558))
+        (IOPATH datac combout (408:408:408) (414:414:414))
+        (IOPATH datad combout (331:331:331) (305:305:305))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Equal0\~3\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (211:211:211) (196:196:196))
+        (PORT datab (638:638:638) (747:747:747))
+        (PORT datac (360:360:360) (449:449:449))
+        (PORT datad (193:193:193) (193:193:193))
+        (PORT datae (193:193:193) (181:181:181))
+        (PORT dataf (186:186:186) (177:177:177))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (374:374:374) (341:341:341))
+        (IOPATH datad combout (449:449:449) (455:455:455))
+        (IOPATH datae combout (279:279:279) (251:251:251))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Equal0\~4\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2240:2240:2240) (2320:2320:2320))
+        (PORT datab (1479:1479:1479) (1429:1429:1429))
+        (PORT datac (2300:2300:2300) (2496:2496:2496))
+        (PORT datad (189:189:189) (184:184:184))
+        (PORT dataf (203:203:203) (235:235:235))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\Equal0\~5\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (212:212:212) (200:200:200))
+        (PORT datab (416:416:416) (470:470:470))
+        (PORT datac (197:197:197) (198:198:198))
+        (PORT datad (771:771:771) (921:921:921))
+        (PORT dataf (249:249:249) (273:273:273))
+        (IOPATH dataa combout (545:545:545) (536:536:536))
+        (IOPATH datab combout (544:544:544) (537:537:537))
+        (IOPATH datac combout (340:340:340) (310:310:310))
+        (IOPATH datad combout (373:373:373) (312:312:312))
+        (IOPATH dataf combout (125:125:125) (116:116:116))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "arriaii_lcell_comb")
+    (INSTANCE \\AltBInt\~0\\)
+    (DELAY
+      (ABSOLUTE
+        (PORT datae (730:730:730) (811:811:811))
+        (PORT dataf (569:569:569) (649:649:649))
+        (IOPATH datae combout (298:298:298) (258:258:258))
+        (IOPATH dataf combout (126:126:126) (110:110:110))
+      )
+    )
+  )
+)

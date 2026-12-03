@@ -1,0 +1,12 @@
+-- TSRippleSepS6x2_CIV_N32.vhd
+-- Timing configuration: binds TBExecUnit's DUT to the post-fit netlist of RippleSepS6x2_CIV_N32 (EP4CE115F29C7).
+-- TSRippleSepS6x2_CIV_N32.do compiles RippleSepS6x2_CIV_N32.vho into library RippleSepS6x2_CIV_N32; every netlist declares entity ExecUnit,
+-- so each candidate has its own library.
+library RippleSepS6x2_CIV_N32;
+configuration TSRippleSepS6x2_CIV_N32 of TBExecUnit is
+    for Test
+        for DUT : ExecUnit
+            use entity RippleSepS6x2_CIV_N32.ExecUnit(structure);
+        end for;
+    end for;
+end configuration TSRippleSepS6x2_CIV_N32;

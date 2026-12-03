@@ -41,6 +41,14 @@ do TSFastRippleOneE3x4_CIV.do
 do TSFastRippleOneE3x4_AII.do
 do TSFastRippleOneE2x8_CIV.do
 do TSFastRippleOneE2x8_AII.do
+do TSRippleMrgE3x4_CIV.do
+do TSRippleMrgE3x4_AII.do
+do TSRippleOneE3x4_CIV.do
+do TSRippleOneE3x4_AII.do
+do TSKoggeStoneMrgE3x4_CIV.do
+do TSKoggeStoneMrgE3x4_AII.do
+do TSKoggeStoneOneE3x4_CIV.do
+do TSKoggeStoneOneE3x4_AII.do
 
 # Worst-case delays of every candidate into ../Documentation/OutputFiles/TimingResults.csv
 source CollectTiming.tcl

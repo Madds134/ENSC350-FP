@@ -2476,3 +2476,475 @@ TNS   : -308.931
 
 ------------------------------------------------------------
 
+==================== RippleMrgE3x4_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:09:40 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleMrgE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,208
+    Total combinational functions : 1,208
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== RippleMrgE3x4_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:10:22 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleMrgE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,208 / 114,480 ( 1 % )
+    Total combinational functions : 1,208 / 114,480 ( 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== RippleMrgE3x4_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -34.346
+TNS   : -1580.208
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -31.602
+TNS   : -1451.360
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -16.845
+TNS   : -786.591
+
+------------------------------------------------------------
+
+==================== RippleMrgE3x4_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:10:48 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleMrgE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 804
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== RippleMrgE3x4_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:11:19 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleMrgE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 3 %
+    Combinational ALUTs : 805 / 36,100 ( 2 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== RippleMrgE3x4_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -27.895
+TNS   : -1289.293
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -28.359
+TNS   : -1300.692
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -11.325
+TNS   : -543.147
+
+------------------------------------------------------------
+
+==================== RippleOneE3x4_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:11:46 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleOneE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 905
+    Total combinational functions : 905
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== RippleOneE3x4_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:12:19 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleOneE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 905 / 114,480 ( < 1 % )
+    Total combinational functions : 905 / 114,480 ( < 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== RippleOneE3x4_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -33.265
+TNS   : -1563.023
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -30.578
+TNS   : -1433.749
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -16.236
+TNS   : -778.450
+
+------------------------------------------------------------
+
+==================== RippleOneE3x4_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:12:44 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleOneE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 648
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== RippleOneE3x4_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:13:11 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : RippleOneE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 2 %
+    Combinational ALUTs : 648 / 36,100 ( 2 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== RippleOneE3x4_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -28.308
+TNS   : -1338.249
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -28.644
+TNS   : -1342.389
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -11.735
+TNS   : -575.744
+
+------------------------------------------------------------
+
+==================== KoggeStoneMrgE3x4_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:13:38 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneMrgE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,713
+    Total combinational functions : 1,713
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== KoggeStoneMrgE3x4_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:14:24 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneMrgE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,713 / 114,480 ( 1 % )
+    Total combinational functions : 1,713 / 114,480 ( 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== KoggeStoneMrgE3x4_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -13.718
+TNS   : -871.817
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -12.502
+TNS   : -793.002
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.230
+TNS   : -451.772
+
+------------------------------------------------------------
+
+==================== KoggeStoneMrgE3x4_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:14:49 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneMrgE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,274
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== KoggeStoneMrgE3x4_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:15:23 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneMrgE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 5 %
+    Combinational ALUTs : 1,299 / 36,100 ( 4 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== KoggeStoneMrgE3x4_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -11.788
+TNS   : -718.456
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.638
+TNS   : -705.839
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.578
+TNS   : -331.636
+
+------------------------------------------------------------
+
+==================== KoggeStoneOneE3x4_CIV : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:15:50 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneOneE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Total logic elements : 1,437
+    Total combinational functions : 1,437
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+==================== KoggeStoneOneE3x4_CIV : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:16:31 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneOneE3x4_CIV
+Top-level Entity Name : ExecUnit
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 1,437 / 114,480 ( 1 % )
+    Total combinational functions : 1,437 / 114,480 ( 1 % )
+    Dedicated logic registers : 0 / 114,480 ( 0 % )
+Total registers : 0
+Total pins : 203 / 529 ( 38 % )
+Total virtual pins : 0
+Total memory bits : 0 / 3,981,312 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+==================== KoggeStoneOneE3x4_CIV : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'n/a'
+Slack : -13.850
+TNS   : -877.343
+
+Type  : Slow 1200mV 0C Model Setup 'n/a'
+Slack : -12.617
+TNS   : -798.232
+
+Type  : Fast 1200mV 0C Model Setup 'n/a'
+Slack : -7.130
+TNS   : -451.247
+
+------------------------------------------------------------
+
+==================== KoggeStoneOneE3x4_AII : map summary ====================
+Analysis & Synthesis Status : Successful - Wed Dec 02 16:16:56 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneOneE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Logic utilization : N/A
+    Combinational ALUTs : 1,065
+    Memory ALUTs : 0
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 203
+Total virtual pins : 0
+Total block memory bits : 0
+DSP block 18-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
+Total DLLs : 0
+
+==================== KoggeStoneOneE3x4_AII : fit summary ====================
+Fitter Status : Successful - Wed Dec 02 16:17:28 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : KoggeStoneOneE3x4_AII
+Top-level Entity Name : ExecUnit
+Family : Arria II GX
+Device : EP2AGX45DF29C6
+Timing Models : Final
+Logic utilization : 4 %
+    Combinational ALUTs : 1,089 / 36,100 ( 3 % )
+    Memory ALUTs : 0 / 18,050 ( 0 % )
+    Dedicated logic registers : 0 / 36,100 ( 0 % )
+Total registers : 0
+Total pins : 203 / 404 ( 50 % )
+Total virtual pins : 0
+Total block memory bits : 0 / 2,939,904 ( 0 % )
+DSP block 18-bit elements : 0 / 232 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+Total DLLs : 0 / 2 ( 0 % )
+
+==================== KoggeStoneOneE3x4_AII : sta summary ====================
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 900mV 85C Model Setup 'n/a'
+Slack : -12.033
+TNS   : -764.195
+
+Type  : Slow 900mV 0C Model Setup 'n/a'
+Slack : -11.765
+TNS   : -749.967
+
+Type  : Fast 900mV 0C Model Setup 'n/a'
+Slack : -5.629
+TNS   : -353.369
+
+------------------------------------------------------------
+
