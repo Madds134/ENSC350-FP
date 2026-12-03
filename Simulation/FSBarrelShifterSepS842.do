@@ -5,18 +5,8 @@ do CompileBarrelShifter.do
 
 vsim -quiet work.CfgBarrelShifterSepS842
 
-# Wave window: stimulus, then DUT outputs
-view wave
-delete wave *
-add wave -noupdate -divider {Stimulus}
-add wave -noupdate -radix hexadecimal -label A       TBA
-add wave -noupdate -radix hexadecimal -label B       TBB
-add wave -noupdate                    -label ShiftFN TBShiftFN
-add wave -noupdate                    -label ExtWord TBExtWord
-add wave -noupdate -divider {DUT Outputs}
-add wave -noupdate -radix hexadecimal -label SllY    TBSllY
-add wave -noupdate -radix hexadecimal -label RightY  TBRightY
-update
+# Wave window (GUI only; skipped in batch runs): the shared layout in WaveBarrelShifter.do
+if {![batch_mode]} { do WaveBarrelShifter.do }
 
 run -all
-wave zoom full
+if {![batch_mode]} { wave zoom full }
