@@ -1,4 +1,4 @@
-# WaveExecUnit.do: wave window for TBExecUnit (used by the TS scripts).
+# WaveExecUnit.do: wave window for TBExecUnit (used by the FS and TS scripts).
 # Signal names follow the course convention: TB<port> = wired to the DUT,
 # TBtrue<port> = expected value from the test vector file.
 onerror {resume}

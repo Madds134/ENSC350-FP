@@ -17,33 +17,11 @@ do CompileExecUnit.do
 # Load the configuration (not TBExecUnit) so every component is bound to the chosen architecture
 vsim -quiet -voptargs=+acc -gTestVectorFile=ExecUnit00.tvs work.CfgExecUnitRippleMrgE3x4
 
-# Wave window: measurement index, stimulus, DUT outputs next to the expected values, delays
-view wave
-delete wave *
-add wave -noupdate -divider {Measurement}
-add wave -noupdate -radix unsigned    -label Index       TBMeasurementIndex
-add wave -noupdate -divider {Stimulus}
-add wave -noupdate -radix hexadecimal -label A           TBA
-add wave -noupdate -radix hexadecimal -label B           TBB
-add wave -noupdate                    -label FuncClass   TBFuncClass
-add wave -noupdate                    -label LogicFN     TBLogicFN
-add wave -noupdate                    -label ShiftFN     TBShiftFN
-add wave -noupdate                    -label AddnSub     TBAddnSub
-add wave -noupdate                    -label ExtWord     TBExtWord
-add wave -noupdate -divider {Outputs}
-add wave -noupdate -radix hexadecimal -label Y           TBY
-add wave -noupdate -radix hexadecimal -label TBtrueY     TBtrueY
-add wave -noupdate                    -label Zero        TBZero
-add wave -noupdate                    -label AltB        TBAltB
-add wave -noupdate                    -label AltBu       TBAltBu
-add wave -noupdate                    -label TBtrueFlags TBtrueFlags
-add wave -noupdate -divider {Delays}
-add wave -noupdate                    -label DelayY      TBDelayY
-add wave -noupdate                    -label DelayFlags  TBDelayFlags
-update
+# Wave window (GUI only; skipped in batch runs): the shared layout in WaveExecUnit.do, as in the TS scripts
+if {![batch_mode]} { do WaveExecUnit.do }
 
 run -all
-wave zoom full
+if {![batch_mode]} { wave zoom full }
 
 # Stop capturing: later output goes back to the default transcript
 transcript file transcript
