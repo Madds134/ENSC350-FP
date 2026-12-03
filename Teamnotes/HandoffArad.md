@@ -2,7 +2,83 @@
 
 **From:** Madden · **Date:** 2026-12-01 · **Demo:** Thu 2026-12-03
 
-## TL;DR
+## Update 2026-12-02 (evening): read this before the demo
+
+### Where your three tasks stand
+
+| Task | Status |
+|---|---|
+| 1. Review `GenExecUnitVectors.py` | **Still open.** Please read it tonight. The vectors are your area, so expect demo questions on them. |
+| 2. TS vector set (§3.3) | **Done by me**, to keep the timing runs moving. See below. |
+| 3. Cleanup question (§3.4) | **Still open. Please reply tonight.** These are still in the repo root: `LogicC4.qpf/.qsf`, `Synthesis/LogicC4/`, `modelsim.ini`, `Source/`, `Testbench/`, `Scripts/`, `Transcripts/`, `TestVectors/`. None of them may be in the submission. Say "OK to remove" or tell me which to keep. |
+
+### What changed in the vectors and the TB
+
+- **The generator takes N:** `python GenExecUnitVectors.py [N]`, default 64.
+  - It writes `ExecUnit00.tvs` (FS, 63 vectors) and `ExecUnit01.tvs` (TS, 29 vectors).
+  - At other widths, it writes `_N16` / `_N32` versions.
+  - The N = 64 files are byte-identical to before.
+- **The TS set `ExecUnit01.tvs` has 29 vectors, aimed at the paths STA reported as critical:**
+  - **ripple-slt (8):** a full carry ripple into slt/sltu → Y(0). This is the Ripple STA path.
+  - **ripple-sub / ripple-add (6):** a full ripple to the sum MSB and Zero (the A2 path).
+  - **ripple-add0 (3):** A + ~A with AddnSub = 0, where a 0 has to ripple the whole way.
+    - Added after a probe found that **CarrySkip's worst case wasn't covered**: its slowest path is the A + ~A, carry-in-0 case, which the earlier set never hit.
+  - **ripple-word (2):** a ripple to bit 31, then the sign extension.
+  - **shift / word-shift (8):** shift by 63 (every stage select), sign fill, and the C4 shifter STA path A[27] → Y[0].
+  - **logic (2):** so that every FuncClass appears.
+- **TB bug found and fixed:** `StableTime` in `TBExecUnit` went from 20 ns to **60 ns**.
+  - A Ripple slt output on C4 stayed quiet for more than 20 ns mid-ripple, then changed again.
+  - The TB then measured too early and reported X.
+  - StableTime has to be longer than the longest quiet gap inside a ripple, not just "a few gate delays". There's a comment in the TB.
+
+### What we built and measured (all scripted)
+
+- **Candidates:**
+  - 8 adders × SepS6x2 (the adder sweep).
+  - FastRipple × 13 shifter variants (the shifter sweep). The shifters come in three families:
+    - **Sep**: 3 separate chains;
+    - **Mrg**: srl and sra share one chain;
+    - **One**: a single chain, with sll done by bit-reversing in and out.
+  - A **baseline device**: the standalone ripple adder.
+  - An **N-sweep** at N = 16/32/64: {Ripple, FastRipple, KoggeStone} × {SepS6x2, MrgE3x4, OneE3x4}.
+- Each candidate is built on both Cyclone IV (EP4CE115F29C7) and Arria II (EP2AGX45DF29C6).
+- **Every candidate passes FS 63/0 and TS 29/0.** That's 84 TS runs: 48 at N = 64, 18 at N = 32, 18 at N = 16.
+- **Headline results (C4 LE / ns at N = 64):**
+
+  | Design | C4 LE | C4 ns | Note |
+  |---|---|---|---|
+  | RippleSepS6x2 (start) | 1,727 | 34.66 | |
+  | FastRippleSepS6x2 | 1,722 | 15.54 | adder sweep winner: same cost, 2.2× faster |
+  | FastRippleMrgE3x4 | 1,212 | 13.59 | fastest overall |
+  | FastRippleOneE3x4 | 912 | 14.69 | cheapest |
+
+- **The N-sweep says the same thing at every width:** FastRipple is the best adder, Mrg the fastest shifter and One the cheapest. KoggeStone never pays off.
+- **Final three topologies: not decided yet.** The leading option is Speed = FastRippleMrgE3x4, Cost = FastRippleOneE3x4, Balanced = FastRippleOneE2x8.
+- All numbers are in `Documentation/OutputFiles/` (`CostResults*.csv`, `TimingResults.csv`).
+
+### For the demo (Thu): be ready to explain
+
+The individual-questions part is 20 minutes, and everyone gets asked. For your parts:
+
+1. **The FS set:**
+   - why it's directed and has only 63 vectors (the adder and shifter are verified exhaustively on their own, so the ExU set proves integration);
+   - the 9 categories;
+   - the bit-coverage check the script prints.
+2. **The TS set:** why each group is there (table above), and why CarrySkip needed the carry-in-0 vectors.
+3. **The TB:**
+   - X on every input between vectors, so every vector has rising and falling edges;
+   - delay = the time from the input change until the outputs have been stable for StableTime;
+   - why StableTime is 60 ns.
+4. **LogicUnit:** LUI just passes B; the encodings are in §2.
+5. **Running it:**
+   - from `Simulation/`: `do CompileExecUnit.do`, then any `FSExecUnit<Adder><Shifter>.do`;
+   - for TS: `source MakeTS.tcl` then `do TS<Candidate>.do`.
+
+**Lab PC: tomorrow morning, as a group.** We'll recreate the project, synthesize, and run the scripts once before the demo slot.
+
+---
+
+## TL;DR (original, 2026-12-01)
 
 - Your **LogicUnit** is in the integrated **ExecUnit**, and it passes every legal vector in your `Vectors64.txt`.
 - **ControlUnit is retired.** Its output muxes are now inside ExecUnit, following the L10 p.15 structure.
