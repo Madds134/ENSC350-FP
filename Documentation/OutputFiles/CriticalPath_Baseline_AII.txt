@@ -1,0 +1,361 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -29.881 
+
+Tcl Command:
+    report_timing -setup -show_routing -file Documentation/OutputFiles/CriticalPath_Baseline_AII.txt -from * -to * -npaths 1 -detail full_path
+
+Options:
+    -from * 
+    -to * 
+    -setup 
+    -npaths 1 
+    -show_routing 
+    -detail full_path 
+    -file {Documentation/OutputFiles/CriticalPath_Baseline_AII.txt} 
+
+Delay Model:
+    Slow 900mV 0C Model
+
++-----------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                    ;
++---------+-----------+---------+--------------+-------------+--------------+------------+------------+
+; Slack   ; From Node ; To Node ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++---------+-----------+---------+--------------+-------------+--------------+------------+------------+
+; -29.881 ; B[0]      ; S[62]   ; n/a          ; n/a         ; 1.000        ; 0.000      ; 30.881     ;
++---------+-----------+---------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is -29.881 (VIOLATED)
+===============================================================================
++------------------------------------------+
+; Path Summary                             ;
++---------------------+--------------------+
+; Property            ; Value              ;
++---------------------+--------------------+
+; From Node           ; B[0]               ;
+; To Node             ; S[62]              ;
+; Launch Clock        ; n/a                ;
+; Latch Clock         ; n/a                ;
+; Max Delay Exception ; 1.000              ;
+; Data Arrival Time   ; 30.881             ;
+; Data Required Time  ; 1.000              ;
+; Slack               ; -29.881 (VIOLATED) ;
++---------------------+--------------------+
+
++--------------------------------------------------------------------------------------------------+
+; Statistics                                                                                       ;
++-------------------------------------+--------+-------+-------------+------------+--------+-------+
+; Property                            ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max   ;
++-------------------------------------+--------+-------+-------------+------------+--------+-------+
+; Setup Relationship (from Max Delay) ; 1.000  ;       ;             ;            ;        ;       ;
+; Clock Skew                          ; 0.000  ;       ;             ;            ;        ;       ;
+; Data Delay                          ; 30.881 ;       ;             ;            ;        ;       ;
+; Number of Logic Levels              ;        ; 59    ;             ;            ;        ;       ;
+; Physical Delays                     ;        ;       ;             ;            ;        ;       ;
+;  Arrival Path                       ;        ;       ;             ;            ;        ;       ;
+;   Clock                             ;        ;       ;             ;            ;        ;       ;
+;    Clock Network (Lumped)           ;        ; 1     ; 0.000       ;            ; 0.000  ; 0.000 ;
+;   Data                              ;        ;       ;             ;            ;        ;       ;
+;    IC                               ;        ; 60    ; -0.013      ; 0          ; -0.002 ; 0.000 ;
+;    Cell                             ;        ; 61    ; 15.256      ; 49         ; 0.000  ; 2.680 ;
+;    Routing Element                  ;        ; 143   ; 15.638      ; 51         ; -0.004 ; 1.146 ;
+;  Required Path                      ;        ;       ;             ;            ;        ;       ;
+;   Clock                             ;        ;       ;             ;            ;        ;       ;
+;    Clock Network (Lumped)           ;        ; 1     ; 0.000       ;            ; 0.000  ; 0.000 ;
++-------------------------------------+--------+-------+-------------+------------+--------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                          ;
++----------+----------+----+------+--------+-------------------------------------------+---------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                                  ; Element             ;
++----------+----------+----+------+--------+-------------------------------------------+---------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                                           ; launch edge time    ;
+; 0.000    ; 0.000    ;    ;      ;        ;                                           ; clock path          ;
+;   0.000  ;   0.000  ; R  ;      ;        ;                                           ; clock network delay ;
+; 0.000    ; 0.000    ; F  ; iExt ; 1      ; PIN_A2                                    ; B[0]                ;
+; 30.881   ; 30.881   ;    ;      ;        ;                                           ; data path           ;
+;   0.000  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X59_Y46_N31                         ; TITAN_IO_PAD        ;
+;   0.000  ;   0.000  ; FF ; IC   ; 1      ; IOIBUF_X59_Y46_N32                        ; B[0]~input|i        ;
+;   0.682  ;   0.682  ; FF ; CELL ; 4      ; IOIBUF_X59_Y46_N32                        ; B[0]~input|o        ;
+;   1.828  ;   1.146  ;    ; RE   ; 2      ; IOIBUF_X59_Y46_N32                        ; TITAN_IO_IBUF       ;
+;   1.870  ;   0.042  ;    ; RE   ; 2      ; IO_DATAIN_X59_Y46_N1_I1                   ; IO_DATAIN           ;
+;   2.062  ;   0.192  ;    ; RE   ; 1      ; C4_X58_Y47_N0_I12                         ; V_SEG4              ;
+;   2.254  ;   0.192  ;    ; RE   ; 1      ; R4_X57_Y47_N0_I62                         ; H_SEG4              ;
+;   2.423  ;   0.169  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X58_Y47_N0_I40         ; LAB_LINE            ;
+;   2.423  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N34                       ; C[1]~1|datad        ;
+;   2.728  ;   0.305  ; FF ; CELL ; 2      ; LABCELL_X58_Y47_N34                       ; C[1]~1|combout      ;
+;   2.728  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N34                       ; TITAN_LCELL_COMB    ;
+;   2.915  ;   0.187  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I17                 ; LOCAL_LINE          ;
+;   2.915  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N14                       ; C[2]~2|datac        ;
+;   3.200  ;   0.285  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N14                       ; C[2]~2|combout      ;
+;   3.203  ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N14                       ; TITAN_LCELL_COMB    ;
+;   3.386  ;   0.183  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y47_N0_I7                  ; LOCAL_LINE          ;
+;   3.386  ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y47_N28                       ; C[3]~4|dataf        ;
+;   3.502  ;   0.116  ; RF ; CELL ; 2      ; LABCELL_X58_Y47_N28                       ; C[3]~4|combout      ;
+;   3.502  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N28                       ; TITAN_LCELL_COMB    ;
+;   3.705  ;   0.203  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I14                 ; LOCAL_LINE          ;
+;   3.705  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N16                       ; C[4]~5|datac        ;
+;   3.980  ;   0.275  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N16                       ; C[4]~5|combout      ;
+;   3.983  ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N16                       ; TITAN_LCELL_COMB    ;
+;   4.165  ;   0.182  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y47_N0_I8                  ; LOCAL_LINE          ;
+;   4.165  ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y47_N26                       ; C[5]~7|dataf        ;
+;   4.275  ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X58_Y47_N26                       ; C[5]~7|combout      ;
+;   4.275  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N26                       ; TITAN_LCELL_COMB    ;
+;   4.455  ;   0.180  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I13                 ; LOCAL_LINE          ;
+;   4.455  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N36                       ; C[6]~8|datad        ;
+;   4.828  ;   0.373  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N36                       ; C[6]~8|combout      ;
+;   4.829  ;   0.001  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N36                       ; TITAN_LCELL_COMB    ;
+;   4.870  ;   0.041  ;    ; RE   ; 1      ; LE_BUFFER_X58_Y47_N0_I36                  ; LE_BUFFER           ;
+;   5.150  ;   0.280  ;    ; RE   ; 2      ; LOCAL_INTERCONNECT_X58_Y47_N0_I23         ; LAB_LINE            ;
+;   5.150  ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y47_N4                        ; C[7]~10|dataf       ;
+;   5.266  ;   0.116  ; RF ; CELL ; 2      ; LABCELL_X58_Y47_N4                        ; C[7]~10|combout     ;
+;   5.266  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N4                        ; TITAN_LCELL_COMB    ;
+;   5.437  ;   0.171  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I2                  ; LOCAL_LINE          ;
+;   5.437  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N6                        ; C[8]~11|datad       ;
+;   5.768  ;   0.331  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N6                        ; C[8]~11|combout     ;
+;   5.771  ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N6                        ; TITAN_LCELL_COMB    ;
+;   5.937  ;   0.166  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y47_N0_I3                  ; LOCAL_LINE          ;
+;   5.937  ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y47_N0                        ; C[9]~13|dataf       ;
+;   6.053  ;   0.116  ; RF ; CELL ; 2      ; LABCELL_X58_Y47_N0                        ; C[9]~13|combout     ;
+;   6.053  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N0                        ; TITAN_LCELL_COMB    ;
+;   6.260  ;   0.207  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I0                  ; LOCAL_LINE          ;
+;   6.260  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N24                       ; C[10]~14|datac      ;
+;   6.535  ;   0.275  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N24                       ; C[10]~14|combout    ;
+;   6.538  ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N24                       ; TITAN_LCELL_COMB    ;
+;   6.701  ;   0.163  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y47_N0_I12                 ; LOCAL_LINE          ;
+;   6.701  ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y47_N22                       ; C[11]~16|dataf      ;
+;   6.811  ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X58_Y47_N22                       ; C[11]~16|combout    ;
+;   6.811  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N22                       ; TITAN_LCELL_COMB    ;
+;   7.002  ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I11                 ; LOCAL_LINE          ;
+;   7.002  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N38                       ; C[12]~17|datac      ;
+;   7.287  ;   0.285  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N38                       ; C[12]~17|combout    ;
+;   7.290  ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N38                       ; TITAN_LCELL_COMB    ;
+;   7.458  ;   0.168  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y47_N0_I19                 ; LOCAL_LINE          ;
+;   7.458  ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y47_N30                       ; C[13]~19|dataf      ;
+;   7.568  ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X58_Y47_N30                       ; C[13]~19|combout    ;
+;   7.568  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y47_N30                       ; TITAN_LCELL_COMB    ;
+;   7.750  ;   0.182  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y47_N0_I15                 ; LOCAL_LINE          ;
+;   7.750  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y47_N12                       ; C[14]~20|datad      ;
+;   8.123  ;   0.373  ; FR ; CELL ; 3      ; LABCELL_X58_Y47_N12                       ; C[14]~20|combout    ;
+;   8.122  ;   -0.001 ;    ; RE   ; 1      ; LABCELL_X58_Y47_N12                       ; TITAN_LCELL_COMB    ;
+;   8.155  ;   0.033  ;    ; RE   ; 1      ; LE_BUFFER_X58_Y47_N0_I12                  ; LE_BUFFER           ;
+;   8.322  ;   0.167  ;    ; RE   ; 1      ; R4_X55_Y47_N0_I57                         ; H_SEG4              ;
+;   8.322  ;   0.000  ;    ; RE   ; 1      ; R20_C12_INTERCONNECT_DRIVER_X56_Y47_N0_I1 ; WIRE_MUX            ;
+;   8.666  ;   0.344  ;    ; RE   ; 1      ; C12_X56_Y35_N0_I1                         ; V_SEG12             ;
+;   8.666  ;   0.000  ;    ; RE   ; 1      ; R20_C12_INTERCONNECT_DRIVER_X56_Y35_N0_I0 ; WIRE_MUX            ;
+;   9.022  ;   0.356  ;    ; RE   ; 1      ; C12_X56_Y23_N0_I1                         ; V_SEG12             ;
+;   9.190  ;   0.168  ;    ; RE   ; 1      ; R4_X57_Y23_N0_I1                          ; H_SEG4              ;
+;   9.475  ;   0.285  ;    ; RE   ; 3      ; LOCAL_INTERCONNECT_X58_Y23_N0_I27         ; LAB_LINE            ;
+;   9.473  ;   -0.002 ; RR ; IC   ; 1      ; LABCELL_X58_Y23_N26                       ; C[15]~22|dataf      ;
+;   9.583  ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X58_Y23_N26                       ; C[15]~22|combout    ;
+;   9.583  ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y23_N26                       ; TITAN_LCELL_COMB    ;
+;   9.770  ;   0.187  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y23_N0_I13                 ; LOCAL_LINE          ;
+;   9.770  ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y23_N38                       ; C[16]~23|datac      ;
+;   10.055 ;   0.285  ; FR ; CELL ; 3      ; LABCELL_X58_Y23_N38                       ; C[16]~23|combout    ;
+;   10.058 ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y23_N38                       ; TITAN_LCELL_COMB    ;
+;   10.236 ;   0.178  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y23_N0_I19                 ; LOCAL_LINE          ;
+;   10.236 ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y23_N4                        ; C[17]~25|dataf      ;
+;   10.352 ;   0.116  ; RF ; CELL ; 2      ; LABCELL_X58_Y23_N4                        ; C[17]~25|combout    ;
+;   10.352 ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y23_N4                        ; TITAN_LCELL_COMB    ;
+;   10.555 ;   0.203  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y23_N0_I2                  ; LOCAL_LINE          ;
+;   10.555 ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y23_N28                       ; C[18]~26|datac      ;
+;   10.830 ;   0.275  ; FR ; CELL ; 3      ; LABCELL_X58_Y23_N28                       ; C[18]~26|combout    ;
+;   10.833 ;   0.003  ;    ; RE   ; 2      ; LABCELL_X58_Y23_N28                       ; TITAN_LCELL_COMB    ;
+;   11.000 ;   0.167  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y23_N0_I14                 ; LOCAL_LINE          ;
+;   11.000 ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y23_N20                       ; C[19]~28|dataf      ;
+;   11.116 ;   0.116  ; RF ; CELL ; 2      ; LABCELL_X58_Y23_N20                       ; C[19]~28|combout    ;
+;   11.114 ;   -0.002 ;    ; RE   ; 2      ; LABCELL_X58_Y23_N20                       ; TITAN_LCELL_COMB    ;
+;   11.309 ;   0.195  ;    ; RE   ; 1      ; LOCAL_LINE_X58_Y23_N0_I10                 ; LOCAL_LINE          ;
+;   11.308 ;   -0.001 ; FF ; IC   ; 1      ; LABCELL_X58_Y23_N0                        ; C[20]~29|datac      ;
+;   11.583 ;   0.275  ; FR ; CELL ; 3      ; LABCELL_X58_Y23_N0                        ; C[20]~29|combout    ;
+;   11.586 ;   0.003  ;    ; RE   ; 3      ; LABCELL_X58_Y23_N0                        ; TITAN_LCELL_COMB    ;
+;   11.625 ;   0.039  ;    ; RE   ; 1      ; LE_BUFFER_X58_Y23_N0_I1                   ; LE_BUFFER           ;
+;   11.862 ;   0.237  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X57_Y23_N0_I0          ; LAB_LINE            ;
+;   11.862 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N34                      ; C[21]~31|dataf      ;
+;   11.972 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N34                      ; C[21]~31|combout    ;
+;   11.972 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N34                      ; TITAN_LCELL_COMB    ;
+;   12.160 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I17                 ; LOCAL_LINE          ;
+;   12.160 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N6                       ; C[22]~32|datac      ;
+;   12.536 ;   0.376  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N6                       ; C[22]~32|combout    ;
+;   12.539 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N6                       ; TITAN_LCELL_COMB    ;
+;   12.704 ;   0.165  ;    ; RE   ; 2      ; LOCAL_LINE_X57_Y23_N0_I3                  ; LOCAL_LINE          ;
+;   12.704 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N8                       ; C[23]~34|dataf      ;
+;   12.820 ;   0.116  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N8                       ; C[23]~34|combout    ;
+;   12.820 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N8                       ; TITAN_LCELL_COMB    ;
+;   13.014 ;   0.194  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I4                  ; LOCAL_LINE          ;
+;   13.014 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N28                      ; C[24]~35|datac      ;
+;   13.289 ;   0.275  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N28                      ; C[24]~35|combout    ;
+;   13.292 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N28                      ; TITAN_LCELL_COMB    ;
+;   13.478 ;   0.186  ;    ; RE   ; 2      ; LOCAL_LINE_X57_Y23_N0_I14                 ; LOCAL_LINE          ;
+;   13.478 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N0                       ; C[25]~37|dataf      ;
+;   13.594 ;   0.116  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N0                       ; C[25]~37|combout    ;
+;   13.594 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N0                       ; TITAN_LCELL_COMB    ;
+;   13.764 ;   0.170  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I0                  ; LOCAL_LINE          ;
+;   13.764 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N2                       ; C[26]~38|datad      ;
+;   14.095 ;   0.331  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N2                       ; C[26]~38|combout    ;
+;   14.098 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N2                       ; TITAN_LCELL_COMB    ;
+;   14.275 ;   0.177  ;    ; RE   ; 2      ; LOCAL_LINE_X57_Y23_N0_I1                  ; LOCAL_LINE          ;
+;   14.275 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N18                      ; C[27]~40|dataf      ;
+;   14.385 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N18                      ; C[27]~40|combout    ;
+;   14.385 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N18                      ; TITAN_LCELL_COMB    ;
+;   14.563 ;   0.178  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I9                  ; LOCAL_LINE          ;
+;   14.563 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N16                      ; C[28]~41|datac      ;
+;   14.838 ;   0.275  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N16                      ; C[28]~41|combout    ;
+;   14.841 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N16                      ; TITAN_LCELL_COMB    ;
+;   15.017 ;   0.176  ;    ; RE   ; 2      ; LOCAL_LINE_X57_Y23_N0_I8                  ; LOCAL_LINE          ;
+;   15.017 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N22                      ; C[29]~42|dataf      ;
+;   15.127 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N22                      ; C[29]~42|combout    ;
+;   15.127 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N22                      ; TITAN_LCELL_COMB    ;
+;   15.302 ;   0.175  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I11                 ; LOCAL_LINE          ;
+;   15.302 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N26                      ; C[30]~44|datac      ;
+;   15.678 ;   0.376  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N26                      ; C[30]~44|combout    ;
+;   15.678 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N26                      ; TITAN_LCELL_COMB    ;
+;   15.720 ;   0.042  ;    ; RE   ; 1      ; LE_BUFFER_X57_Y23_N0_I27                  ; LE_BUFFER           ;
+;   15.975 ;   0.255  ;    ; RE   ; 2      ; LOCAL_INTERCONNECT_X57_Y23_N0_I43         ; LAB_LINE            ;
+;   15.975 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N30                      ; C[31]~46|dataf      ;
+;   16.085 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N30                      ; C[31]~46|combout    ;
+;   16.085 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N30                      ; TITAN_LCELL_COMB    ;
+;   16.255 ;   0.170  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I15                 ; LOCAL_LINE          ;
+;   16.255 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N20                      ; C[32]~47|datad      ;
+;   16.628 ;   0.373  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N20                      ; C[32]~47|combout    ;
+;   16.631 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N20                      ; TITAN_LCELL_COMB    ;
+;   16.817 ;   0.186  ;    ; RE   ; 2      ; LOCAL_LINE_X57_Y23_N0_I10                 ; LOCAL_LINE          ;
+;   16.817 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X57_Y23_N4                       ; C[33]~49|dataf      ;
+;   16.933 ;   0.116  ; RF ; CELL ; 2      ; MLABCELL_X57_Y23_N4                       ; C[33]~49|combout    ;
+;   16.933 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N4                       ; TITAN_LCELL_COMB    ;
+;   17.132 ;   0.199  ;    ; RE   ; 1      ; LOCAL_LINE_X57_Y23_N0_I2                  ; LOCAL_LINE          ;
+;   17.132 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X57_Y23_N36                      ; C[34]~50|datac      ;
+;   17.407 ;   0.275  ; FR ; CELL ; 3      ; MLABCELL_X57_Y23_N36                      ; C[34]~50|combout    ;
+;   17.408 ;   0.001  ;    ; RE   ; 2      ; MLABCELL_X57_Y23_N36                      ; TITAN_LCELL_COMB    ;
+;   17.445 ;   0.037  ;    ; RE   ; 1      ; LE_BUFFER_X57_Y23_N0_I36                  ; LE_BUFFER           ;
+;   17.549 ;   0.104  ;    ; RE   ; 1      ; R4_X58_Y23_N0_I17                         ; H_SEG4              ;
+;   17.549 ;   0.000  ;    ; RE   ; 1      ; R20_C12_INTERCONNECT_DRIVER_X58_Y23_N0_I3 ; WIRE_MUX            ;
+;   18.023 ;   0.474  ;    ; RE   ; 1      ; C12_X58_Y11_N0_I1                         ; V_SEG12             ;
+;   18.229 ;   0.206  ;    ; RE   ; 1      ; R4_X55_Y15_N0_I67                         ; H_SEG4              ;
+;   18.532 ;   0.303  ;    ; RE   ; 2      ; LOCAL_INTERCONNECT_X54_Y15_N0_I25         ; LAB_LINE            ;
+;   18.532 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X54_Y15_N30                      ; C[35]~52|dataf      ;
+;   18.642 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X54_Y15_N30                      ; C[35]~52|combout    ;
+;   18.642 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X54_Y15_N30                      ; TITAN_LCELL_COMB    ;
+;   18.817 ;   0.175  ;    ; RE   ; 1      ; LOCAL_LINE_X54_Y15_N0_I15                 ; LOCAL_LINE          ;
+;   18.817 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X54_Y15_N28                      ; C[36]~53|datad      ;
+;   19.190 ;   0.373  ; FR ; CELL ; 3      ; MLABCELL_X54_Y15_N28                      ; C[36]~53|combout    ;
+;   19.193 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X54_Y15_N28                      ; TITAN_LCELL_COMB    ;
+;   19.362 ;   0.169  ;    ; RE   ; 2      ; LOCAL_LINE_X54_Y15_N0_I14                 ; LOCAL_LINE          ;
+;   19.362 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X54_Y15_N26                      ; C[37]~55|dataf      ;
+;   19.472 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X54_Y15_N26                      ; C[37]~55|combout    ;
+;   19.472 ;   0.000  ;    ; RE   ; 2      ; MLABCELL_X54_Y15_N26                      ; TITAN_LCELL_COMB    ;
+;   19.660 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X54_Y15_N0_I13                 ; LOCAL_LINE          ;
+;   19.660 ;   0.000  ; FF ; IC   ; 1      ; MLABCELL_X54_Y15_N6                       ; C[38]~56|datac      ;
+;   20.036 ;   0.376  ; FR ; CELL ; 3      ; MLABCELL_X54_Y15_N6                       ; C[38]~56|combout    ;
+;   20.039 ;   0.003  ;    ; RE   ; 2      ; MLABCELL_X54_Y15_N6                       ; TITAN_LCELL_COMB    ;
+;   20.202 ;   0.163  ;    ; RE   ; 2      ; LOCAL_LINE_X54_Y15_N0_I3                  ; LOCAL_LINE          ;
+;   20.202 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X54_Y15_N8                       ; C[39]~58|dataf      ;
+;   20.318 ;   0.116  ; RF ; CELL ; 2      ; MLABCELL_X54_Y15_N8                       ; C[39]~58|combout    ;
+;   20.316 ;   -0.002 ;    ; RE   ; 1      ; MLABCELL_X54_Y15_N8                       ; TITAN_LCELL_COMB    ;
+;   20.490 ;   0.174  ;    ; RE   ; 2      ; LOCAL_LINE_X54_Y15_N0_I4                  ; LOCAL_LINE          ;
+;   20.489 ;   -0.001 ; FF ; IC   ; 1      ; MLABCELL_X54_Y15_N14                      ; C[40]~59|datad      ;
+;   20.820 ;   0.331  ; FR ; CELL ; 3      ; MLABCELL_X54_Y15_N14                      ; C[40]~59|combout    ;
+;   20.820 ;   0.000  ;    ; RE   ; 1      ; MLABCELL_X54_Y15_N14                      ; TITAN_LCELL_COMB    ;
+;   21.000 ;   0.180  ;    ; RE   ; 3      ; LOCAL_LINE_X54_Y15_N0_I7                  ; LOCAL_LINE          ;
+;   21.000 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X54_Y15_N34                      ; C[41]~61|dataf      ;
+;   21.110 ;   0.110  ; RF ; CELL ; 2      ; MLABCELL_X54_Y15_N34                      ; C[41]~61|combout    ;
+;   21.108 ;   -0.002 ;    ; RE   ; 1      ; MLABCELL_X54_Y15_N34                      ; TITAN_LCELL_COMB    ;
+;   21.291 ;   0.183  ;    ; RE   ; 2      ; LOCAL_LINE_X54_Y15_N0_I17                 ; LOCAL_LINE          ;
+;   21.290 ;   -0.001 ; FF ; IC   ; 1      ; MLABCELL_X54_Y15_N16                      ; C[42]~62|datad      ;
+;   21.663 ;   0.373  ; FR ; CELL ; 3      ; MLABCELL_X54_Y15_N16                      ; C[42]~62|combout    ;
+;   21.663 ;   0.000  ;    ; RE   ; 1      ; MLABCELL_X54_Y15_N16                      ; TITAN_LCELL_COMB    ;
+;   21.836 ;   0.173  ;    ; RE   ; 3      ; LOCAL_LINE_X54_Y15_N0_I8                  ; LOCAL_LINE          ;
+;   21.836 ;   0.000  ; RR ; IC   ; 1      ; MLABCELL_X54_Y15_N4                       ; C[43]~64|dataf      ;
+;   21.952 ;   0.116  ; RF ; CELL ; 2      ; MLABCELL_X54_Y15_N4                       ; C[43]~64|combout    ;
+;   21.950 ;   -0.002 ;    ; RE   ; 1      ; MLABCELL_X54_Y15_N4                       ; TITAN_LCELL_COMB    ;
+;   22.155 ;   0.205  ;    ; RE   ; 2      ; LOCAL_LINE_X54_Y15_N0_I2                  ; LOCAL_LINE          ;
+;   22.154 ;   -0.001 ; FF ; IC   ; 1      ; MLABCELL_X54_Y15_N20                      ; C[44]~65|datac      ;
+;   22.429 ;   0.275  ; FR ; CELL ; 3      ; MLABCELL_X54_Y15_N20                      ; C[44]~65|combout    ;
+;   22.428 ;   -0.001 ;    ; RE   ; 1      ; MLABCELL_X54_Y15_N20                      ; TITAN_LCELL_COMB    ;
+;   22.455 ;   0.027  ;    ; RE   ; 1      ; LE_BUFFER_X54_Y15_N0_I20                  ; LE_BUFFER           ;
+;   22.667 ;   0.212  ;    ; RE   ; 3      ; LOCAL_INTERCONNECT_X55_Y15_N0_I39         ; LAB_LINE            ;
+;   22.666 ;   -0.001 ; RR ; IC   ; 1      ; LABCELL_X55_Y15_N30                       ; C[45]~67|dataf      ;
+;   22.776 ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X55_Y15_N30                       ; C[45]~67|combout    ;
+;   22.776 ;   0.000  ;    ; RE   ; 2      ; LABCELL_X55_Y15_N30                       ; TITAN_LCELL_COMB    ;
+;   22.970 ;   0.194  ;    ; RE   ; 1      ; LOCAL_LINE_X55_Y15_N0_I15                 ; LOCAL_LINE          ;
+;   22.970 ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X55_Y15_N2                        ; C[46]~68|datac      ;
+;   23.255 ;   0.285  ; FR ; CELL ; 3      ; LABCELL_X55_Y15_N2                        ; C[46]~68|combout    ;
+;   23.255 ;   0.000  ;    ; RE   ; 1      ; LABCELL_X55_Y15_N2                        ; TITAN_LCELL_COMB    ;
+;   23.459 ;   0.204  ;    ; RE   ; 3      ; LOCAL_LINE_X55_Y15_N0_I1                  ; LOCAL_LINE          ;
+;   23.459 ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X55_Y15_N26                       ; C[47]~70|dataf      ;
+;   23.569 ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X55_Y15_N26                       ; C[47]~70|combout    ;
+;   23.569 ;   0.000  ;    ; RE   ; 2      ; LABCELL_X55_Y15_N26                       ; TITAN_LCELL_COMB    ;
+;   23.757 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X55_Y15_N0_I13                 ; LOCAL_LINE          ;
+;   23.757 ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X55_Y15_N6                        ; C[48]~71|datac      ;
+;   24.042 ;   0.285  ; FR ; CELL ; 3      ; LABCELL_X55_Y15_N6                        ; C[48]~71|combout    ;
+;   24.042 ;   0.000  ;    ; RE   ; 1      ; LABCELL_X55_Y15_N6                        ; TITAN_LCELL_COMB    ;
+;   24.210 ;   0.168  ;    ; RE   ; 3      ; LOCAL_LINE_X55_Y15_N0_I3                  ; LOCAL_LINE          ;
+;   24.210 ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X55_Y15_N10                       ; C[49]~73|dataf      ;
+;   24.320 ;   0.110  ; RF ; CELL ; 2      ; LABCELL_X55_Y15_N10                       ; C[49]~73|combout    ;
+;   24.320 ;   0.000  ;    ; RE   ; 2      ; LABCELL_X55_Y15_N10                       ; TITAN_LCELL_COMB    ;
+;   24.512 ;   0.192  ;    ; RE   ; 1      ; LOCAL_LINE_X55_Y15_N0_I5                  ; LOCAL_LINE          ;
+;   24.512 ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X55_Y15_N38                       ; C[50]~74|datac      ;
+;   24.797 ;   0.285  ; FR ; CELL ; 3      ; LABCELL_X55_Y15_N38                       ; C[50]~74|combout    ;
+;   24.797 ;   0.000  ;    ; RE   ; 1      ; LABCELL_X55_Y15_N38                       ; TITAN_LCELL_COMB    ;
+;   24.958 ;   0.161  ;    ; RE   ; 3      ; LOCAL_LINE_X55_Y15_N0_I19                 ; LOCAL_LINE          ;
+;   24.958 ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X55_Y15_N36                       ; C[51]~76|dataf      ;
+;   25.074 ;   0.116  ; RF ; CELL ; 2      ; LABCELL_X55_Y15_N36                       ; C[51]~76|combout    ;
+;   25.073 ;   -0.001 ;    ; RE   ; 2      ; LABCELL_X55_Y15_N36                       ; TITAN_LCELL_COMB    ;
+;   25.149 ;   0.076  ;    ; RE   ; 1      ; LE_BUFFER_X55_Y15_N0_I36                  ; LE_BUFFER           ;
+;   25.265 ;   0.116  ;    ; RE   ; 1      ; R4_X56_Y15_N0_I33                         ; H_SEG4              ;
+;   25.488 ;   0.223  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X58_Y15_N0_I50         ; LAB_LINE            ;
+;   25.487 ;   -0.001 ; FF ; IC   ; 1      ; LABCELL_X58_Y15_N2                        ; C[52]~77|datae      ;
+;   25.785 ;   0.298  ; FR ; CELL ; 3      ; LABCELL_X58_Y15_N2                        ; C[52]~77|combout    ;
+;   25.785 ;   0.000  ;    ; RE   ; 1      ; LABCELL_X58_Y15_N2                        ; TITAN_LCELL_COMB    ;
+;   25.969 ;   0.184  ;    ; RE   ; 3      ; LOCAL_LINE_X58_Y15_N0_I1                  ; LOCAL_LINE          ;
+;   25.969 ;   0.000  ; RR ; IC   ; 1      ; LABCELL_X58_Y15_N32                       ; C[54]~83|dataf      ;
+;   26.085 ;   0.116  ; RF ; CELL ; 3      ; LABCELL_X58_Y15_N32                       ; C[54]~83|combout    ;
+;   26.083 ;   -0.002 ;    ; RE   ; 1      ; LABCELL_X58_Y15_N32                       ; TITAN_LCELL_COMB    ;
+;   26.295 ;   0.212  ;    ; RE   ; 3      ; LOCAL_LINE_X58_Y15_N0_I16                 ; LOCAL_LINE          ;
+;   26.294 ;   -0.001 ; FF ; IC   ; 1      ; LABCELL_X58_Y15_N16                       ; C[56]~82|dataf      ;
+;   26.391 ;   0.097  ; FF ; CELL ; 3      ; LABCELL_X58_Y15_N16                       ; C[56]~82|combout    ;
+;   26.391 ;   0.000  ;    ; RE   ; 2      ; LABCELL_X58_Y15_N16                       ; TITAN_LCELL_COMB    ;
+;   26.580 ;   0.189  ;    ; RE   ; 2      ; LOCAL_LINE_X58_Y15_N0_I8                  ; LOCAL_LINE          ;
+;   26.580 ;   0.000  ; FF ; IC   ; 1      ; LABCELL_X58_Y15_N10                       ; C[58]~81|dataf      ;
+;   26.666 ;   0.086  ; FF ; CELL ; 3      ; LABCELL_X58_Y15_N10                       ; C[58]~81|combout    ;
+;   26.664 ;   -0.002 ;    ; RE   ; 1      ; LABCELL_X58_Y15_N10                       ; TITAN_LCELL_COMB    ;
+;   26.871 ;   0.207  ;    ; RE   ; 3      ; LOCAL_LINE_X58_Y15_N0_I5                  ; LOCAL_LINE          ;
+;   26.870 ;   -0.001 ; FF ; IC   ; 1      ; LABCELL_X58_Y15_N24                       ; C[60]~80|dataf      ;
+;   26.967 ;   0.097  ; FF ; CELL ; 3      ; LABCELL_X58_Y15_N24                       ; C[60]~80|combout    ;
+;   26.965 ;   -0.002 ;    ; RE   ; 1      ; LABCELL_X58_Y15_N24                       ; TITAN_LCELL_COMB    ;
+;   27.151 ;   0.186  ;    ; RE   ; 3      ; LOCAL_LINE_X58_Y15_N0_I12                 ; LOCAL_LINE          ;
+;   27.150 ;   -0.001 ; FF ; IC   ; 1      ; LABCELL_X58_Y15_N38                       ; C[62]~79|dataf      ;
+;   27.236 ;   0.086  ; FF ; CELL ; 4      ; LABCELL_X58_Y15_N38                       ; C[62]~79|combout    ;
+;   27.234 ;   -0.002 ;    ; RE   ; 1      ; LABCELL_X58_Y15_N38                       ; TITAN_LCELL_COMB    ;
+;   27.444 ;   0.210  ;    ; RE   ; 4      ; LOCAL_LINE_X58_Y15_N0_I19                 ; LOCAL_LINE          ;
+;   27.443 ;   -0.001 ; FF ; IC   ; 1      ; LABCELL_X58_Y15_N12                       ; S~62|dataf          ;
+;   27.540 ;   0.097  ; FF ; CELL ; 1      ; LABCELL_X58_Y15_N12                       ; S~62|combout        ;
+;   27.536 ;   -0.004 ;    ; RE   ; 1      ; LABCELL_X58_Y15_N12                       ; TITAN_LCELL_COMB    ;
+;   27.612 ;   0.076  ;    ; RE   ; 1      ; LE_BUFFER_X58_Y15_N0_I12                  ; LE_BUFFER           ;
+;   27.812 ;   0.200  ;    ; RE   ; 1      ; C4_X58_Y16_N0_I5                          ; V_SEG4              ;
+;   28.202 ;   0.390  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X59_Y16_N0_I7          ; LAB_LINE            ;
+;   28.202 ;   0.000  ;    ; RE   ; 1      ; BLOCK_INPUT_MUX_X59_Y16_N0_I2             ; LEIM                ;
+;   28.201 ;   -0.001 ; FF ; IC   ; 1      ; IOOBUF_X59_Y16_N2                         ; S[62]~output|i      ;
+;   30.881 ;   2.680  ; FF ; CELL ; 1      ; IOOBUF_X59_Y16_N2                         ; S[62]~output|o      ;
+;   30.881 ;   0.000  ; FF ; CELL ; 0      ; PIN_Y1                                    ; S[62]               ;
++----------+----------+----+------+--------+-------------------------------------------+---------------------+
+
++-------------------------------------------------------------------------+
+; Data Required Path                                                      ;
++---------+---------+----+------+--------+----------+---------------------+
+; Total   ; Incr    ; RF ; Type ; Fanout ; Location ; Element             ;
++---------+---------+----+------+--------+----------+---------------------+
+; 1.000   ; 1.000   ;    ;      ;        ;          ; latch edge time     ;
+; 1.000   ; 0.000   ;    ;      ;        ;          ; clock path          ;
+;   1.000 ;   0.000 ; R  ;      ;        ;          ; clock network delay ;
+; 1.000   ; 0.000   ; F  ; oExt ; 0      ; PIN_Y1   ; S[62]               ;
++---------+---------+----+------+--------+----------+---------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

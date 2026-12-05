@@ -1,0 +1,380 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -33.660 
+
+Tcl Command:
+    report_timing -setup -show_routing -file Documentation/OutputFiles/CriticalPath_RippleSepS6x2_CIV.txt -from * -to * -npaths 1 -detail full_path
+
+Options:
+    -from * 
+    -to * 
+    -setup 
+    -npaths 1 
+    -show_routing 
+    -detail full_path 
+    -file {Documentation/OutputFiles/CriticalPath_RippleSepS6x2_CIV.txt} 
+
+Delay Model:
+    Slow 1200mV 85C Model
+
++-----------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                    ;
++---------+-----------+---------+--------------+-------------+--------------+------------+------------+
+; Slack   ; From Node ; To Node ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++---------+-----------+---------+--------------+-------------+--------------+------------+------------+
+; -33.660 ; AddnSub   ; Y[0]    ; n/a          ; n/a         ; 1.000        ; 0.000      ; 34.660     ;
++---------+-----------+---------+--------------+-------------+--------------+------------+------------+
+
+Path #1: Setup slack is -33.660 (VIOLATED)
+===============================================================================
++------------------------------------------+
+; Path Summary                             ;
++---------------------+--------------------+
+; Property            ; Value              ;
++---------------------+--------------------+
+; From Node           ; AddnSub            ;
+; To Node             ; Y[0]               ;
+; Launch Clock        ; n/a                ;
+; Latch Clock         ; n/a                ;
+; Max Delay Exception ; 1.000              ;
+; Data Arrival Time   ; 34.660             ;
+; Data Required Time  ; 1.000              ;
+; Slack               ; -33.660 (VIOLATED) ;
++---------------------+--------------------+
+
++--------------------------------------------------------------------------------------------------+
+; Statistics                                                                                       ;
++-------------------------------------+--------+-------+-------------+------------+--------+-------+
+; Property                            ; Value  ; Count ; Total Delay ; % of Total ; Min    ; Max   ;
++-------------------------------------+--------+-------+-------------+------------+--------+-------+
+; Setup Relationship (from Max Delay) ; 1.000  ;       ;             ;            ;        ;       ;
+; Clock Skew                          ; 0.000  ;       ;             ;            ;        ;       ;
+; Data Delay                          ; 34.660 ;       ;             ;            ;        ;       ;
+; Number of Logic Levels              ;        ; 66    ;             ;            ;        ;       ;
+; Physical Delays                     ;        ;       ;             ;            ;        ;       ;
+;  Arrival Path                       ;        ;       ;             ;            ;        ;       ;
+;   Clock                             ;        ;       ;             ;            ;        ;       ;
+;    Clock Network (Lumped)           ;        ; 1     ; 0.000       ;            ; 0.000  ; 0.000 ;
+;   Data                              ;        ;       ;             ;            ;        ;       ;
+;    IC                               ;        ; 67    ; 0.000       ; 0          ; -0.001 ; 0.001 ;
+;    Cell                             ;        ; 68    ; 15.966      ; 46         ; 0.000  ; 2.908 ;
+;    Routing Element                  ;        ; 148   ; 18.694      ; 54         ; 0.000  ; 0.506 ;
+;  Required Path                      ;        ;       ;             ;            ;        ;       ;
+;   Clock                             ;        ;       ;             ;            ;        ;       ;
+;    Clock Network (Lumped)           ;        ; 1     ; 0.000       ;            ; 0.000  ; 0.000 ;
++-------------------------------------+--------+-------+-------------+------------+--------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++-----------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                   ;
++----------+----------+----+------+--------+-----------------------------------+----------------------+
+; Total    ; Incr     ; RF ; Type ; Fanout ; Location                          ; Element              ;
++----------+----------+----+------+--------+-----------------------------------+----------------------+
+; 0.000    ; 0.000    ;    ;      ;        ;                                   ; launch edge time     ;
+; 0.000    ; 0.000    ;    ;      ;        ;                                   ; clock path           ;
+;   0.000  ;   0.000  ; R  ;      ;        ;                                   ; clock network delay  ;
+; 0.000    ; 0.000    ; F  ; iExt ; 1      ; PIN_C20                           ; AddnSub              ;
+; 34.660   ; 34.660   ;    ;      ;        ;                                   ; data path            ;
+;   0.000  ;   0.000  ;    ; RE   ; 1      ; IOPAD_X85_Y73_N7                  ; CUDA_IO_PAD          ;
+;   0.000  ;   0.000  ; FF ; IC   ; 1      ; IOIBUF_X85_Y73_N8                 ; AddnSub~input|i      ;
+;   0.785  ;   0.785  ; FF ; CELL ; 142    ; IOIBUF_X85_Y73_N8                 ; AddnSub~input|o      ;
+;   1.019  ;   0.234  ;    ; RE   ; 2      ; IOIBUF_X85_Y73_N8                 ; CUDA_IO_IBUF         ;
+;   1.088  ;   0.069  ;    ; RE   ; 3      ; IO_DATAIN_X85_Y73_N1_I0           ; IO_DATAIN            ;
+;   1.299  ;   0.211  ;    ; RE   ; 1      ; C4_X85_Y69_N0_I19                 ; V_SEG4               ;
+;   1.805  ;   0.506  ;    ; RE   ; 11     ; LOCAL_INTERCONNECT_X85_Y71_N0_I6  ; LAB_LINE             ;
+;   1.805  ;   0.000  ; FF ; IC   ; 1      ; LCCOMB_X85_Y71_N22                ; BB[1]|datac          ;
+;   2.065  ;   0.260  ; FR ; CELL ; 2      ; LCCOMB_X85_Y71_N22                ; BB[1]|combout        ;
+;   2.106  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N22                ; CUDA_LCELL_COMB      ;
+;   2.329  ;   0.223  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I11         ; LOCAL_LINE           ;
+;   2.329  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N20                ; Add|C[2]~2|dataa     ;
+;   2.729  ;   0.400  ; RR ; CELL ; 3      ; LCCOMB_X85_Y71_N20                ; Add|C[2]~2|combout   ;
+;   2.770  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N20                ; CUDA_LCELL_COMB      ;
+;   2.960  ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I10         ; LOCAL_LINE           ;
+;   2.960  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N6                 ; Add|C[3]~3|datad     ;
+;   3.115  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N6                 ; Add|C[3]~3|combout   ;
+;   3.156  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N6                 ; CUDA_LCELL_COMB      ;
+;   3.345  ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I3          ; LOCAL_LINE           ;
+;   3.345  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N12                ; Add|C[4]~4|datad     ;
+;   3.500  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N12                ; Add|C[4]~4|combout   ;
+;   3.541  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N12                ; CUDA_LCELL_COMB      ;
+;   3.731  ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I6          ; LOCAL_LINE           ;
+;   3.731  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N26                ; Add|C[5]~5|datad     ;
+;   3.886  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N26                ; Add|C[5]~5|combout   ;
+;   3.927  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N26                ; CUDA_LCELL_COMB      ;
+;   4.115  ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I13         ; LOCAL_LINE           ;
+;   4.115  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N16                ; Add|C[6]~6|datac     ;
+;   4.402  ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N16                ; Add|C[6]~6|combout   ;
+;   4.443  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N16                ; CUDA_LCELL_COMB      ;
+;   4.632  ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I8          ; LOCAL_LINE           ;
+;   4.632  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N18                ; Add|C[7]~7|datad     ;
+;   4.787  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N18                ; Add|C[7]~7|combout   ;
+;   4.828  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N18                ; CUDA_LCELL_COMB      ;
+;   5.019  ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I9          ; LOCAL_LINE           ;
+;   5.019  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N0                 ; Add|C[8]~8|datad     ;
+;   5.174  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N0                 ; Add|C[8]~8|combout   ;
+;   5.215  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N0                 ; CUDA_LCELL_COMB      ;
+;   5.403  ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I0          ; LOCAL_LINE           ;
+;   5.403  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N10                ; Add|C[9]~9|datad     ;
+;   5.558  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N10                ; Add|C[9]~9|combout   ;
+;   5.599  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N10                ; CUDA_LCELL_COMB      ;
+;   5.790  ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I5          ; LOCAL_LINE           ;
+;   5.790  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N28                ; Add|C[10]~10|datad   ;
+;   5.945  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N28                ; Add|C[10]~10|combout ;
+;   5.986  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N28                ; CUDA_LCELL_COMB      ;
+;   6.174  ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I14         ; LOCAL_LINE           ;
+;   6.174  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N30                ; Add|C[11]~11|datad   ;
+;   6.329  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N30                ; Add|C[11]~11|combout ;
+;   6.370  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N30                ; CUDA_LCELL_COMB      ;
+;   6.560  ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I15         ; LOCAL_LINE           ;
+;   6.560  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N4                 ; Add|C[12]~12|datac   ;
+;   6.847  ;   0.287  ; RR ; CELL ; 3      ; LCCOMB_X85_Y71_N4                 ; Add|C[12]~12|combout ;
+;   6.888  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N4                 ; CUDA_LCELL_COMB      ;
+;   7.075  ;   0.187  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I2          ; LOCAL_LINE           ;
+;   7.075  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N2                 ; Add|C[13]~13|datac   ;
+;   7.362  ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N2                 ; Add|C[13]~13|combout ;
+;   7.403  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N2                 ; CUDA_LCELL_COMB      ;
+;   7.594  ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I1          ; LOCAL_LINE           ;
+;   7.594  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N24                ; Add|C[14]~14|datad   ;
+;   7.749  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N24                ; Add|C[14]~14|combout ;
+;   7.790  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X85_Y71_N24                ; CUDA_LCELL_COMB      ;
+;   7.979  ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X85_Y71_N0_I12         ; LOCAL_LINE           ;
+;   7.979  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X85_Y71_N14                ; Add|C[15]~15|datad   ;
+;   8.134  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X85_Y71_N14                ; Add|C[15]~15|combout ;
+;   8.157  ;   0.023  ;    ; RE   ; 1      ; LCCOMB_X85_Y71_N14                ; CUDA_LCELL_COMB      ;
+;   8.237  ;   0.080  ;    ; RE   ; 1      ; LE_BUFFER_X85_Y71_N0_I14          ; LE_BUFFER            ;
+;   8.545  ;   0.308  ;    ; RE   ; 1      ; C4_X85_Y67_N0_I17                 ; V_SEG4               ;
+;   8.873  ;   0.328  ;    ; RE   ; 2      ; LOCAL_INTERCONNECT_X86_Y68_N0_I33 ; LAB_LINE             ;
+;   8.873  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X86_Y68_N12                ; Add|C[16]~16|datad   ;
+;   9.028  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X86_Y68_N12                ; Add|C[16]~16|combout ;
+;   9.055  ;   0.027  ;    ; RE   ; 1      ; LCCOMB_X86_Y68_N12                ; CUDA_LCELL_COMB      ;
+;   9.242  ;   0.187  ;    ; RE   ; 2      ; LOCAL_LINE_X86_Y68_N0_I6          ; LOCAL_LINE           ;
+;   9.242  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X86_Y68_N2                 ; Add|C[17]~17|datad   ;
+;   9.397  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X86_Y68_N2                 ; Add|C[17]~17|combout ;
+;   9.438  ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X86_Y68_N2                 ; CUDA_LCELL_COMB      ;
+;   9.629  ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X86_Y68_N0_I1          ; LOCAL_LINE           ;
+;   9.629  ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X86_Y68_N24                ; Add|C[18]~18|datad   ;
+;   9.784  ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X86_Y68_N24                ; Add|C[18]~18|combout ;
+;   9.822  ;   0.038  ;    ; RE   ; 2      ; LCCOMB_X86_Y68_N24                ; CUDA_LCELL_COMB      ;
+;   9.911  ;   0.089  ;    ; RE   ; 1      ; LE_BUFFER_X86_Y68_N0_I25          ; LE_BUFFER            ;
+;   10.207 ;   0.296  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X87_Y68_N0_I26 ; LAB_LINE             ;
+;   10.207 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N16                ; Add|C[19]~19|datad   ;
+;   10.362 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N16                ; Add|C[19]~19|combout ;
+;   10.403 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N16                ; CUDA_LCELL_COMB      ;
+;   10.592 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I8          ; LOCAL_LINE           ;
+;   10.592 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N18                ; Add|C[20]~20|datad   ;
+;   10.747 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N18                ; Add|C[20]~20|combout ;
+;   10.788 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N18                ; CUDA_LCELL_COMB      ;
+;   10.978 ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I9          ; LOCAL_LINE           ;
+;   10.978 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N8                 ; Add|C[21]~21|datad   ;
+;   11.133 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N8                 ; Add|C[21]~21|combout ;
+;   11.174 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N8                 ; CUDA_LCELL_COMB      ;
+;   11.363 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I4          ; LOCAL_LINE           ;
+;   11.363 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N26                ; Add|C[22]~22|datac   ;
+;   11.650 ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N26                ; Add|C[22]~22|combout ;
+;   11.691 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N26                ; CUDA_LCELL_COMB      ;
+;   11.882 ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I13         ; LOCAL_LINE           ;
+;   11.882 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N0                 ; Add|C[23]~23|datac   ;
+;   12.169 ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N0                 ; Add|C[23]~23|combout ;
+;   12.210 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N0                 ; CUDA_LCELL_COMB      ;
+;   12.398 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I0          ; LOCAL_LINE           ;
+;   12.398 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N10                ; Add|C[24]~24|datad   ;
+;   12.553 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N10                ; Add|C[24]~24|combout ;
+;   12.594 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N10                ; CUDA_LCELL_COMB      ;
+;   12.783 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I5          ; LOCAL_LINE           ;
+;   12.783 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N12                ; Add|C[25]~25|datad   ;
+;   12.938 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N12                ; Add|C[25]~25|combout ;
+;   12.979 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N12                ; CUDA_LCELL_COMB      ;
+;   13.168 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I6          ; LOCAL_LINE           ;
+;   13.168 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N2                 ; Add|C[26]~26|datad   ;
+;   13.323 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N2                 ; Add|C[26]~26|combout ;
+;   13.364 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N2                 ; CUDA_LCELL_COMB      ;
+;   13.556 ;   0.192  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I1          ; LOCAL_LINE           ;
+;   13.556 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N28                ; Add|C[27]~27|datad   ;
+;   13.711 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N28                ; Add|C[27]~27|combout ;
+;   13.752 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N28                ; CUDA_LCELL_COMB      ;
+;   13.940 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I14         ; LOCAL_LINE           ;
+;   13.940 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N30                ; Add|C[28]~28|datad   ;
+;   14.095 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N30                ; Add|C[28]~28|combout ;
+;   14.136 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N30                ; CUDA_LCELL_COMB      ;
+;   14.323 ;   0.187  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I15         ; LOCAL_LINE           ;
+;   14.323 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N24                ; Add|C[29]~29|datac   ;
+;   14.610 ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N24                ; Add|C[29]~29|combout ;
+;   14.651 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N24                ; CUDA_LCELL_COMB      ;
+;   14.842 ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I12         ; LOCAL_LINE           ;
+;   14.842 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N6                 ; Add|C[30]~30|datad   ;
+;   14.997 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N6                 ; Add|C[30]~30|combout ;
+;   15.038 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N6                 ; CUDA_LCELL_COMB      ;
+;   15.228 ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I3          ; LOCAL_LINE           ;
+;   15.228 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N20                ; Add|C[31]~31|datad   ;
+;   15.383 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N20                ; Add|C[31]~31|combout ;
+;   15.424 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N20                ; CUDA_LCELL_COMB      ;
+;   15.613 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I10         ; LOCAL_LINE           ;
+;   15.613 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N22                ; Add|C[32]~32|datad   ;
+;   15.768 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N22                ; Add|C[32]~32|combout ;
+;   15.809 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N22                ; CUDA_LCELL_COMB      ;
+;   15.998 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I11         ; LOCAL_LINE           ;
+;   15.998 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N4                 ; Add|C[33]~33|datac   ;
+;   16.285 ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N4                 ; Add|C[33]~33|combout ;
+;   16.326 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X87_Y68_N4                 ; CUDA_LCELL_COMB      ;
+;   16.514 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X87_Y68_N0_I2          ; LOCAL_LINE           ;
+;   16.514 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X87_Y68_N14                ; Add|C[34]~34|datac   ;
+;   16.801 ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X87_Y68_N14                ; Add|C[34]~34|combout ;
+;   16.824 ;   0.023  ;    ; RE   ; 1      ; LCCOMB_X87_Y68_N14                ; CUDA_LCELL_COMB      ;
+;   16.907 ;   0.083  ;    ; RE   ; 2      ; LE_BUFFER_X87_Y68_N0_I14          ; LE_BUFFER            ;
+;   17.185 ;   0.278  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X88_Y68_N0_I33 ; LAB_LINE             ;
+;   17.185 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N16                ; Add|C[35]~35|datad   ;
+;   17.340 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N16                ; Add|C[35]~35|combout ;
+;   17.381 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N16                ; CUDA_LCELL_COMB      ;
+;   17.570 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I8          ; LOCAL_LINE           ;
+;   17.570 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N26                ; Add|C[36]~36|datad   ;
+;   17.725 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N26                ; Add|C[36]~36|combout ;
+;   17.766 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N26                ; CUDA_LCELL_COMB      ;
+;   17.953 ;   0.187  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I13         ; LOCAL_LINE           ;
+;   17.953 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N24                ; Add|C[37]~37|datac   ;
+;   18.240 ;   0.287  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N24                ; Add|C[37]~37|combout ;
+;   18.281 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N24                ; CUDA_LCELL_COMB      ;
+;   18.471 ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I12         ; LOCAL_LINE           ;
+;   18.471 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N10                ; Add|C[38]~38|datad   ;
+;   18.626 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N10                ; Add|C[38]~38|combout ;
+;   18.667 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N10                ; CUDA_LCELL_COMB      ;
+;   18.857 ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I5          ; LOCAL_LINE           ;
+;   18.857 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N20                ; Add|C[39]~39|datad   ;
+;   19.012 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N20                ; Add|C[39]~39|combout ;
+;   19.053 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N20                ; CUDA_LCELL_COMB      ;
+;   19.243 ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I10         ; LOCAL_LINE           ;
+;   19.243 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N6                 ; Add|C[40]~40|datad   ;
+;   19.398 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N6                 ; Add|C[40]~40|combout ;
+;   19.439 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N6                 ; CUDA_LCELL_COMB      ;
+;   19.630 ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I3          ; LOCAL_LINE           ;
+;   19.630 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N28                ; Add|C[41]~41|datad   ;
+;   19.785 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N28                ; Add|C[41]~41|combout ;
+;   19.826 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N28                ; CUDA_LCELL_COMB      ;
+;   20.015 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I14         ; LOCAL_LINE           ;
+;   20.015 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N18                ; Add|C[42]~42|datad   ;
+;   20.170 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N18                ; Add|C[42]~42|combout ;
+;   20.211 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N18                ; CUDA_LCELL_COMB      ;
+;   20.400 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I9          ; LOCAL_LINE           ;
+;   20.400 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N12                ; Add|C[43]~43|datad   ;
+;   20.555 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N12                ; Add|C[43]~43|combout ;
+;   20.596 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N12                ; CUDA_LCELL_COMB      ;
+;   20.785 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I6          ; LOCAL_LINE           ;
+;   20.785 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N2                 ; Add|C[44]~44|datad   ;
+;   20.940 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N2                 ; Add|C[44]~44|combout ;
+;   20.981 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N2                 ; CUDA_LCELL_COMB      ;
+;   21.169 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y68_N0_I1          ; LOCAL_LINE           ;
+;   21.169 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N0                 ; Add|C[45]~45|datad   ;
+;   21.324 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N0                 ; Add|C[45]~45|combout ;
+;   21.351 ;   0.027  ;    ; RE   ; 1      ; LCCOMB_X88_Y68_N0                 ; CUDA_LCELL_COMB      ;
+;   21.538 ;   0.187  ;    ; RE   ; 2      ; LOCAL_LINE_X88_Y68_N0_I0          ; LOCAL_LINE           ;
+;   21.538 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y68_N14                ; Add|C[46]~46|datad   ;
+;   21.693 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y68_N14                ; Add|C[46]~46|combout ;
+;   21.731 ;   0.038  ;    ; RE   ; 2      ; LCCOMB_X88_Y68_N14                ; CUDA_LCELL_COMB      ;
+;   21.821 ;   0.090  ;    ; RE   ; 1      ; LE_BUFFER_X88_Y68_N0_I15          ; LE_BUFFER            ;
+;   22.105 ;   0.284  ;    ; RE   ; 1      ; C4_X87_Y69_N0_I5                  ; V_SEG4               ;
+;   22.415 ;   0.310  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X88_Y69_N0_I18 ; LAB_LINE             ;
+;   22.415 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N28                ; Add|C[47]~47|datad   ;
+;   22.570 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N28                ; Add|C[47]~47|combout ;
+;   22.611 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N28                ; CUDA_LCELL_COMB      ;
+;   22.799 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I14         ; LOCAL_LINE           ;
+;   22.799 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N26                ; Add|C[48]~48|datad   ;
+;   22.954 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y69_N26                ; Add|C[48]~48|combout ;
+;   22.995 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N26                ; CUDA_LCELL_COMB      ;
+;   23.183 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I13         ; LOCAL_LINE           ;
+;   23.183 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N12                ; Add|C[49]~49|datac   ;
+;   23.470 ;   0.287  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N12                ; Add|C[49]~49|combout ;
+;   23.511 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N12                ; CUDA_LCELL_COMB      ;
+;   23.701 ;   0.190  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I6          ; LOCAL_LINE           ;
+;   23.701 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N22                ; Add|C[50]~50|datad   ;
+;   23.856 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N22                ; Add|C[50]~50|combout ;
+;   23.911 ;   0.055  ;    ; RE   ; 3      ; LCCOMB_X88_Y69_N22                ; CUDA_LCELL_COMB      ;
+;   24.110 ;   0.199  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I11         ; LOCAL_LINE           ;
+;   24.110 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N4                 ; Add|C[51]~51|datac   ;
+;   24.397 ;   0.287  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N4                 ; Add|C[51]~51|combout ;
+;   24.438 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N4                 ; CUDA_LCELL_COMB      ;
+;   24.625 ;   0.187  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I2          ; LOCAL_LINE           ;
+;   24.625 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N6                 ; Add|C[52]~52|datac   ;
+;   24.912 ;   0.287  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N6                 ; Add|C[52]~52|combout ;
+;   24.953 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N6                 ; CUDA_LCELL_COMB      ;
+;   25.144 ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I3          ; LOCAL_LINE           ;
+;   25.144 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N24                ; Add|C[53]~53|datad   ;
+;   25.299 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N24                ; Add|C[53]~53|combout ;
+;   25.340 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N24                ; CUDA_LCELL_COMB      ;
+;   25.528 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I12         ; LOCAL_LINE           ;
+;   25.528 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N30                ; Add|C[54]~54|datad   ;
+;   25.683 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N30                ; Add|C[54]~54|combout ;
+;   25.724 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N30                ; CUDA_LCELL_COMB      ;
+;   25.915 ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I15         ; LOCAL_LINE           ;
+;   25.915 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N0                 ; Add|C[55]~55|datac   ;
+;   26.202 ;   0.287  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N0                 ; Add|C[55]~55|combout ;
+;   26.257 ;   0.055  ;    ; RE   ; 3      ; LCCOMB_X88_Y69_N0                 ; CUDA_LCELL_COMB      ;
+;   26.456 ;   0.199  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I0          ; LOCAL_LINE           ;
+;   26.456 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N10                ; Add|C[56]~56|datad   ;
+;   26.611 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N10                ; Add|C[56]~56|combout ;
+;   26.666 ;   0.055  ;    ; RE   ; 3      ; LCCOMB_X88_Y69_N10                ; CUDA_LCELL_COMB      ;
+;   26.866 ;   0.200  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I5          ; LOCAL_LINE           ;
+;   26.866 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N20                ; Add|C[57]~57|datad   ;
+;   27.021 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N20                ; Add|C[57]~57|combout ;
+;   27.062 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N20                ; CUDA_LCELL_COMB      ;
+;   27.253 ;   0.191  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I10         ; LOCAL_LINE           ;
+;   27.253 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N2                 ; Add|C[58]~58|datad   ;
+;   27.408 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N2                 ; Add|C[58]~58|combout ;
+;   27.449 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N2                 ; CUDA_LCELL_COMB      ;
+;   27.637 ;   0.188  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I1          ; LOCAL_LINE           ;
+;   27.637 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N8                 ; Add|C[59]~59|datad   ;
+;   27.792 ;   0.155  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N8                 ; Add|C[59]~59|combout ;
+;   27.847 ;   0.055  ;    ; RE   ; 3      ; LCCOMB_X88_Y69_N8                 ; CUDA_LCELL_COMB      ;
+;   28.045 ;   0.198  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I4          ; LOCAL_LINE           ;
+;   28.045 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N18                ; Add|C[60]~60|datac   ;
+;   28.332 ;   0.287  ; RR ; CELL ; 3      ; LCCOMB_X88_Y69_N18                ; Add|C[60]~60|combout ;
+;   28.373 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X88_Y69_N18                ; CUDA_LCELL_COMB      ;
+;   28.562 ;   0.189  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I9          ; LOCAL_LINE           ;
+;   28.562 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N16                ; Add|C[61]~61|datad   ;
+;   28.717 ;   0.155  ; RR ; CELL ; 1      ; LCCOMB_X88_Y69_N16                ; Add|C[61]~61|combout ;
+;   28.744 ;   0.027  ;    ; RE   ; 1      ; LCCOMB_X88_Y69_N16                ; CUDA_LCELL_COMB      ;
+;   28.924 ;   0.180  ;    ; RE   ; 1      ; LOCAL_LINE_X88_Y69_N0_I8          ; LOCAL_LINE           ;
+;   28.924 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X88_Y69_N14                ; Add|C[62]~62|datad   ;
+;   29.079 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X88_Y69_N14                ; Add|C[62]~62|combout ;
+;   29.102 ;   0.023  ;    ; RE   ; 1      ; LCCOMB_X88_Y69_N14                ; CUDA_LCELL_COMB      ;
+;   29.183 ;   0.081  ;    ; RE   ; 1      ; LE_BUFFER_X88_Y69_N0_I14          ; LE_BUFFER            ;
+;   29.469 ;   0.286  ;    ; RE   ; 2      ; LOCAL_INTERCONNECT_X89_Y69_N0_I33 ; LAB_LINE             ;
+;   29.470 ;   0.001  ; RR ; IC   ; 1      ; LCCOMB_X89_Y69_N28                ; Add|C[63]~63|datad   ;
+;   29.625 ;   0.155  ; RR ; CELL ; 4      ; LCCOMB_X89_Y69_N28                ; Add|C[63]~63|combout ;
+;   29.666 ;   0.041  ;    ; RE   ; 2      ; LCCOMB_X89_Y69_N28                ; CUDA_LCELL_COMB      ;
+;   29.871 ;   0.205  ;    ; RE   ; 3      ; LOCAL_LINE_X89_Y69_N0_I14         ; LOCAL_LINE           ;
+;   29.871 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X89_Y69_N14                ; Add|Cout~0|datad     ;
+;   30.026 ;   0.155  ; RR ; CELL ; 2      ; LCCOMB_X89_Y69_N14                ; Add|Cout~0|combout   ;
+;   30.063 ;   0.037  ;    ; RE   ; 2      ; LCCOMB_X89_Y69_N14                ; CUDA_LCELL_COMB      ;
+;   30.149 ;   0.086  ;    ; RE   ; 1      ; LE_BUFFER_X89_Y69_N0_I14          ; LE_BUFFER            ;
+;   30.427 ;   0.278  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X90_Y69_N0_I33 ; LAB_LINE             ;
+;   30.427 ;   0.000  ; RR ; IC   ; 1      ; LCCOMB_X90_Y69_N28                ; Mux63~1|datad        ;
+;   30.582 ;   0.155  ; RR ; CELL ; 1      ; LCCOMB_X90_Y69_N28                ; Mux63~1|combout      ;
+;   30.606 ;   0.024  ;    ; RE   ; 1      ; LCCOMB_X90_Y69_N28                ; CUDA_LCELL_COMB      ;
+;   30.686 ;   0.080  ;    ; RE   ; 1      ; LE_BUFFER_X90_Y69_N0_I29          ; LE_BUFFER            ;
+;   30.928 ;   0.242  ;    ; RE   ; 1      ; R4_X91_Y69_N0_I13                 ; H_SEG4               ;
+;   31.180 ;   0.252  ;    ; RE   ; 1      ; R4_X95_Y69_N0_I11                 ; H_SEG4               ;
+;   31.495 ;   0.315  ;    ; RE   ; 1      ; C4_X97_Y70_N0_I8                  ; V_SEG4               ;
+;   31.753 ;   0.258  ;    ; RE   ; 1      ; LOCAL_INTERCONNECT_X98_Y73_N0_I17 ; LAB_LINE             ;
+;   31.753 ;   0.000  ;    ; RE   ; 1      ; BLOCK_INPUT_MUX_X98_Y73_N0_I5     ; LEIM                 ;
+;   31.752 ;   -0.001 ; RR ; IC   ; 1      ; IOOBUF_X98_Y73_N16                ; Y[0]~output|i        ;
+;   34.660 ;   2.908  ; RR ; CELL ; 1      ; IOOBUF_X98_Y73_N16                ; Y[0]~output|o        ;
+;   34.660 ;   0.000  ; RR ; CELL ; 0      ; PIN_C24                           ; Y[0]                 ;
++----------+----------+----+------+--------+-----------------------------------+----------------------+
+
++-------------------------------------------------------------------------+
+; Data Required Path                                                      ;
++---------+---------+----+------+--------+----------+---------------------+
+; Total   ; Incr    ; RF ; Type ; Fanout ; Location ; Element             ;
++---------+---------+----+------+--------+----------+---------------------+
+; 1.000   ; 1.000   ;    ;      ;        ;          ; latch edge time     ;
+; 1.000   ; 0.000   ;    ;      ;        ;          ; clock path          ;
+;   1.000 ;   0.000 ; R  ;      ;        ;          ; clock network delay ;
+; 1.000   ; 0.000   ; R  ; oExt ; 0      ; PIN_C24  ; Y[0]                ;
++---------+---------+----+------+--------+----------+---------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

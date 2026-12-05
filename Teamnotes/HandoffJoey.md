@@ -4,26 +4,30 @@
 
 ## Update 2026-12-05: your critical-paths diagram goes in the report as Figure 5.2.1
 
-Your "Execution Unit Critical Paths" diagram is going into §5.2 (Delay of the First ExU), and §5.4 will refer back to it. I checked every number against `CostResults.csv`, `TimingResults.csv` and the path reports. Almost all of it is right:
-- the Ripple path: 34.66 ns, 65 LUTs, routing 54 %;
-- the FastRipple worst path: 15.54 ns, B(6) → Y(0), 4 LUTs + carry chain;
-- the shifter path: 15.41 ns, 11 LUTs, a 0.13 ns tie;
-- E3x4: 14.00 vs 13.90;
-- all six values in table 3.
+Your "Execution Unit Critical Paths" diagram goes into **§5.2 (LUT Delay Bound From the Baseline Candidate)** as **Figure 5.2.1**. I checked the paths against the Timing Analyzer reports, which are now saved in `Documentation/OutputFiles/CriticalPath_*.txt`, and the diagrams are right:
+- the first ExU path: 34.66 ns, AddnSub → Y(0), 65 LUTs;
+- the FastRipple worst path: 15.54 ns, B(6) → Y(0), 4 LUTs + 57 carry-chain cells (the report shows 61 LE cells);
+- the shifter path: 15.41 ns, 11 LUTs, a 0.13 ns tie.
 
-**Please make these changes and re-export the PNG:**
+**The report text now explains everything the notes said,** so the figure should be **only the path diagrams**. The text notes are also where the mistakes were. Please change the figure as follows and re-export the PNG:
 
-1. **Section 1 title: "Baseline RippleSepS6x2" → "First ExU, RippleSepS6x2".** The spec reserves "baseline device" for the 162 LE ripple adder on its own, and the report calls RippleSepS6x2 "the first ExU" everywhere.
-2. **Section 2 note: "the two paths stay within 0.2 ns across the stage mixes" → "within 0.5 ns".** S2x8 is 14.91 vs 14.40 (0.51 apart), and S842 is 0.21.
-3. **Footer: "Timing simulation agrees with STA within 0.6 ns" → "Timing simulation is within 0.8 ns of STA for 82 of 84 candidates (Section 5.5)".** The two exceptions are CarrySkip A2 (2.66 ns) and FastRippleOneS6x2 A2 (1.22 ns). A2 TS uses the 0 °C `.sdo`, so it's compared with Slow 0C STA.
-4. **Arria II values: label them "(85 °C)"** (29.17 and 12.62), or use the worst slow corner instead: Ripple is **29.58** at Slow 0C. The report defines the Arria II delay as the worse of the two slow corners.
-5. **Section 3 note: "placement noise is about ±0.5 ns".** We never measured this (no fitter-seed test was run). Say "the differences are under one LUT level", or delete the noise figure.
-6. **"Routing is 56–65 % of each shifter path":** I could only confirm S6x2 (62 %) from my notes. If you have the path reports for the other mixes, keep it; if not, write "about 60 %" and cite S6x2.
-7. **Caption: "Figure 5.1: Critical timing paths for execution unit" → "Figure 5.2.1: Critical paths of the first ExU and FastRippleSepS6x2".** The report numbers figures by subsection, the DP2 way.
-8. **Section 3 note: "MRG is fastest at every width" → "MRG is fastest at every width on Cyclone IV".** On A2 at N = 64, SepE3x4 (11.62) beats MrgE3x4 (11.92).
+**Keep:**
+- part 1 (the first ExU path), part 2a (the FastRipple worst path), part 2b (the shifter path): the boxes, arrows, delays and LUT counts;
+- the legend line: "Grey = I/O pins, red = cells on the path (dashed = the dedicated carry chain)".
+
+**Delete:**
+1. **The note under part 1** ("AltBu = not Cout and AltB = … Routing is 54 % of the delay"). §5.2 covers it.
+2. **The note under part 2b** ("In SEP the two paths stay within 0.2 ns … Routing is 56–65 % of each shifter path"). It belongs in §5.4, and "0.2 ns" was wrong (S2x8 is 0.51 apart).
+3. **All of part 3** (the shifter-type table and its note). It's a delay comparison for §5.4, not a critical path, and its note had two unsupported claims ("placement noise about ±0.5 ns" was never measured; "MRG fastest at every width" is only true on Cyclone IV).
+4. **The footer**, except the legend line. The STA method is in §5.1, and "Timing simulation agrees with STA within 0.6 ns" was wrong (it's 82 of 84 within 0.8 ns).
+5. **The caption inside the image** ("Figure 5.1: Critical timing paths for execution unit"). The report adds its own Word caption below the image: *Figure 5.2.1: Critical paths of the first ExU and FastRippleSepS6x2*.
+
+**Fix in what remains:**
+6. **Part 1 title: "Baseline RippleSepS6x2" → "First ExU, RippleSepS6x2".** In the report, "Baseline candidate" means the 64-bit ripple adder on its own (162 LE, 41.73 ns). RippleSepS6x2 is the first ExU.
+7. **The Arria II numbers in the part 1 and part 2 titles:** label them "(85 °C)". Or, for part 1, use the worst corner: **29.58 ns** at Slow 0C (Ripple is slowest at 0 °C on Arria II). Part 2's 12.62 ns is already its worst corner (85 °C).
 
 **Report wording to keep consistent** (also for the summary draft):
-- **"first ExU"**, not "baseline", for RippleSepS6x2.
+- **"Baseline candidate"** = the lone ripple adder. **"First ExU"** = RippleSepS6x2. Never "baseline ExU".
 - **"control logic"**, not "glue", for the ExecUnit's own logic: the output muxes, slt/sltu, the word sign extension, the flags.
 - **Arria II delay = the worse slow corner;** Cyclone IV delay = Slow 85C.
 
