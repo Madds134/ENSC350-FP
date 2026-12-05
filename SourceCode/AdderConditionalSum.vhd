@@ -10,7 +10,7 @@ architecture ConditionalSum of Adder is
     signal c    : std_logic_vector(N downto 0);
 begin
 
-    -- Generate/propgate network
+    -- Generate/propagate network
     g <= A and B;
     p <= A XOR B;
 
@@ -24,7 +24,7 @@ begin
             carry1 => carry1
         );
 
-    -- cin selectes 
+    -- Cin selects the final carries
     c(0) <= Cin;
     c(N downto 1) <= carry1 when cin = '1' else carry0;
 

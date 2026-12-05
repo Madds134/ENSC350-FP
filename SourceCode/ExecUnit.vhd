@@ -1,6 +1,8 @@
 library ieee;
 use ieee.std_logic_1164.all;
 
+-- RV64I execution unit: adder, logic unit and barrel shifter, plus the flags and output MUXs
+-- FuncClass selects Y: 00 shift/arith, 01 logic, 10 slt, 11 sltu
 entity ExecUnit is
     generic ( N : natural := 64 );
     port ( A, B : in std_logic_vector(N-1 downto 0);
@@ -11,7 +13,7 @@ entity ExecUnit is
         );
 end entity ExecUnit;
 
-architecture RV64 of EXecUnit is
+architecture RV64 of ExecUnit is
     component Adder is
         generic ( N : natural := 64 );
         port ( A, B     : in std_logic_vector(N-1 downto 0);
@@ -47,10 +49,10 @@ architecture RV64 of EXecUnit is
     signal LogicY : std_logic_vector(N-1 downto 0);
     signal SllY, RightY : std_logic_vector(N-1 downto 0);
     signal ArithSll : std_logic_vector(N-1 downto 0); -- Post ShiftFN(0) MUX
-    signal lower : std_logic_vector(N-1 downto 0); -- after SgnExt Lower
+    signal Lower : std_logic_vector(N-1 downto 0); -- after SgnExt Lower
     signal ShiftArith : std_logic_vector(N-1 downto 0); -- after the ShiftFN(1) MUX
 begin
-    -- Arith
+    -- Arithmetic: invert B for subtraction (AddnSub = 1 also sets Cin)
     BB <= B xor (N-1 downto 0 => AddnSub);
 
     Add: Adder

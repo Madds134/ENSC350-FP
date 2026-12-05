@@ -2,7 +2,7 @@ library ieee;
 use ieee.std_logic_1164.all;
 
 -- Finishes the Shift Right for word ops
--- RightY bypasses the EXu's SgnExt lower MUX
+-- RightY bypasses the ExecUnit's SgnExt Lower MUX
 -- "SWP" : Sign extend the upper word, result is in upper word
 -- "EXT" : Sign extend the lower word, result is the lower word
 entity ShiftWordPost is

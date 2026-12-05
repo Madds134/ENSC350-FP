@@ -21,6 +21,6 @@ begin
 
 	-- Signed overflow occurs when two operands of the same sign
 	-- produce a result with the opposite sign
-	Ovfl <= (A(N-1) and B(N-1) and not S_ext(N-1)) or -- Negative and Negative -> Postive
+	Ovfl <= (A(N-1) and B(N-1) and not S_ext(N-1)) or -- Negative and Negative -> Positive
 			  ((not A(N-1)) and (not B(N-1)) and S_ext(N-1)); -- Positive and Positive -> Negative
 end architecture FastRipple;

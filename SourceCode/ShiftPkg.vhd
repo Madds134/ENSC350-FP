@@ -7,10 +7,11 @@ package ShiftPkg is
     -- Get the width of a shift amount for N bits
     function Log2(X : positive) return natural;
 
-    -- Shifter stage 
+    -- Select bits used by stage i of a mix (2 -> 1, 4 -> 2, 8 -> 3)
 
     function StageSel(Mix : string; i : positive) return natural;
 
+    -- Total select bits of a mix (must equal the amount width)
     function SelTotal(Mix: string) return natural;
 
     -- Stage mix for an AW-bit shift amount built from Radix:1 stages (Radix = 2, 4 or 8):
@@ -18,6 +19,7 @@ package ShiftPkg is
     -- e.g. Radix 4: AW 6 -> "444", AW 5 -> "442", AW 4 -> "44"
     function StageMix(Radix : positive; AW : positive) return string;
 
+    -- Lowest amount bit used by stage i
     function StageLo(Mix : string; i : positive) return natural;
 
     -- Helpers for the wiring

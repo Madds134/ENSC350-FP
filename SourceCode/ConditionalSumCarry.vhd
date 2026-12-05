@@ -2,7 +2,7 @@ library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
--- Recursive Condition Sum carry network
+-- Recursive conditional-sum carry network
 entity ConditionalSumCarry is
     generic(N   : positive);
     port(

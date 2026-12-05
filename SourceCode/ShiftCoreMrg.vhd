@@ -2,7 +2,7 @@ library ieee;
 use ieee.std_logic_1164.all;
 use work.ShiftPkg.all;
 
--- MRG: means srl and sra are merged into one shift right chaing
+-- MRG: means srl and sra are merged into one shift right chain
 -- The fill bit is chosen before the chain instead of building two chains
 architecture MRG of ShiftCore is
     constant AW : natural := Log2(N);

@@ -3,7 +3,7 @@ use ieee.std_logic_1164.all;
 use work.ShiftPkg.all;
 
 -- ONE means one right chain does SLL, SRL, and SRA
--- SLL uses the rotate (reverse property)
+-- SLL reverses A, shifts it right, then reverses the result
 architecture ONE of ShiftCore is
     constant AW : natural := Log2(N);
     signal Amt : std_logic_vector(AW-1 downto 0); -- shift amount
@@ -28,7 +28,7 @@ begin
         generic map ( N => N, Mix => Mix, Dir => "SRL" )
         port map (X => X, Amt => Amt, Fill => Fill, Y => R );
 
-    -- SLL result (rotate back)
+    -- SLL result (reverse back)
     SLLY <= BitReverse(R);
 
     Post : entity work.ShiftWordPost
