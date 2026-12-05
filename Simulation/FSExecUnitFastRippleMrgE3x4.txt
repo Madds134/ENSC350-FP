@@ -1,0 +1,1178 @@
+# === FSExecUnitFastRippleMrgE3x4: ExecUnit(RV64) + Adder(FastRipple) + LogicUnit(Log64) + BarrelShifter(MrgE3x4), functional ===
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftPkg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package ShiftPkg
+# -- Compiling package body ShiftPkg
+# -- Loading package ShiftPkg
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftStage.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity ShiftStage
+# -- Compiling architecture MUX of ShiftStage
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftChain.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling entity ShiftChain
+# -- Compiling architecture Chain of ShiftChain
+# -- Loading package NUMERIC_STD
+# -- Loading entity ShiftStage
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftWordPrep.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling entity ShiftWordPrep
+# -- Compiling architecture Wiring of ShiftWordPrep
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftWordPost.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ShiftWordPost
+# -- Compiling architecture Wiring of ShiftWordPost
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity BarrelShifter
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftCore.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ShiftCore
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftCoreSep.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture Sep of ShiftCore
+# -- Loading entity ShiftCore
+# -- Loading entity ShiftWordPrep
+# -- Loading entity ShiftChain
+# -- Loading entity ShiftWordPost
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:15 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftCoreMrg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture MRG of ShiftCore
+# -- Loading entity ShiftCore
+# -- Loading entity ShiftWordPrep
+# -- Loading entity ShiftChain
+# -- Loading entity ShiftWordPost
+# End time: 11:23:15 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:16 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ShiftCoreOne.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture ONE of ShiftCore
+# -- Loading entity ShiftCore
+# -- Loading entity ShiftWordPrep
+# -- Loading entity ShiftChain
+# -- Loading entity ShiftWordPost
+# End time: 11:23:16 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:16 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture SepS6x2 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:16 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:16 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterSepS3x4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture SepS3x4 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:16 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:16 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterSepS2x8.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture SepS2x8 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:16 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:16 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterSepS842.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture SepS842 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:16 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:16 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterSepE3x4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture SepE3x4 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:17 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:17 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterMrgS6x2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture MrgS6x2 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:17 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:17 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterMrgS3x4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture MrgS3x4 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:17 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:17 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterMrgS2x8.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture MrgS2x8 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:17 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:17 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterMrgE3x4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture MrgE3x4 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:17 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:17 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterMrgE2x8.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture MrgE2x8 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:17 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:17 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterOneS6x2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture OneS6x2 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:18 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:18 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterOneE3x4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture OneE3x4 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:18 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:18 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BarrelShifterOneE2x8.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package ShiftPkg
+# -- Compiling architecture OneE2x8 of BarrelShifter
+# -- Loading entity BarrelShifter
+# -- Loading entity ShiftCore
+# End time: 11:23:18 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:18 on Dec 05,2026
+# vcom -2008 -work work TBBarrelShifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity TBBarrelShifter
+# -- Compiling architecture Test of TBBarrelShifter
+# End time: 11:23:18 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:18 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:18 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:18 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterSepS3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterSepS3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:18 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:18 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterSepS2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterSepS2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:19 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:19 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterSepS842.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterSepS842
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:19 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:19 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterSepE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterSepE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:19 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:19 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterMrgS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterMrgS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:19 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:19 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterMrgS3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterMrgS3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:20 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:20 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterMrgS2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterMrgS2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:20 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:20 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterMrgE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterMrgE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:20 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:20 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterMrgE2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterMrgE2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:20 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:20 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterOneS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterOneS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:21 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:21 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterOneE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterOneE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:21 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:21 on Dec 05,2026
+# vcom -2008 -work work CfgBarrelShifterOneE2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgBarrelShifterOneE2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBBarrelShifter
+# -- Loading architecture Test of TBBarrelShifter
+# -- Loading entity BarrelShifter
+# End time: 11:23:21 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:21 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/Adder.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity Adder
+# End time: 11:23:21 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:21 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderBaseline.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling architecture Baseline of Adder
+# -- Loading entity Adder
+# End time: 11:23:21 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:21 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderFastRipple.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling architecture FastRipple of Adder
+# -- Loading entity Adder
+# End time: 11:23:21 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ConditionalSumCarry.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity ConditionalSumCarry
+# -- Compiling architecture Recursive of ConditionalSumCarry
+# End time: 11:23:22 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderConditionalSum.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling architecture ConditionalSum of Adder
+# -- Loading entity Adder
+# -- Loading entity ConditionalSumCarry
+# End time: 11:23:22 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ConditionalSumCarryKeep.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture RecursiveKeep of ConditionalSumCarry
+# -- Loading package NUMERIC_STD
+# -- Loading entity ConditionalSumCarry
+# End time: 11:23:22 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderConditionalSumKeep.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture ConditionalSumKeep of Adder
+# -- Loading package NUMERIC_STD
+# -- Loading entity Adder
+# -- Loading entity ConditionalSumCarry
+# End time: 11:23:22 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/LookaheadCarryNet.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity LookaheadCarryNet
+# -- Compiling architecture Recursive of LookaheadCarryNet
+# End time: 11:23:22 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderBlockLookahead.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture BlockLookahead of Adder
+# -- Loading package NUMERIC_STD
+# -- Loading entity Adder
+# -- Loading entity LookaheadCarryNet
+# End time: 11:23:22 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:22 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BLAN.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity BLAN
+# -- Compiling architecture BrentKung of BLAN
+# End time: 11:23:23 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:23 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderBrentKung.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture BrentKung of Adder
+# -- Loading package NUMERIC_STD
+# -- Loading entity Adder
+# -- Loading entity BLAN
+# End time: 11:23:23 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:23 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/BLANKoggeStone.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture KoggeStone of BLAN
+# -- Loading entity BLAN
+# End time: 11:23:23 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:23 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderKoggeStone.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture KoggeStone of Adder
+# -- Loading package NUMERIC_STD
+# -- Loading entity Adder
+# -- Loading entity BLAN
+# End time: 11:23:23 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:23 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/AdderCarrySkip.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling architecture CarrySkip of Adder
+# -- Loading package NUMERIC_STD
+# -- Loading entity Adder
+# End time: 11:23:23 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:23 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/LogicUnit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity LogicUnit
+# -- Compiling architecture Log64 of LogicUnit
+# End time: 11:23:23 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:23 on Dec 05,2026
+# vcom -2008 -work work ../SourceCode/ExecUnit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ExecUnit
+# -- Compiling architecture RV64 of EXecUnit
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work TBExecUnit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity TBExecUnit
+# -- Compiling architecture Test of TBExecUnit
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitRippleSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitRippleSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitConditionalSumSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitConditionalSumSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitConditionalSumKeepSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitConditionalSumKeepSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitBlockLookaheadSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitBlockLookaheadSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:24 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:24 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitBrentKungSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitBrentKungSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitKoggeStoneSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitKoggeStoneSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitCarrySkipSepS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitCarrySkipSepS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleSepS3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleSepS3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleSepS2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleSepS2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleSepS842.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleSepS842
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleSepE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleSepE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleMrgS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleMrgS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:25 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleMrgS3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleMrgS3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:25 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleMrgS2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleMrgS2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleMrgE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleMrgE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleMrgE2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleMrgE2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleOneS6x2.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleOneS6x2
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleOneE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleOneE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitFastRippleOneE2x8.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitFastRippleOneE2x8
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitRippleMrgE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitRippleMrgE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:26 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:26 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitRippleOneE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitRippleOneE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:27 on Dec 05,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:27 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitKoggeStoneMrgE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitKoggeStoneMrgE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:27 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:23:27 on Dec 05,2026
+# vcom -2008 -work work CfgExecUnitKoggeStoneOneE3x4.vhd 
+# -- Loading package STANDARD
+# -- Compiling configuration CfgExecUnitKoggeStoneOneE3x4
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity TBExecUnit
+# -- Loading architecture Test of TBExecUnit
+# -- Loading entity ExecUnit
+# -- Loading architecture RV64 of EXecUnit
+# -- Loading entity Adder
+# -- Loading entity LogicUnit
+# -- Loading entity BarrelShifter
+# End time: 11:23:27 on Dec 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -quiet -voptargs="+acc" work.CfgExecUnitFastRippleMrgE3x4 -gTestVectorFile=ExecUnit00.tvs 
+# Start time: 11:23:27 on Dec 05,2026
+# ** Note: TBExecUnit: N=64, vectors from ExecUnit00.tvs, PreStimTime=100000 ps, StableTime=60000 ps, Timeout=500000 ps
+#    Time: 0 ps  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 1 PASS | A=F0A5F0C3F0A5F0C3 B=0F5AF03C0F5AF03C FuncClass=01 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=1 | expected Y=0F5AF03C0F5AF03C Flags=010 | actual Y=0F5AF03C0F5AF03C Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 160 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 2 PASS | A=0000000000000000 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=0000000000000000 Flags=100 | actual Y=0000000000000000 Flags=101 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 320 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 3 PASS | A=FFFFFFFFFFFFFFFF B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=0000000000000000 Flags=010 | actual Y=0000000000000000 Flags=100 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 480 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 4 PASS | A=7FFFFFFFFFFFFFFF B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=8000000000000000 Flags=000 | actual Y=8000000000000000 Flags=001 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 640 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 5 PASS | A=8000000000000000 B=8000000000000000 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=0000000000000000 Flags=100 | actual Y=0000000000000000 Flags=110 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 800 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 6 PASS | A=FFFFFFFFFFFFFFFF B=FFFFFFFFFFFFFFFF FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFFFFFFFFFE Flags=100 | actual Y=FFFFFFFFFFFFFFFE Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 960 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 7 PASS | A=5555555555555555 B=AAAAAAAAAAAAAAAA FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFFFFFFFFFF Flags=001 | actual Y=FFFFFFFFFFFFFFFF Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 1120 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 8 PASS | A=0000000000000005 B=0000000000000005 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=100 | actual Y=0000000000000000 Flags=100 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 1280 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 9 PASS | A=0000000000000000 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=FFFFFFFFFFFFFFFF Flags=011 | actual Y=FFFFFFFFFFFFFFFF Flags=011 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 1440 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 10 PASS | A=8000000000000000 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=7FFFFFFFFFFFFFFF Flags=010 | actual Y=7FFFFFFFFFFFFFFF Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 1600 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 11 PASS | A=7FFFFFFFFFFFFFFF B=FFFFFFFFFFFFFFFF FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=8000000000000000 Flags=001 | actual Y=8000000000000000 Flags=001 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 1760 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 12 PASS | A=0000000000000001 B=0000000000000002 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=FFFFFFFFFFFFFFFF Flags=011 | actual Y=FFFFFFFFFFFFFFFF Flags=011 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 1920 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 13 PASS | A=000000007FFFFFFF B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFF80000000 Flags=000 | actual Y=FFFFFFFF80000000 Flags=001 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 2080 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 14 PASS | A=FFFFFFFF00000001 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=1 | expected Y=0000000000000002 Flags=010 | actual Y=0000000000000002 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 2240 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 15 PASS | A=00000000FFFFFFFF B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=1 | expected Y=0000000000000000 Flags=000 | actual Y=0000000000000000 Flags=001 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 2400 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 16 PASS | A=0000000000000000 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=1 | expected Y=FFFFFFFFFFFFFFFF Flags=011 | actual Y=FFFFFFFFFFFFFFFF Flags=011 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 2560 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 17 PASS | A=0000000080000000 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=1 | expected Y=000000007FFFFFFF Flags=000 | actual Y=000000007FFFFFFF Flags=000 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 2720 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 18 PASS | A=0000000000000000 B=FFFFFFFFFFFFF000 FuncClass=01 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFFFFFFF000 Flags=001 | actual Y=FFFFFFFFFFFFF000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 2880 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 19 PASS | A=FFFFFFFFFFFFFFFF B=000000007FFFF000 FuncClass=01 LogicFN=00 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=000000007FFFF000 Flags=010 | actual Y=000000007FFFF000 Flags=000 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 3040 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 20 PASS | A=CCCCCCCCCCCCCCCC B=AAAAAAAAAAAAAAAA FuncClass=01 LogicFN=01 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=6666666666666666 Flags=000 | actual Y=6666666666666666 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 3200 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 21 PASS | A=CCCCCCCCCCCCCCCC B=AAAAAAAAAAAAAAAA FuncClass=01 LogicFN=10 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=EEEEEEEEEEEEEEEE Flags=000 | actual Y=EEEEEEEEEEEEEEEE Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 3360 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 22 PASS | A=CCCCCCCCCCCCCCCC B=AAAAAAAAAAAAAAAA FuncClass=01 LogicFN=11 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=8888888888888888 Flags=000 | actual Y=8888888888888888 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 3520 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 23 PASS | A=FFFFFFFFFFFFFFFF B=FFFFFFFFFFFFFFFF FuncClass=01 LogicFN=11 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFFFFFFFFFF Flags=100 | actual Y=FFFFFFFFFFFFFFFF Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 3680 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 24 PASS | A=0000000000000000 B=0000000000000000 FuncClass=01 LogicFN=10 ShiftFN=00 AddnSub=0 ExtWord=0 | expected Y=0000000000000000 Flags=100 | actual Y=0000000000000000 Flags=101 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 3840 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 25 PASS | A=8000000000000001 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=0 | expected Y=8000000000000001 Flags=010 | actual Y=8000000000000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4 us  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 26 PASS | A=8000000000000001 B=FFFFFFFFFFFFFF01 FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=0 | expected Y=0000000000000002 Flags=011 | actual Y=0000000000000002 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4160 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 27 PASS | A=8000000000000001 B=0000000000000020 FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=0 | expected Y=0000000100000000 Flags=010 | actual Y=0000000100000000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4320 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 28 PASS | A=8000000000000001 B=FFFFFFFFFFFFFF3F FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=0 | expected Y=8000000000000000 Flags=011 | actual Y=8000000000000000 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4480 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 29 PASS | A=8000000000000001 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=8000000000000001 Flags=010 | actual Y=8000000000000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4640 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 30 PASS | A=8000000000000001 B=FFFFFFFFFFFFFF01 FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=4000000000000000 Flags=011 | actual Y=4000000000000000 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4800 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 31 PASS | A=8000000000000001 B=0000000000000020 FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=0000000080000000 Flags=010 | actual Y=0000000080000000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 4960 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 32 PASS | A=8000000000000001 B=FFFFFFFFFFFFFF3F FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=0 | expected Y=0000000000000001 Flags=011 | actual Y=0000000000000001 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 5120 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 33 PASS | A=8000000000000001 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=8000000000000001 Flags=010 | actual Y=8000000000000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 5280 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 34 PASS | A=8000000000000001 B=FFFFFFFFFFFFFF01 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=C000000000000000 Flags=011 | actual Y=C000000000000000 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 5440 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 35 PASS | A=8000000000000001 B=0000000000000020 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFF80000000 Flags=010 | actual Y=FFFFFFFF80000000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 5600 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 36 PASS | A=8000000000000001 B=FFFFFFFFFFFFFF3F FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=FFFFFFFFFFFFFFFF Flags=011 | actual Y=FFFFFFFFFFFFFFFF Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 5760 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 37 PASS | A=DEADBEEF80000001 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFF80000001 Flags=010 | actual Y=FFFFFFFF80000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 5920 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 38 PASS | A=DEADBEEF80000001 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=1 | expected Y=0000000000000002 Flags=010 | actual Y=0000000000000002 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 6080 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 39 PASS | A=DEADBEEF80000001 B=000000000000001F FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFF80000000 Flags=010 | actual Y=FFFFFFFF80000000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 6240 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 40 PASS | A=DEADBEEF80000001 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFF80000001 Flags=010 | actual Y=FFFFFFFF80000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 6400 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 41 PASS | A=DEADBEEF80000001 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=1 | expected Y=0000000040000000 Flags=010 | actual Y=0000000040000000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 6560 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 42 PASS | A=DEADBEEF80000001 B=000000000000001F FuncClass=00 LogicFN=00 ShiftFN=10 AddnSub=0 ExtWord=1 | expected Y=0000000000000001 Flags=010 | actual Y=0000000000000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 6720 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 43 PASS | A=DEADBEEF80000001 B=0000000000000000 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFF80000001 Flags=010 | actual Y=FFFFFFFF80000001 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 6880 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 44 PASS | A=DEADBEEF80000001 B=0000000000000001 FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFFC0000000 Flags=010 | actual Y=FFFFFFFFC0000000 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 7040 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 45 PASS | A=DEADBEEF80000001 B=000000000000001F FuncClass=00 LogicFN=00 ShiftFN=11 AddnSub=0 ExtWord=1 | expected Y=FFFFFFFFFFFFFFFF Flags=010 | actual Y=FFFFFFFFFFFFFFFF Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 7200 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 46 PASS | A=DEADBEEF80000001 B=0000000000000021 FuncClass=00 LogicFN=00 ShiftFN=01 AddnSub=0 ExtWord=1 | expected Y=0000000000000002 Flags=010 | actual Y=0000000000000002 Flags=011 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 7360 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 47 PASS | A=0000000000000005 B=0000000000000005 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=100 | actual Y=0000000000000000 Flags=100 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 7520 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 48 PASS | A=8000000000000000 B=7FFFFFFFFFFFFFFF FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=010 | actual Y=0000000000000001 Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 7680 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 49 PASS | A=7FFFFFFFFFFFFFFF B=8000000000000000 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=001 | actual Y=0000000000000000 Flags=001 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 7840 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 50 PASS | A=FFFFFFFFFFFFFFFF B=0000000000000000 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=010 | actual Y=0000000000000001 Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8 us  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 51 PASS | A=0000000000000000 B=FFFFFFFFFFFFFFFF FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=001 | actual Y=0000000000000000 Flags=001 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8160 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 52 PASS | A=0000000000000001 B=0000000000000002 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=011 | actual Y=0000000000000001 Flags=011 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8320 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 53 PASS | A=0000000000000002 B=0000000000000001 FuncClass=10 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=000 | actual Y=0000000000000000 Flags=000 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8480 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 54 PASS | A=0000000000000005 B=0000000000000005 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=100 | actual Y=0000000000000000 Flags=100 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8640 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 55 PASS | A=8000000000000000 B=7FFFFFFFFFFFFFFF FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=010 | actual Y=0000000000000000 Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8800 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 56 PASS | A=7FFFFFFFFFFFFFFF B=8000000000000000 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=001 | actual Y=0000000000000001 Flags=001 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 8960 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 57 PASS | A=FFFFFFFFFFFFFFFF B=0000000000000000 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=010 | actual Y=0000000000000000 Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 9120 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 58 PASS | A=0000000000000000 B=FFFFFFFFFFFFFFFF FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=001 | actual Y=0000000000000001 Flags=001 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 9280 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 59 PASS | A=0000000000000001 B=0000000000000002 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=011 | actual Y=0000000000000001 Flags=011 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 9440 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 60 PASS | A=0000000000000002 B=0000000000000001 FuncClass=11 LogicFN=00 ShiftFN=00 AddnSub=1 ExtWord=0 | expected Y=0000000000000000 Flags=000 | actual Y=0000000000000000 Flags=000 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 9600 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 61 PASS | A=8000000000000001 B=0000000000000004 FuncClass=00 LogicFN=11 ShiftFN=10 AddnSub=1 ExtWord=0 | expected Y=0800000000000000 Flags=010 | actual Y=0800000000000000 Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 9760 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 62 PASS | A=CCCCCCCCCCCCCCCC B=AAAAAAAAAAAAAAAA FuncClass=01 LogicFN=01 ShiftFN=11 AddnSub=0 ExtWord=0 | expected Y=6666666666666666 Flags=000 | actual Y=6666666666666666 Flags=010 FlagsChecked=false | delay Y=0 ps Flags=0 ps
+#    Time: 9920 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Meas 63 PASS | A=8000000000000000 B=0000000000000001 FuncClass=10 LogicFN=10 ShiftFN=01 AddnSub=1 ExtWord=0 | expected Y=0000000000000001 Flags=010 | actual Y=0000000000000001 Flags=010 FlagsChecked=true | delay Y=0 ps Flags=0 ps
+#    Time: 10080 ns  Iteration: 0  Instance: /tbexecunit
+# ** Note: Simulation Completed: 63 measurements, 0 failures | worst Y delay=0 ps (meas 0) | worst Flags delay=0 ps (meas 0)
+#    Time: 10080 ns  Iteration: 0  Instance: /tbexecunit
