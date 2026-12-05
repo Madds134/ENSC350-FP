@@ -144,7 +144,7 @@ Encodings (checked against the spec):
 
 ### 3.1 Replace the vector set with a directed set (about 65 vectors)
 
-**Decision:** we're switching from 6,733 vectors to a **directed set**, like last year's FP (which used 50). Every category has a reason, so the report can justify the count. The current `Vectors64.txt` stays a **local stress test only**: run it once, don't ship it.
+**Decision:** we're switching from 6,733 vectors to a **directed set**. Every category has a reason, so the report can justify the count. The current `Vectors64.txt` stays a **local stress test only**: run it once, don't ship it.
 
 **Why so few:** each unit is already verified exhaustively on its own:
 - the adder by the DP2 vectors;

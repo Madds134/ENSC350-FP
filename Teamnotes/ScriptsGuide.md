@@ -1,4 +1,4 @@
-# Scripts Guide: what each script is for, how they connect, what to type in the demo
+# Scripts Guide: what each script is for, how they connect, STA and TS, what to type in the demo
 
 **From:** Madden · **Date:** 2026-12-02 · **Demo:** Thu 2026-12-03
 
@@ -150,7 +150,89 @@ TS ≤ STA is expected: TS only measures the paths the vectors reach. A close ma
 - **`vsim-8713 Suspect default binding … no generics`:** the netlist is a flattened 64-bit circuit without the `N` generic. The configuration binds it explicitly, and the binding is correct.
 - **`Design size exceeds Starter Edition capacity`:** the free ModelSim only runs slower. The results aren't affected.
 
-## 5. Demo playbook: what to type
+## 5. STA (static timing analysis): the Quartus side of delay
+
+### What it is
+The Timing Analyzer adds up cell and routed-wire delays along **every** input → output path of the fitted netlist, with **no vectors**. Because it checks every path, it can't miss the critical one. TS can, if no vector exercises it.
+
+### Our setup: `Simulation/ExecUnit.sdc`
+```tcl
+set_max_delay -from [all_inputs] -to [all_outputs] 1.000
+```
+- **Pin-to-pin, not a clock period:** the ExU is purely combinational.
+- **1 ns is deliberately impossible.** Every path fails, **slack = 1 ns − delay**, so **delay = 1 ns − slack**.
+- **Why it's tight:** without it the fitter wouldn't optimise for speed, and the reports wouldn't list a meaningful worst path.
+- **The same SDC for every candidate** (SynthAll attaches it), so the delays are comparable.
+
+### What Quartus writes: `output_files/<Rev>.sta.summary` (e.g. FastRippleMrgE3x4_CIV)
+```
+Type : Slow 1200mV 85C Model Setup 'n/a'   Slack : -12.593   TNS : -797.585
+Type : Slow 1200mV 0C  Model Setup 'n/a'   Slack : -11.388   TNS : -723.139
+Type : Fast 1200mV 0C  Model Setup 'n/a'   Slack :  -6.479   TNS : -411.751
+```
+- **Three corners** (process, voltage, temperature):
+  - **Slow 85C** is the worst case and what we quote for C4: 1 − (−12.593) = **13.593 ns**;
+  - Slow 0C;
+  - Fast 0C, the best case.
+- **`'n/a'`** = no clock; the path is constrained by `set_max_delay`.
+- **TNS** = the sum of negative slack over all failing outputs (67: Y[63:0] + 3 flags). −797.6 / 67 ≈ −11.9 ns, so most outputs are nearly as slow as the worst: the ExU is tied between the adder and shifter paths.
+- **Arria II** (900 mV): the **worst corner is Slow 0C**, because of temperature inversion at 0.9 V (cold is slower). So A2 delay = **max(85C, 0C)**. At N = 64 it's 0C; at N = 16 it flips back to 85C.
+
+### How the numbers reach our tables
+`quartus_sh -t Simulation/CollectResults.tcl -sta`:
+1. Reads each `output_files/<Rev>.sta.summary` (read-only: no re-analysis).
+2. Finds each corner's slack with a regex (`Slow \S+ 85C`, `Slow \S+ 0C`, `Fast \S+ 0C`).
+3. Writes delay = 1 − slack into `CostResults[_N].csv` (`DelaySlow85C_ns`, `DelaySlow0C_ns`, `DelayFast0C_ns`).
+4. Adds the STA summaries to `QuartusSummary.txt`.
+
+`-sta` is a flag so the delays were only read **after** each sweep's predictions were logged.
+
+### STA vs TS
+| | STA | TS |
+|---|---|---|
+| Inputs | none: every path | only the 29 TS vectors |
+| Result | worst path + its route | worst over the vectors + which vector |
+| Can miss the worst case? | No (for the modelled corners) | Yes, if no vector exercises it |
+
+- **Expected: TS ≤ STA and close** (FastRippleMrgE3x4 C4: TS 13.30, STA 13.59).
+- **If TS ≪ STA,** read the STA path and add a vector for it. That's how the **CarrySkip gap** was found: TS was 16 ns short, the probe found the carry-in-0 case, and we added 3 vectors.
+
+### Showing it live (Quartus GUI, after a compile)
+1. **Tools → Timing Analyzer** (the current revision). Tasks pane: double-click **Update Timing Netlist** (creates the netlist and reads the SDC).
+2. **Reports → Summary (Setup):** the slack per corner. Say "delay = 1 ns − slack".
+3. **The worst path:** Tasks → Macros → **Report Top Failing Paths**. Or Reports → Custom Reports → **Report Timing**: From `[all_inputs]`, To `[all_outputs]`, 10 paths.
+4. **Open a path:**
+   - the **Data Path** tab shows it cell by cell (LUTs are `LCCOMB` on C4, `LABCELL` on A2): count the LUTs;
+   - the **Statistics** tab shows the **IC (routing) vs Cell** split: ours is about 55–66 % routing.
+5. **To isolate the adder:** Report Timing **to** `Zero AltB AltBu`. The flags come only from the adder.
+6. **Another corner:** Tasks → **Set Operating Conditions**, then re-report.
+
+### Paths worth knowing (C4)
+| Revision | Worst path | Delay | LUTs | Routing |
+|---|---|---|---|---|
+| KoggeStoneSepS6x2, to the flags | B[32] → xor → 3 prefix → 2 carry → sum → 3-level Zero tree | 15.38 ns | 10 | 62 % |
+| KoggeStoneSepS6x2, overall | A → 8 shifter LUTs → 2 output-mux LUTs → Y | 15.64 ns | 10 | 66 % |
+| FastRippleSepS6x2, to the flags | B[13] → xor → ~50 carry-chain hops (66 ps each) → AltB | 14.37 ns | — | 43 % |
+
+- KoggeStone's logical depth is log2(64) = 6 prefix levels. Quartus re-synthesizes the network (it has no `keep`), and the worst *timing* path (bit 32 → 42) uses 3 prefix LUTs.
+- The carry chain is fast because it uses dedicated wires between neighbouring cells, not general routing.
+
+### STA in the analysis (task 5)
+- **LUT-delay bound from the baseline device** (65 LUTs on its worst path): C4 41.73 / 65 ≈ **0.64 ns/LUT**; A2 30.88 / 65 ≈ **0.48 ns/LUT**. Both include I/O and routing, so they are upper bounds.
+- **Our prediction model** separates the I/O overhead (about 4.9 ns on C4) from the per-LUT delay.
+- **Routing is 54–66 % of every path,** which is why placement moves delay by about ±0.5 ns between near-identical designs.
+
+### Likely questions
+| Question | Answer |
+|---|---|
+| "The 1 ns constraint is violated?" | Deliberately: slack measures the delay, and the fitter optimises for speed. |
+| "Which corner do you quote?" | C4 Slow 85C. A2 the worse of Slow 85C / 0C (temperature inversion at 0.9 V). |
+| "What's TNS?" | The sum of negative slack over all failing outputs: how many outputs are near the worst. |
+| "Why not just TS?" | TS covers only the vectors. STA covers every path and names the critical one, so we can target it. |
+| "Adder or shifter bottleneck?" | Report Timing to the flags (adder) vs to Y: with FastRipple, within about 0.2 ns, so tied. |
+| "Why so much routing?" | A LUT is about 0.1–0.4 ns; a general routing hop is 0.25–1.5 ns. The carry chain uses dedicated 66 ps hops. |
+
+## 6. Demo playbook: what to type
 
 ### Quartus
 | Asked | Do |
@@ -179,7 +261,7 @@ TS ≤ STA is expected: TS only measures the paths the vectors reach. A close ma
 2. Copy a Cfg (`CfgExecUnitKoggeStoneMrgE3x4.vhd`) and an FS script, change the names, and add the Cfg to the end of `CompileExecUnit.do`.
 3. Run SynthAll, FS, MakeTS and TS as above. That's about 10 minutes live.
 
-## 6. Lab PC (Thursday morning)
+## 7. Lab PC (Thursday morning)
 ```bat
 cd /d <path>\FP
 set Q="C:\intelFPGA_lite\20.1\quartus\bin64\quartus_sh.exe"     (check the lab's install path: Help → About)
@@ -199,7 +281,7 @@ source Simulation/SynthAll.tcl
 ```
 Paths with spaces in ModelSim need braces: `cd {D:/My Files/FP/Simulation}`.
 
-## 7. One line if asked "why so many scripts?"
+## 8. One line if asked "why so many scripts?"
 > "One candidate list drives everything. Synthesis, cost collection and TS generation all read `Candidates.tcl`, so names, files and settings can't drift between steps. Adding a candidate is one line, and re-running every measurement is one command per step, which is what §6 of the spec asks for."
 
 Questions: message me.
