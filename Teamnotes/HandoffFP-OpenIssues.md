@@ -17,6 +17,8 @@ rules are now in Table 6.4.1.
 
 ## Open
 
+See also `HandoffMadden-Dec6.md` (Dec 6 evening): B2 still open, appendix file names, Baseline device/candidate.
+
 ### For Madden: number checks (Joey, Dec 6)
 
 Joey is leaving Section 4 number fixes to Madden. Please check B1 and B2 below against `CostResults.csv` and
@@ -67,7 +69,7 @@ your prediction notes, and make Table 4.2.1, 4.1 and 4.3 agree:
 
 ### B. Numbers that don't agree with each other (DP2: "reconcile text with tables")
 
-- [ ] **(MADDEN to check; Joey reverted the edit) B1. Table 4.2.1, KoggeStoneOneE3x4: LE measured "1,427".** It should be **1,437** (CostResults.csv,
+- [x] **(Fixed in doc Dec 6: 1,437) B1. Table 4.2.1, KoggeStoneOneE3x4: LE measured "1,427".** It should be **1,437** (CostResults.csv,
   Table 6.2.1 and Table 6.4.2 all say 1,437, and the "+8" only works with 1,437).
 - [ ] **(MADDEN to check. Dec 6: the 4.1 equation in the doc now reads = 1158; Table 4.2.1 and 4.3 "within 52" not changed) B2. FastRippleMrgE3x4 example (4.1 / Table 4.2.1 / 4.3).** The 4.1 equation "1515 − 325 − 32 = 1160"
   is wrong arithmetic: it equals **1,158**. 4.3 ("gave 1,158 … difference of 54", with a 17 + 34 + 3 = 54
@@ -77,7 +79,7 @@ your prediction notes, and make Table 4.2.1, 4.1 and 4.3 agree:
   19.5), so it should be **17% to 26%**.
 - [x] **(Closed Dec 6: +0.9% is right from the table values; optional: 5.4 text "+1.0%" -> "+0.9%") B4. Table 5.4.1, FastRippleMrgS2x8 error "+0.9%".** From the unrounded STA delay (15.054 vs 14.91)
   it's **+1.0%**, which is what the 5.4 text says. Fix the table cell, not the text.
-- [ ] **(MADDEN to check) B5. Table 5.3.1, "One family" predicted column: "14.5 to 15.5 / 12 to 12.5".** Tables 5.4.1/5.4.2 use
+- [x] **(Fixed in doc Dec 6: row now says matching Mrg measured D + 0.5 ns) B5. Table 5.3.1, "One family" predicted column: "14.5 to 15.5 / 12 to 12.5".** Tables 5.4.1/5.4.2 use
   Mrg measured + 0.5 ns: 14.09 to 14.90 on Cyclone IV and 12.04 to 12.73 on Arria II, so it should be
   **"14.1 to 14.9 / 12.0 to 12.7"**.
 - [x] **(Closed Dec 6: Joey judged fine) B6. Table 5.3.1, "Stage mixes" predicted column: "~15.5 / 11.5 to 12.3".** Every Arria II stage-mix
@@ -104,7 +106,7 @@ your prediction notes, and make Table 4.2.1, 4.1 and 4.3 agree:
 
 ### D. Leftover placeholders
 
-- [ ] **D1. 4.1: "measured in DP2 (Table 2.x)"** and the **Table 4.1.3 Adders row, "(Table 2.x)"**. Either
+- [x] **(Fixed in doc Dec 6: now Table 4.1.4) D1. 4.1: "measured in DP2 (Table 2.x)"** and the **Table 4.1.3 Adders row, "(Table 2.x)"**. Either
   Madden adds a table, or cite "DP2 report, Table 6.1.2". **Madden to confirm.**
 - [ ] **D2. Summary: "[[41.3]]" work hours**, and check "December 1st" (git shows Dec 2).
 
